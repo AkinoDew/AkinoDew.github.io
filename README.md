@@ -39,11 +39,9 @@ This repository holds the source for my personal website: a growing record of wo
 ## Areas of focus
 
 <p align="center">
-  <img alt="Business strategy" src="https://img.shields.io/badge/Business_strategy-1B3A6B?style=for-the-badge">
-  <img alt="Leadership" src="https://img.shields.io/badge/Leadership-4B42B4?style=for-the-badge">
-  <img alt="Corporate finance" src="https://img.shields.io/badge/Corporate_finance-007C70?style=for-the-badge">
-  <img alt="Business analytics" src="https://img.shields.io/badge/Business_analytics-245F9E?style=for-the-badge">
-  <img alt="Data engineering" src="https://img.shields.io/badge/Data_engineering-A32669?style=for-the-badge">
+  <img alt="Case studies" src="https://img.shields.io/badge/Case_studies-1B3A6B?style=for-the-badge">
+  <img alt="AI research papers analysis" src="https://img.shields.io/badge/AI_research_papers_analysis-4B42B4?style=for-the-badge">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-007C70?style=for-the-badge">
 </p>
 
 <img src="./assets/snowfall.gif" alt="" width="100%">
