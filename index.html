@@ -13,18 +13,22 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="style.css?v=8">
 </head>
 
 <body>
 
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="#top" class="wordmark">AkinoDew</a>
+    <!-- Running header -->
+    <header class="masthead">
+        <div class="container masthead-inner">
+            <a href="#top" class="brand">
+                <span class="brand-mark" aria-hidden="true">A</span>
+                <span class="brand-name">AkinoDew</span>
+            </a>
 
             <nav class="nav" aria-label="Main">
                 <a href="#about">About</a>
@@ -39,108 +43,165 @@
 
     <main id="main">
 
-        <!-- Introduction -->
-        <section id="top" class="intro">
-            <div class="container intro-grid">
-                <div>
-                    <p class="intro-kicker">Case Studies, AI Research Paper Analysis and Playable Data</p>
-                    <h1>What actually moves the numbers</h1>
+        <!-- Cover -->
+        <section id="top" class="cover">
+            <div class="container">
+                <p class="kicker">Case studies · AI research paper analysis · Playable data</p>
 
-                    <p class="intro-text">
-                        A Big Data Engineer by profession and an MBA candidate by choice.
-                        I take business cases apart, read AI research with a critical eye, and
-                        build playable data at DewPoint Analytics, so you can test the
-                        conclusions for yourself.
-                    </p>
+                <h1>What Actually Moves the Numbers</h1>
 
+                <p class="standfirst">
+                    Engineering taught me how evidence is built; business school, how it
+                    is used. I take business cases apart, read AI research closely, and
+                    make data playable at DewPoint Analytics.
+                </p>
+
+                <div class="cover-rule"></div>
+
+                <div class="cover-meta">
+                    <p>Analysis and projects by <em>AkinoDew</em>, Big Data Engineer and MBA candidate</p>
                     <div class="actions">
-                        <a href="#case-studies" class="btn btn-primary">Read the case studies</a>
-                        <a href="#projects" class="btn btn-secondary">Explore the projects</a>
+                        <a href="#case-studies" class="btn btn-dark">Read the case studies</a>
+                        <a href="#projects" class="btn btn-line">Explore the projects</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- In brief -->
+        <section class="container">
+            <div class="brief">
+                <h2 class="brief-title">At a Glance</h2>
+
+                <div class="brief-cols">
+                    <div>
+                        <p class="label">The question</p>
+                        <p>
+                            Which decisions actually moved the result, and by how much?
+                        </p>
+                    </div>
+                    <div>
+                        <p class="label">The approach</p>
+                        <p>
+                            Two vantage points: the engineer who turns raw records into
+                            evidence, and the MBA student who studies how leaders read it.
+                        </p>
+                    </div>
+                    <div>
+                        <p class="label">The work</p>
+                        <p>
+                            <strong>Case studies</strong> analysed in depth.
+                            <strong>AI research papers</strong> read closely.
+                            <strong>Projects</strong> rebuilt from the field's best work.
+                        </p>
                     </div>
                 </div>
 
-                <aside class="focus" aria-labelledby="focus-title">
-                    <h2 id="focus-title">Areas of focus</h2>
-                    <ul>
-                        <li>Case studies</li>
-                        <li>AI research papers analysis</li>
-                        <li>Playable data</li>
-                    </ul>
-                </aside>
+                <dl class="brief-stats">
+                    <div><dt>15</dt><dd>strategy simulation runs, each an experiment</dd></div>
+                    <div><dt>28+</dt><dd>case studies, from Uber to the Facebook IPO</dd></div>
+                    <div><dt>1,284</dt><dd>hexes in an economic atlas of Malaysia</dd></div>
+                    <div><dt>41</dt><dd>data lenses on official statistics</dd></div>
+                </dl>
             </div>
         </section>
 
         <!-- About -->
         <section id="about" class="section">
-            <div class="container two-col">
-                <h2 class="section-title">About</h2>
+            <div class="container">
+                <div class="section-top">
+                    <p class="kicker">About · The question behind the work</p>
+                    <h2>Every result has a cause. The work is finding it.</h2>
+                </div>
 
-                <div class="body-text">
-                    <p class="about-lead">
-                        Every organization's results are the sum of its decisions, yet most
-                        decisions are judged by their outcomes rather than their causes. A
-                        quarter beats forecast and the strategy is declared sound; the market
-                        turns and the same strategy becomes a mistake. My work starts from a
-                        harder question: which decisions actually moved the result, and by
-                        how much?
-                    </p>
-                    <p>
-                        I approach that question from two vantage points. As a Big Data
-                        Engineer, I build the systems that turn raw records into evidence. As
-                        an MBA candidate, I study how leaders interpret that evidence, and
-                        where judgement, incentives and organizational behaviour bend it. The
-                        gap between the two is where most analysis fails, and where the most
-                        interesting problems lie.
-                    </p>
-                    <p>
-                        This site applies that discipline in three ways. The case studies
-                        test managerial decisions against the facts available at the time.
-                        The paper analyses read AI research critically, separating what was
-                        demonstrated from what was claimed, and asking what it changes for
-                        organizations. The playable data projects let you change the inputs
-                        yourself and watch the consequences unfold.
-                    </p>
+                <div class="with-aside">
+                    <aside class="aside">
+                        <p class="label">Guiding principle</p>
+                        <p class="epigraph">
+                            “Not everything that can be counted counts, and not everything
+                            that counts can be counted.”
+                        </p>
+                        <p>William Bruce Cameron, 1963</p>
+                    </aside>
+
+                    <div class="prose">
+                        <p class="dropcap">
+                            Every organization's results are the sum of its decisions, yet
+                            most are remembered only by their outcomes. H&amp;M's stumble in
+                            China, Ford's arithmetic on the Pinto, BlackBerry's lost decade,
+                            LEGO's return from the brink: each is usually told as a story of
+                            winners and losers. I read them as evidence, and ask a harder
+                            question: which decisions actually moved the result, and why?
+                        </p>
+                        <p>
+                            I come to that question from two directions. As a Big Data
+                            Engineer, I build the systems that turn raw records into
+                            evidence. As an MBA candidate, I study how leaders interpret that
+                            evidence, and where judgement, incentives and organizational
+                            behaviour bend it. The space between the two is where most
+                            analysis breaks down, and where I prefer to work.
+                        </p>
+                        <p>
+                            This site is the working record of that inquiry over the coming
+                            months, as AI reshapes how decisions are made. It holds three
+                            bodies of work.
+                        </p>
+
+                        <ul class="pillars">
+                            <li>
+                                <strong>Case studies.</strong> Twenty-eight and counting, from
+                                Uber, Dropbox and Webtoon to Ryanair, IKEA, Sony and the
+                                Facebook IPO, each analysed in depth and written up as
+                                Harvard-style reports and decks.
+                            </li>
+                            <li>
+                                <strong>AI research papers.</strong> Landmark papers read
+                                closely and summarised in my own words: what was asked, what
+                                was shown, and what it changes.
+                            </li>
+                            <li>
+                                <strong>Projects.</strong> Built in the spirit of the field's
+                                great minds: studying their work, rebuilding it to understand
+                                it, then extending it into something of my own. Hexlah began
+                                this way, from Andrej Karpathy's USACiv renderer.
+                            </li>
+                        </ul>
+
+                        <p>
+                            The aim is understanding. The record of it grows with every case,
+                            paper and build.
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Writing -->
-        <section id="writing" class="section section-tinted">
+        <section id="writing" class="section">
             <div class="container">
-                <div class="section-head">
-                    <h2 class="section-title">Writing</h2>
-                    <p>Analysis and explanation across my three areas of focus.</p>
+                <div class="section-top">
+                    <p class="kicker">Writing · Three areas of focus</p>
+                    <h2>Analysis that shows its working</h2>
                 </div>
 
-                <div class="grid-3">
-                    <article class="card">
-                        <p class="card-subject">Case studies</p>
+                <div class="rules">
+                    <article>
+                        <p class="rule-num">01</p>
                         <h3>Business cases, analysed</h3>
-                        <p>
-                            Structured analysis of real business problems, from the facts of
-                            the case to a clear recommendation.
-                        </p>
-                        <p class="card-status">Articles forthcoming</p>
+                        <p>From the facts of the case to a clear, defensible recommendation.</p>
+                        <p class="status">Articles forthcoming</p>
                     </article>
-
-                    <article class="card">
-                        <p class="card-subject">AI research</p>
+                    <article>
+                        <p class="rule-num">02</p>
                         <h3>AI research papers, explained</h3>
-                        <p>
-                            What a paper set out to do, how it did it, what it found, and why
-                            it matters outside the lab.
-                        </p>
-                        <p class="card-status">Articles forthcoming</p>
+                        <p>What a paper set out to do, what it found, and why it matters outside the lab.</p>
+                        <p class="status">Articles forthcoming</p>
                     </article>
-
-                    <article class="card">
-                        <p class="card-subject">Playable data</p>
-                        <h3>Behind the build</h3>
-                        <p>
-                            How each DewPoint Analytics project was made: the data, the
-                            decisions and what the numbers revealed.
-                        </p>
-                        <p class="card-status">Articles forthcoming</p>
+                    <article>
+                        <p class="rule-num">03</p>
+                        <h3>Playable data, behind the build</h3>
+                        <p>How each project was made: the data, the decisions and what the numbers revealed.</p>
+                        <p class="status">Articles forthcoming</p>
                     </article>
                 </div>
             </div>
@@ -149,50 +210,62 @@
         <!-- Case studies -->
         <section id="case-studies" class="section">
             <div class="container">
-                <div class="section-head">
-                    <h2 class="section-title">Case studies</h2>
-                    <p>Structured analysis of business problems.</p>
+                <div class="section-top">
+                    <p class="kicker">Case studies</p>
+                    <h2>Test decisions against the facts available at the time</h2>
                 </div>
 
-                <table class="case-table">
-                    <thead>
-                        <tr>
-                            <th scope="col">Discipline</th>
-                            <th scope="col">Scope</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Organizational behaviour</td>
-                            <td>Culture, motivation, teamwork and workplace behaviour</td>
-                        </tr>
-                        <tr>
-                            <td>Corporate finance</td>
-                            <td>Financial decisions, valuation, risk and performance</td>
-                        </tr>
-                        <tr>
-                            <td>Operations and innovation</td>
-                            <td>Process improvement, operational strategy and innovation</td>
-                        </tr>
-                        <tr>
-                            <td>Business analytics</td>
-                            <td>Data analysis, regression and managerial interpretation</td>
-                        </tr>
-                    </tbody>
-                </table>
+                <div class="exhibit">
+                    <p class="exhibit-label">Exhibit 1</p>
+                    <h3 class="exhibit-title">Case studies by discipline, and the questions each one asks</h3>
+
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Discipline</th>
+                                <th scope="col">Scope</th>
+                                <th scope="col">Question it asks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Organizational behaviour</td>
+                                <td>Culture, motivation, teamwork and workplace behaviour</td>
+                                <td>Why do capable teams make poor decisions?</td>
+                            </tr>
+                            <tr>
+                                <td>Corporate finance</td>
+                                <td>Financial decisions, valuation, risk and performance</td>
+                                <td>Did the investment create value, or only revenue?</td>
+                            </tr>
+                            <tr>
+                                <td>Operations and innovation</td>
+                                <td>Process improvement, operational strategy and innovation</td>
+                                <td>Where does the process actually constrain growth?</td>
+                            </tr>
+                            <tr>
+                                <td>Business analytics</td>
+                                <td>Data analysis, regression and managerial interpretation</td>
+                                <td>What does the evidence support, and what does it not?</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="source">Case write-ups are in preparation and will be linked here as they are published.</p>
+                </div>
             </div>
         </section>
 
         <!-- Projects -->
-        <section id="projects" class="section section-tinted">
+        <section id="projects" class="section">
             <div class="container">
-                <div class="section-head">
-                    <h2 class="section-title">Projects</h2>
-                    <p>Playable data projects from DewPoint Analytics.</p>
+                <div class="section-top">
+                    <p class="kicker">Projects · Playable data from DewPoint Analytics</p>
+                    <h2>Change the inputs, watch the consequences</h2>
                 </div>
 
-                <div class="grid-2">
-                    <article class="card project">
+                <div class="projects">
+                    <article class="project">
                         <div class="project-media">
                             <video
                                 src="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer.mp4"
@@ -204,7 +277,7 @@
                             </video>
                         </div>
 
-                        <p class="card-subject">Economic atlas of Malaysia</p>
+                        <p class="exhibit-label">Economic atlas of Malaysia</p>
                         <h3>Hexlah</h3>
                         <p>
                             Malaysia's economy as a strategy map: 1,284 hexes and 41 data
@@ -212,13 +285,13 @@
                             out-earns Kuala Lumpur.
                         </p>
 
-                        <div class="project-links">
-                            <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-primary" target="_blank" rel="noopener">Open the atlas</a>
-                            <a href="https://github.com/DewPoint-Analytics/hexlah" class="btn btn-secondary" target="_blank" rel="noopener">View on GitHub</a>
+                        <div class="actions">
+                            <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
+                            <a href="https://github.com/DewPoint-Analytics/hexlah" class="btn btn-line" target="_blank" rel="noopener">View on GitHub</a>
                         </div>
                     </article>
 
-                    <article class="card project">
+                    <article class="project">
                         <a class="project-media" href="https://dewpoint-analytics.github.io/coffee-strategy-app/" target="_blank" rel="noopener">
                             <img
                                 src="https://dewpoint-analytics.github.io/coffee-strategy-dashboard/banner-heart.gif"
@@ -227,7 +300,7 @@
                                 style="display:block;width:100%;max-width:100%;height:auto">
                         </a>
 
-                        <p class="card-subject">Business strategy simulation</p>
+                        <p class="exhibit-label">Business strategy simulation</p>
                         <h3>Coffee Strategy App</h3>
                         <p>
                             One coffee business, run 15 times as controlled experiments to
@@ -235,15 +308,15 @@
                             the full dashboard and the field report from one app.
                         </p>
 
-                        <div class="project-links">
-                            <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-primary" target="_blank" rel="noopener">Open the strategy app</a>
-                            <a href="https://github.com/DewPoint-Analytics/coffee-strategy-app" class="btn btn-secondary" target="_blank" rel="noopener">View on GitHub</a>
+                        <div class="actions">
+                            <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
+                            <a href="https://github.com/DewPoint-Analytics/coffee-strategy-app" class="btn btn-line" target="_blank" rel="noopener">View on GitHub</a>
                         </div>
                     </article>
 
                     <!--
-                    HACKER TUBE: when the repo is public, copy one of the cards above here,
-                    swap in its image or video, title, one-to-two-line description and links.
+                    HACKER TUBE: when the repo is public, copy one of the project articles
+                    above here and swap in its media, title, one-to-two-line description and links.
                     -->
                 </div>
 
@@ -253,67 +326,70 @@
             </div>
         </section>
 
-        <!-- Research -->
+        <!-- AI research -->
         <section id="research" class="section">
             <div class="container">
-                <div class="section-head">
-                    <h2 class="section-title">AI research papers</h2>
-                    <p>Close readings of the papers behind today's AI systems.</p>
-                </div>
+                <div class="espresso">
+                    <p class="kicker kicker-light">AI research papers</p>
+                    <h2>Separating what was demonstrated from what was claimed</h2>
 
-                <div class="grid-3">
-                    <article class="card">
-                        <h3>Paper summaries</h3>
-                        <p>
-                            Each paper's question, method and findings, summarised in plain
-                            language.
-                        </p>
-                    </article>
+                    <ol class="espresso-list">
+                        <li>
+                            <strong>Paper summaries.</strong> Each paper's question, method and
+                            findings, set out in plain language.
+                        </li>
+                        <li>
+                            <strong>Critical analysis.</strong> Strengths, limitations and open
+                            questions, read with a practitioner's eye.
+                        </li>
+                        <li>
+                            <strong>Business implications.</strong> What each finding changes
+                            for organizations deciding how to adopt and govern AI.
+                        </li>
+                    </ol>
 
-                    <article class="card">
-                        <h3>Critical analysis</h3>
-                        <p>
-                            Strengths, limitations and open questions, read with a
-                            practitioner's eye.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <h3>Business implications</h3>
-                        <p>
-                            What each finding means for organizations deciding how to adopt
-                            and govern AI.
-                        </p>
-                    </article>
+                    <p class="espresso-note">The first analyses are in preparation.</p>
                 </div>
             </div>
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="section contact">
-            <div class="container two-col">
-                <h2 class="section-title">Contact</h2>
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-top">
+                    <p class="kicker">Contact</p>
+                    <h2>Let's compare notes</h2>
+                </div>
 
-                <div class="body-text">
-                    <p>
-                        I welcome conversations about case studies, AI research and
-                        playable data.
-                    </p>
+                <div class="with-aside">
+                    <aside class="aside">
+                        <p class="label">Elsewhere</p>
+                        <p>Projects live at DewPoint Analytics on GitHub.</p>
+                    </aside>
 
-                    <ul class="contact-list">
-                        <li><a href="https://github.com/AkinoDew" target="_blank" rel="noopener">GitHub</a></li>
-                        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
-                        <li><a href="mailto:your-email@example.com">Email</a></li>
-                    </ul>
+                    <div class="prose">
+                        <p>
+                            I welcome conversations about case studies, AI research and
+                            playable data, and about any decision whose real cause is still
+                            an open question.
+                        </p>
+
+                        <div class="actions">
+                            <a href="https://github.com/AkinoDew" class="btn btn-line" target="_blank" rel="noopener">GitHub</a>
+                            <a href="#" class="btn btn-line" target="_blank" rel="noopener">LinkedIn</a>
+                            <a href="mailto:your-email@example.com" class="btn btn-line">Email</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
     </main>
 
-    <footer class="site-footer">
-        <div class="container">
-            <p>© 2026 AkinoDew</p>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved.</p>
+            <a href="#top">Back to top</a>
         </div>
     </footer>
 
