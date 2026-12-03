@@ -9,7 +9,7 @@
 
 <p align="center">
   Case Studies, AI Research Paper Analysis and Playable Data<br>
-  by a Big Data Engineer and MBA candidate.
+  
 </p>
 
 <p align="center">
