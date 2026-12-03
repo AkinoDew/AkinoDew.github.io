@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://akinodew.github.io"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-1B3A6B?style=for-the-badge"></a>
   <a href="https://akinodew.github.io/#case-studies"><img alt="Case studies" src="https://img.shields.io/badge/Case_studies-087E83?style=for-the-badge"></a>
+    <a href="https://akinodew.github.io/#research"><img alt="AI research papers" src="https://img.shields.io/badge/AI_research_papers-4B42B4?style=for-the-badge"></a>
   <a href="https://akinodew.github.io/#projects"><img alt="Featured projects" src="https://img.shields.io/badge/Featured_projects-9A541D?style=for-the-badge"></a>
 </p>
 
