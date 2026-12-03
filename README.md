@@ -5,7 +5,9 @@
        alt="A snow-white hijab ripples in the wind above a misty coast at dawn">
 </p>
 
-<h1 align="center">AkinoDew | What actually moves the numbers</h1>
+<h1 align="center">AkinoDew</h1>
+
+<h3 align="center">What actually moves the numbers</h3>
 
 <p align="center">
   <a href="https://akinodew.github.io"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-1B3A6B?style=for-the-badge"></a>
