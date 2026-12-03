@@ -13,7 +13,6 @@
   <a href="https://akinodew.github.io"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-1B3A6B?style=for-the-badge"></a>
   <a href="https://akinodew.github.io/#case-studies"><img alt="Case studies" src="https://img.shields.io/badge/Case_studies-087E83?style=for-the-badge"></a>
   <a href="https://akinodew.github.io/#projects"><img alt="Featured projects" src="https://img.shields.io/badge/Featured_projects-9A541D?style=for-the-badge"></a>
-  <a href="https://github.com/AkinoDew"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ## Copyright
