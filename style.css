@@ -445,27 +445,35 @@ a:hover {
     font-size: 1.9rem;
 }
 
-.stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.25rem 2.25rem;
-    margin: 1.75rem 0;
-    padding: 1.25rem 0;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+.project-media {
+    display: block;
+    margin: -2rem -2rem 1.75rem;
+    background: var(--ink);
+    line-height: 0;
 }
 
-.stats dt {
-    font-family: var(--serif);
-    font-size: 1.75rem;
-    line-height: 1.1;
-    color: var(--ink);
+.project-media video,
+.project-media img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.stats dd {
-    margin: 0;
-    font-size: 0.9rem;
-    color: var(--muted);
+.project-media video,
+.project-media img {
+    aspect-ratio: 2 / 1;
+    object-fit: contain;
+    background: #0e1420;
+}
+
+.project {
+    border-top-width: 1px;
+    border-top-color: var(--line);
+    overflow: hidden;
+}
+
+.project > p:not(.card-subject) {
+    margin-bottom: 1.75rem;
 }
 
 .project-links {
