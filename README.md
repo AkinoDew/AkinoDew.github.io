@@ -1,23 +1,17 @@
-<img src="./assets/snowfall.gif" alt="" width="100%">
+# MyRasa SmartMart project card
 
-<p align="center">
-  <img src="./assets/akinodew-wind-and-waves.gif" width="100%"
-       alt="A snow-white hijab ripples in the wind above a misty coast at dawn">
-</p>
+## What changed
+- `index.html`: a third project card, MyRasa SmartMart, after Coffee Strategy App in the Projects section. It uses the same markup and classes as the other two cards, so no CSS change is needed.
+  - Open dashboard: https://dewpoint-analytics.github.io/myrasa-kpi-dashboard/
+  - View Databricks notebook: https://github.com/DewPoint-Analytics/myrasa-kpi-dashboard/blob/main/MyRasa%20%E2%80%94%20Pilot%20Scorecard.ipynb
+- `assets/myrasa-dashboard.jpg`: new card image, a 2:1 screenshot of the top of the live dashboard (1280 x 640, about 100 KB).
 
-<h1 align="center">∞ AkinoDew ∞</h1>
+Built on the live index.html in akinodew.github.io (the atom-hero version, which is what is in the repo now). Nothing else in the file was touched.
 
-<h3 align="center">What actually moves the numbers...</h3>
+## Where each file goes (in akinodew.github.io)
+| File here | Upload to repo path |
+|---|---|
+| `index.html` | `index.html` (replace) |
+| `assets/myrasa-dashboard.jpg` | `assets/myrasa-dashboard.jpg` (new, inside the existing assets folder) |
 
-<p align="center">
-  <a href="https://akinodew.github.io"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-1B3A6B?style=for-the-badge"></a>
-  <a href="https://akinodew.github.io/#case-studies"><img alt="Case studies" src="https://img.shields.io/badge/Case_studies-087E83?style=for-the-badge"></a>
-    <a href="https://akinodew.github.io/#research"><img alt="AI research papers" src="https://img.shields.io/badge/AI_research_papers-4B42B4?style=for-the-badge"></a>
-  <a href="https://akinodew.github.io/#projects"><img alt="Featured projects" src="https://img.shields.io/badge/Featured_projects-9A541D?style=for-the-badge"></a>
-</p>
-
-## Copyright
-
-© 2026 AkinoDew. All rights reserved.
-
-The content, writing, design, images and code in this repository may not be copied, reproduced, modified or republished without written permission. See [LICENSE](LICENSE) for details.
+`preview-desktop.png` and this README are for you only; don't upload them.
