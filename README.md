@@ -5,7 +5,7 @@
        alt="A snow-white hijab ripples in the wind above a misty coast at dawn">
 </p>
 
-<h1 align="center">AkinoDew</h1>
+<h1 align="center">∞ AkinoDew ∞</h1>
 
 <h3 align="center">What actually moves the numbers</h3>
 
