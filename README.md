@@ -1,8 +1,8 @@
 <img src="./assets/snowfall.gif" alt="" width="100%">
 
 <p align="center">
-  <img src="./assets/AkinoDew-Infinity.gif" width="100%"
-       alt="A snow-white hijab ripples in the wind above a misty coast at dawn">
+  <img src="./assets/AkinoDew-Insights.gif" width="100%"
+       alt="Infinite Insights">
 </p>
 
 <p align="center">
