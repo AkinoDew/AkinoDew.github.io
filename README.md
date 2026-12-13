@@ -1,7 +1,7 @@
 <img src="./assets/snowfall.gif" alt="" width="100%">
 
 <p align="center">
-  <img src="./assets/akinodew-wind-and-waves.gif" width="100%"
+  <img src="./assets/Moonlit-Dawn.gif" width="100%"
        alt="A snow-white hijab ripples in the wind above a misty coast at dawn">
 </p>
 
