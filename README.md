@@ -1,16 +1,26 @@
-<img src="./assets/snowfall.gif" alt="" width="100%">
+# AkinoDew · What Actually Moves the Numbers
 
-<p align="center">
-  <img src="./assets/AkinoDew-Insights.gif" width="100%"
-       alt="Infinite Insights">
-</p>
+Source code for my portfolio website.
 
-<p align="center">
-  <a href="https://akinodew.github.io"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-1B3A6B?style=for-the-badge"></a>
-  <a href="https://akinodew.github.io/#case-studies"><img alt="Case studies" src="https://img.shields.io/badge/Case_studies-087E83?style=for-the-badge"></a>
-  <a href="https://akinodew.github.io/#projects"><img alt="Featured projects" src="https://img.shields.io/badge/Featured_projects-9A541D?style=for-the-badge"></a>
-  <a href="https://github.com/AkinoDew"><img alt="GitHub profile" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-</p>
+<a href="https://akinodew.github.io"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-1B3A6B?style=for-the-badge"></a>
+
+## What's on the site
+
+- **Writing:** business cases analysed from the facts through to a recommendation
+- **Case studies:** decisions tested against the facts available at the time
+- **Projects:** playable data from DewPoint Analytics, including the Hexlah economic atlas of Malaysia and the MyRasa KPI dashboard
+- **AI research:** paper summaries that separate what was demonstrated from what was claimed
+
+## Structure
+
+| Path | What it is |
+|---|---|
+| `index.html` | The main page |
+| `style.css`, `assets/css/` | Styles |
+| `assets/` | Images used on the site |
+| `myrasa/` | The MyRasa dashboard page and its visual guide |
+
+The site is published with GitHub Pages from the `main` branch.
 
 ## Copyright
 
