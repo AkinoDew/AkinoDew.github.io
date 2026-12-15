@@ -332,7 +332,8 @@
                                 width="1920" height="1080"
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
-                                aria-label="MyRasa SmartMart trailer">
+                                aria-label="MyRasa SmartMart trailer"
+                                id="myrasa2-trailer">
                             </video>
                         </div>
 
@@ -344,6 +345,8 @@
                             and a TOE panel, a Databricks regression, and a field report.
                             Hypothetical data.
                         </p>
+
+                        <p class="project-stats" id="myrasa2-stats" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" class="btn btn-dark" target="_blank" rel="noopener">Open dashboard</a>
@@ -426,5 +429,37 @@
         </div>
     </footer>
 
+
+    <!-- Visit counts (GoatCounter, the same counter as the project pages). The MyRasa2 card shows trailer plays and report QR scans. -->
+    <style>
+        .project-stats { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 5px 12px; border: 1px solid #cfe3df;
+                         border-radius: 999px; font-size: 13px; color: #0b4f4a; background: #f0f7f5; }
+        .project-stats .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #0f766e; animation: livepulse 2s infinite; }
+        @keyframes livepulse { 0% { box-shadow: 0 0 0 0 rgba(15,118,110,.5); } 70% { box-shadow: 0 0 0 8px rgba(15,118,110,0); } 100% { box-shadow: 0 0 0 0 rgba(15,118,110,0); } }
+    </style>
+    <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>
+        (function () {
+            // Count each trailer play once per page view
+            var v = document.getElementById("myrasa2-trailer"), counted = false;
+            if (v) v.addEventListener("play", function () {
+                if (counted || !window.goatcounter || !window.goatcounter.count) return;
+                counted = true;
+                window.goatcounter.count({ path: "/myrasa2/trailer-play", title: "MyRasa2 trailer play", event: true });
+            });
+            // Show trailer plays and report QR scans on the card, once a number is available
+            var base = "https://shabcoffee.goatcounter.com/counter/";
+            var get = function (p) { return fetch(base + p + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+            Promise.all([get("/myrasa2/trailer-play"), get("/myrasa2/report-scan")]).then(function (res) {
+                var parts = [];
+                if (res[0] && res[0].count) parts.push("<b>" + res[0].count + "</b> trailer " + (res[0].count === "1" ? "play" : "plays"));
+                if (res[1] && res[1].count) parts.push("<b>" + res[1].count + "</b> report " + (res[1].count === "1" ? "scan" : "scans"));
+                if (!parts.length) return;
+                var el = document.getElementById("myrasa2-stats");
+                el.innerHTML = '<span class="live-dot" aria-hidden="true"></span>' + parts.join(" · ");
+                el.hidden = false;
+            });
+        })();
+    </script>
 </body>
 </html>
