@@ -1187,9 +1187,9 @@ strong {
 
 .brand-seal {
     display: block;
-    width: 3.6rem;
+    width: 4.2rem;
     height: auto;
-    margin: 0.3rem 0;
+    margin: 0.2rem 0;
 }
 
 /* Papers whose analysis is not out yet: typographic cover, quiet button */
@@ -1223,4 +1223,22 @@ strong {
 
 .paper.is-soon:hover .paper-title {
     color: var(--ink);
+}
+
+.analysis-body ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+}
+
+.analysis-body li {
+    margin-bottom: 0.5rem;
+}
+
+.analysis-body li::marker {
+    color: var(--red);
+}
+
+.analysis-body p + p,
+.analysis-body ul + p {
+    margin-top: 0.75rem;
 }
