@@ -61,7 +61,7 @@
                     </div>
 
                     <figure class="cover-art">
-                        <svg class="orbit" viewBox="0 0 480 420" role="img" aria-label="AkinoDew at the centre of six fields: AI Research, Strategy, Simulation, Data Engineering, Mathematics and Geospatial">
+                        <svg class="orbit" viewBox="0 0 480 420" role="img" aria-label="The AkinoDew S-and-infinity mark at the centre of six fields: AI Research, Strategy, Simulation, Data Engineering, Mathematics and Geospatial">
                         <circle cx="240" cy="210" r="1.1" fill="#b97446" opacity=".4"/>
                         <circle cx="229.7" cy="219.5" r="1.1" fill="#b97446" opacity=".4"/>
                         <circle cx="241.7" cy="190.3" r="1.1" fill="#b97446" opacity=".4"/>
@@ -247,7 +247,13 @@
                         <g transform="rotate(72 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="13s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
                         <g transform="rotate(108 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="15s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
                         <g transform="rotate(144 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="17s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <circle cx="240" cy="210" r="38" fill="#252620"/><text x="240" y="224" font-size="42" font-family="Georgia, serif" font-style="italic" text-anchor="middle" fill="#fbf7ef">A</text>
+                        <defs><radialGradient id="spark"><stop offset="0" stop-color="#fff6ea"/><stop offset=".35" stop-color="#ffc58f" stop-opacity=".9"/><stop offset="1" stop-color="#e07a3c" stop-opacity="0"/></radialGradient></defs>
+                        <image href="assets/s-infinity.png" x="198" y="168" width="84" height="84"/>
+                        <g class="orbit-core">
+                            <path id="orbit-inf" d="M239.90 210.00 C242.84 207.39 245.87 203.91 248.99 201.92 C252.10 199.94 255.46 198.34 258.58 198.09 C261.69 197.83 265.56 198.68 267.66 200.41 C269.77 202.14 271.11 205.71 271.20 208.49 C271.28 211.26 270.10 214.85 268.17 217.07 C266.23 219.29 262.53 221.56 259.59 221.81 C256.64 222.06 253.78 220.55 250.50 218.58 C247.22 216.61 243.26 212.61 239.90 210.00 C236.53 207.39 233.50 204.92 230.31 202.93 C227.11 200.95 223.75 198.42 220.72 198.09 C217.69 197.75 214.10 199.10 212.13 200.91 C210.17 202.73 208.82 206.21 208.90 208.99 C208.99 211.77 210.59 215.30 212.64 217.57 C214.69 219.84 218.11 222.62 221.22 222.62 C224.33 222.62 228.20 219.68 231.32 217.57 C234.43 215.47 236.95 212.61 239.90 210.00 Z" fill="none" stroke="none"/>
+                            <circle r="5" fill="url(#spark)"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit-inf"/></animateMotion></circle>
+                            <circle r="3.6" fill="url(#spark)"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite"><mpath href="#orbit-inf"/></animateMotion></circle>
+                        </g>
                         <circle cx="240" cy="66" r="14" fill="#b4683e33"/><circle cx="240" cy="66" r="5" fill="#b4683e"/><text x="240" y="94" class="orbit-label" text-anchor="middle">AI Research</text>
                         <circle cx="376.8" cy="138" r="14" fill="#b4683e33"/><circle cx="376.8" cy="138" r="5" fill="#b4683e"/><text x="376.8" y="166" class="orbit-label" text-anchor="middle">Strategy</text>
                         <circle cx="376.8" cy="282" r="14" fill="#b4683e33"/><circle cx="376.8" cy="282" r="5" fill="#b4683e"/><text x="376.8" y="310" class="orbit-label" text-anchor="middle">Simulation</text>
