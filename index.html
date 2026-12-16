@@ -11,7 +11,7 @@
         content="What actually moves the numbers: case studies, AI research paper analysis and playable data by AkinoDew."
     >
 
-    <link rel="icon" type="image/svg+xml" href="assets/akinodew-seal.svg">
+    <link rel="icon" type="image/png" href="assets/akinodew-crest.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
@@ -26,9 +26,8 @@
     <!-- Running header -->
     <header class="masthead">
         <div class="container masthead-inner">
-            <a href="#top" class="brand">
-                <img class="brand-seal" src="assets/akinodew-seal.svg" width="44" height="44" alt="" aria-hidden="true">
-                <span class="brand-name">AkinoDew</span>
+            <a href="#top" class="brand" aria-label="AkinoDew, home">
+                <img class="brand-seal" src="assets/akinodew-crest.png" width="214" height="219" alt="" aria-hidden="true">
             </a>
 
             <nav class="nav" aria-label="Main">
@@ -572,9 +571,59 @@
                     Paper list. Newest first. To add a paper, copy one <li> block,
                     change its link, cover image, title, authors, date, excerpt and tags,
                     and create its analysis page from research/paper-template.html.
-                    Remove the "papers-empty" line once the first paper is listed.
+                    When an analysis is published, turn its <div class="paper is-soon"> into <a class="paper" href="research/PAPER-SLUG.html">.
                 -->
                 <ol class="papers">
+                    <li>
+                        <div class="paper is-soon">
+                            <div class="paper-cover paper-cover-type" aria-hidden="true"><span>Attention Is All You Need</span></div>
+                            <div class="paper-body">
+                                <h3 class="paper-title">Attention Is All You Need</h3>
+                                <p class="paper-meta">Ashish Vaswani, Noam Shazeer, Niki Parmar, +5 authors · Jun 2017</p>
+                                <p class="paper-excerpt">Proposes the Transformer, a sequence model built only on attention, with no recurrence or convolution. It set new translation benchmarks while training far faster, and became the basis of today's large language models.</p>
+                                <ul class="paper-tags">
+                                    <li class="tag tag-red">Transformers</li>
+                                    <li class="tag tag-teal">Machine translation</li>
+                                    <li class="tag">Attention</li>
+                                    <li class="tag">Deep learning</li>
+                                </ul>
+                            </div>
+                            <span class="paper-cta">Analysis coming soon</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="paper is-soon">
+                            <div class="paper-cover paper-cover-type" aria-hidden="true"><span>Scaling Laws for Neural Language Models</span></div>
+                            <div class="paper-body">
+                                <h3 class="paper-title">Scaling Laws for Neural Language Models</h3>
+                                <p class="paper-meta">Jared Kaplan, Sam McCandlish, Tom Henighan, +7 authors · Jan 2020</p>
+                                <p class="paper-excerpt">Finds that language model loss falls as a smooth power law in model size, data and compute, and uses the fit to argue how a fixed compute budget should be split between them.</p>
+                                <ul class="paper-tags">
+                                    <li class="tag tag-red">Scaling laws</li>
+                                    <li class="tag">Large language model (LLM)</li>
+                                    <li class="tag">Compute</li>
+                                </ul>
+                            </div>
+                            <span class="paper-cta">Analysis coming soon</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="paper is-soon">
+                            <div class="paper-cover paper-cover-type" aria-hidden="true"><span>Language Models are Few-Shot Learners</span></div>
+                            <div class="paper-body">
+                                <h3 class="paper-title">Language Models are Few-Shot Learners</h3>
+                                <p class="paper-meta">Tom B. Brown, Benjamin Mann, Nick Ryder, +28 authors · May 2020</p>
+                                <p class="paper-excerpt">Introduces GPT-3, a 175-billion-parameter model, and shows it can do many tasks from a few examples in the prompt, without fine-tuning, while flagging where it still falls short.</p>
+                                <ul class="paper-tags">
+                                    <li class="tag tag-red">GPT-3</li>
+                                    <li class="tag tag-teal">Few-shot learning</li>
+                                    <li class="tag">Large language model (LLM)</li>
+                                    <li class="tag">In-context learning</li>
+                                </ul>
+                            </div>
+                            <span class="paper-cta">Analysis coming soon</span>
+                        </div>
+                    </li>
                     <!--
                     <li>
                         <a class="paper" href="research/PAPER-SLUG.html">
@@ -594,7 +643,6 @@
                     -->
                 </ol>
 
-                <p class="papers-empty">The first analyses are in preparation.</p>
             </div>
         </section>
 
@@ -603,7 +651,7 @@
             <div class="container">
                 <div class="nudge">
                     <div class="nudge-art">
-                        <img src="assets/penguin.gif" width="220" height="440" alt="AkinoDew's pink penguin mascot tossing and catching a glowing atom" loading="lazy">
+                        <img src="assets/penguin.gif" width="220" height="434" alt="AkinoDew's pink penguin mascot tossing and catching a glowing atom" loading="lazy">
                     </div>
 
                     <div class="nudge-body">
@@ -613,7 +661,7 @@
 
                         <form class="nudge-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
                             <!-- Web3Forms access key: it is safe to publish and keeps the inbox address private. -->
-                            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                            <input type="hidden" name="access_key" value="61f8965f-36b8-45b8-9cfa-9c44f19f15cc">
                             <input type="hidden" name="subject" value="New collaboration nudge from the AkinoDew website">
                             <input type="hidden" name="from_name" value="AkinoDew website">
                             <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">

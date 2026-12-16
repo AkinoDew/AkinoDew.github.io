@@ -1084,7 +1084,7 @@ strong {
 
 .nudge {
     display: grid;
-    grid-template-columns: 13rem minmax(0, 1fr);
+    grid-template-columns: 10.5rem minmax(0, 1fr);
     gap: clamp(1.25rem, 4vw, 2.75rem);
     align-items: center;
     max-width: 52rem;
@@ -1094,6 +1094,12 @@ strong {
     border-radius: 20px;
     background: var(--paper);
     box-shadow: 0 18px 40px -28px rgba(179, 40, 32, 0.35);
+}
+
+.nudge-art {
+    align-self: end;
+    margin-top: -4.5rem;
+    margin-bottom: -0.5rem;
 }
 
 .nudge-art img {
@@ -1163,7 +1169,9 @@ strong {
 
     .nudge-art {
         justify-self: center;
+        align-self: center;
         width: 8rem;
+        margin: -3rem 0 0;
     }
 
     .nudge-form {
@@ -1179,6 +1187,40 @@ strong {
 
 .brand-seal {
     display: block;
-    width: 3.25rem;
-    height: 3.25rem;
+    width: 3.6rem;
+    height: auto;
+    margin: 0.3rem 0;
+}
+
+/* Papers whose analysis is not out yet: typographic cover, quiet button */
+.paper-cover-type {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 1.1rem 0.7rem;
+    background: #fff;
+    background-image: repeating-linear-gradient(to bottom, transparent 0 7px, #ece7df 7px 9px);
+    background-position: 0 4.2rem;
+    background-repeat: no-repeat;
+    background-size: 78% 60%;
+    background-position: center 4.4rem;
+}
+
+.paper-cover-type span {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 0.66rem;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--ink);
+}
+
+.paper.is-soon .paper-cta {
+    border-color: var(--rule);
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.paper.is-soon:hover .paper-title {
+    color: var(--ink);
 }
