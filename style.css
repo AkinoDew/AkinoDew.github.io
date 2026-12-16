@@ -198,7 +198,7 @@ strong {
 /* ---------- Cover ---------- */
 
 .cover {
-    padding: clamp(3.5rem, 9vw, 6.5rem) 0 2.5rem;
+    padding: clamp(1.5rem, 3vw, 2.25rem) 0 2.5rem;
 }
 
 .cover-grid {
@@ -699,12 +699,11 @@ strong {
     }
 
     .cover-art {
-        justify-self: start;
-        order: -1;
+        justify-self: center;
     }
 
-    .cover-art img {
-        width: 160px;
+    .cover-art .orbit {
+        width: min(100%, 400px);
     }
 }
 
@@ -749,4 +748,110 @@ strong {
     .table td + td {
         margin-top: 0.3rem;
     }
+}
+
+/* ---------- Contact form ---------- */
+
+.contact-form {
+    margin-top: 1.5rem;
+    display: grid;
+    gap: 1rem;
+    max-width: 40rem;
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.field {
+    display: grid;
+    gap: 0.35rem;
+}
+
+.field span {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 0;
+}
+
+.field textarea {
+    resize: vertical;
+    min-height: 8rem;
+}
+
+.field input:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: var(--ink);
+}
+
+.form-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.contact-form button.btn {
+    cursor: pointer;
+}
+
+.contact-form button.btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.hp {
+    position: absolute;
+    left: -9999px;
+}
+
+.form-status {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    min-height: 1.4em;
+}
+
+.form-status.is-ok { color: #0f766e; }
+.form-status.is-error { color: var(--red); }
+
+@media (max-width: 720px) {
+    .field-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- Orbit diagram (hero) ---------- */
+
+.cover-art .orbit {
+    display: block;
+    width: clamp(300px, 30vw, 340px);
+    height: auto;
+    overflow: visible;
+}
+
+.orbit-label {
+    font-family: var(--sans);
+    font-size: 17px;
+    font-weight: 500;
+    fill: var(--ink);
+    stroke: var(--paper);
+    stroke-width: 5px;
+    paint-order: stroke;
 }
