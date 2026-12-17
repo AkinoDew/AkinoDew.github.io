@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Mini Transformer, Built From Scratch · Project | AkinoDew</title>
-    <meta name="description" content="A small Transformer written from scratch in PyTorch to turn messy dates into clean data: real attention maps, tested against a rule-based parser, and deployed as a two-key hybrid with zero silent errors.">
+    <meta name="description" content="A small Transformer built from scratch in PyTorch with Claude Code, step by step, to turn messy dates into clean data: real attention maps, tested against a rule-based parser, and deployed as a two-key hybrid with zero silent errors.">
 
     <link rel="icon" type="image/png" href="../../assets/akinodew-crest.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -109,10 +109,10 @@
                     <div>
                         <p class="kicker">AI/ML project · built and tested</p>
                         <h1>Mini Transformer, Built From Scratch</h1>
-                        <p class="paper-meta">Built by AkinoDew · PyTorch, every layer written by hand · 242,736 parameters · trained on a free Colab T4 GPU · Companion to <a href="../../research/attention-is-all-you-need.html">the analysis of <em>Attention Is All You Need</em></a> · <a href="../../#contact">Code available on request</a></p>
+                        <p class="paper-meta">Built by AkinoDew with Claude Code · PyTorch, no pre-built Transformer layers · 242,736 parameters · trained on a free Colab T4 GPU · Companion to <a href="../../research/attention-is-all-you-need.html">the analysis of <em>Attention Is All You Need</em></a> · <a href="../../#contact">Code available on request</a></p>
                         <ul class="paper-tags">
                             <li class="tag tag-red">Transformers</li>
-                            <li class="tag tag-teal">Built from scratch</li>
+                            <li class="tag tag-teal">Built with Claude Code</li>
                             <li class="tag">PyTorch</li>
                             <li class="tag">Model evaluation</li>
                             <li class="tag">Human in the loop</li>
@@ -122,7 +122,7 @@
 
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
-                    <p>A Transformer I wrote from scratch learned the date formats it studied (93.8%) but not the ones it never saw (35.4%), and a rule-based parser beat it on both. Used together as a two-key check, they made zero silent errors. Its attention maps look sensible even when its answer is wrong.</p>
+                    <p>A Transformer I built from scratch with Claude Code, step by step, learned the date formats it studied (93.8%) but not the ones it never saw (35.4%), and a rule-based parser beat it on both. Used together as a two-key check, they made zero silent errors. Its attention maps look sensible even when its answer is wrong.</p>
                 </div>
 
                 <div class="spec" aria-label="Model at a glance">
@@ -156,9 +156,9 @@
                     <h2>1. Why this project</h2>
                     <p>Messy dates are a small version of a large, expensive problem: free-text fields that must become clean, structured data before any dashboard, forecast or audit can trust them. The task is narrow enough to train on a free GPU, yet it needs what translation needs: read the whole input, then decide which parts matter for each piece of the output. That makes it a fair, cheap test of the paper's core idea.</p>
 
-                    <h2>2. What I built</h2>
+                    <h2>2. What was built</h2>
                     <ul>
-                        <li><strong>Every part written by hand.</strong> Scaled dot-product attention, multi-head attention, sine and cosine positional encodings, encoder and decoder layers, masking and a greedy decoder. No <code>nn.Transformer</code>.</li>
+                        <li><strong>Every layer written out, no shortcuts.</strong> Scaled dot-product attention, multi-head attention, sine and cosine positional encodings, encoder and decoder layers, masking and a greedy decoder. No <code>nn.Transformer</code>. The code was written step by step with Claude Code; I ran, checked and questioned each step in Colab.</li>
                         <li><strong>Data I can trust.</strong> A seeded generator writes dates in 9 formats. The model studies 7 of them; 2 (year-first, and dates with a weekday) are held back for a final exam it has never seen. No exam question appears in the training data.</li>
                         <li><strong>Unknown input is flagged, not crashed.</strong> Characters the model never studied become an <code>&lt;unk&gt;</code> token and are logged for review. In the unseen exam, about 1 in 5 dates contained one.</li>
                         <li><strong>A fair baseline.</strong> The <code>dateutil</code> parser with day-first set, the rule-based option a business would try first.</li>
@@ -224,7 +224,10 @@
                         <li><span class="pill pill-next">Next</span> &nbsp;<strong>In-browser demo:</strong> type any date and watch the attention map update, running locally with ONNX Runtime Web.</li>
                     </ul>
 
-                    <h2>6. What I learned</h2>
+                    <h2>6. How this was built</h2>
+                    <p>This project was built with <strong>Claude Code</strong>, Anthropic's AI coding assistant, working as a guide. It proposed and wrote the code one step at a time and explained each piece before we moved on. My part was to run every step myself in Colab, check the outputs, question what did not make sense, and make the calls that shaped the result: flagging unknown characters instead of letting the pipeline crash, keeping a hidden exam of unseen formats, choosing the two-key hybrid over either system alone, and deciding which assumptions need a named owner. This page was also drafted with Claude's help and reviewed by me. Working this way is itself part of the lesson: it is how most teams will adopt AI, with a person accountable for every decision the tools help make.</p>
+
+                    <h2>7. What I learned</h2>
                     <p>Most of the work was not the model. It was building data I could trust, keeping a real exam hidden, and setting up a baseline that made the result mean something. The most useful finding came from comparing failures, not scores: two imperfect systems, checked against each other, beat either one alone.</p>
 
                     <div class="actions">
