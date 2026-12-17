@@ -487,7 +487,8 @@
                                 width="1920" height="1080"
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
-                                aria-label="Hexlah trailer">
+                                aria-label="Hexlah trailer"
+                                data-play-path="/hexlah/trailer-play">
                             </video>
                         </div>
 
@@ -498,6 +499,8 @@
                             lenses, built on official statistics, that show why Bintulu
                             out-earns Kuala Lumpur.
                         </p>
+
+                        <p class="project-stats" data-views="/hexlah/" data-plays="/hexlah/trailer-play" data-scans="/hexlah/report-scan" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
@@ -522,6 +525,8 @@
                             the full dashboard and the field report from one app.
                         </p>
 
+                        <p class="project-stats" data-views="/coffee-strategy-app/" data-scans="/coffee-strategy-app/report-scan" hidden></p>
+
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
                             <a href="https://github.com/DewPoint-Analytics/coffee-strategy-app" class="btn btn-line" target="_blank" rel="noopener">View on GitHub</a>
@@ -537,7 +542,8 @@
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
                                 aria-label="MyRasa SmartMart trailer"
-                                id="myrasa2-trailer">
+                                id="myrasa2-trailer"
+                                data-play-path="/myrasa2/trailer-play">
                             </video>
                         </div>
 
@@ -550,7 +556,7 @@
                             Hypothetical data.
                         </p>
 
-                        <p class="project-stats" id="myrasa2-stats" hidden></p>
+                        <p class="project-stats" id="myrasa2-stats" data-views="/myrasa2/dashboard/" data-plays="/myrasa2/trailer-play" data-scans="/myrasa2/report-scan" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" class="btn btn-dark" target="_blank" rel="noopener">Open dashboard</a>
@@ -661,7 +667,7 @@
     </footer>
 
 
-    <!-- Visit counts (GoatCounter, the same counter as the project pages). The MyRasa2 card shows trailer plays and report QR scans. -->
+    <!-- Visit counts (GoatCounter, the same counter as the project pages). Every project card shows its views, trailer plays and report QR scans. -->
     <style>
         .project-stats { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 5px 12px; border: 1px solid #cfe3df;
                          border-radius: 999px; font-size: 13px; color: #0b4f4a; background: #f0f7f5; }
@@ -674,23 +680,26 @@
     <script>
         (function () {
             // Count each trailer play once per page view
-            var v = document.getElementById("myrasa2-trailer"), counted = false;
-            if (v) v.addEventListener("play", function () {
-                if (counted || !window.goatcounter || !window.goatcounter.count) return;
-                counted = true;
-                window.goatcounter.count({ path: "/myrasa2/trailer-play", title: "MyRasa2 trailer play", event: true });
+            document.querySelectorAll("video[data-play-path]").forEach(function (v) {
+                var counted = false;
+                v.addEventListener("play", function () {
+                    if (counted || !window.goatcounter || !window.goatcounter.count) return;
+                    counted = true;
+                    var path = v.getAttribute("data-play-path");
+                    window.goatcounter.count({ path: path, title: (v.getAttribute("aria-label") || path) + " play", event: true });
+                });
             });
-            // Show trailer plays and report QR scans on the card, once a number is available
+            // Show views, trailer plays and report QR scans on each project card, once a number is available
             var base = "https://shabcoffee.goatcounter.com/counter/";
-            var get = function (p) { return fetch(base + p + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
-            Promise.all([get("/myrasa2/trailer-play"), get("/myrasa2/report-scan")]).then(function (res) {
-                var parts = [];
-                if (res[0] && res[0].count) parts.push("<b>" + res[0].count + "</b> trailer " + (res[0].count === "1" ? "play" : "plays"));
-                if (res[1] && res[1].count) parts.push("<b>" + res[1].count + "</b> report " + (res[1].count === "1" ? "scan" : "scans"));
-                if (!parts.length) return;
-                var el = document.getElementById("myrasa2-stats");
-                el.innerHTML = '<span class="live-dot" aria-hidden="true"></span>' + parts.join(" · ");
-                el.hidden = false;
+            var get = function (p) { return p ? fetch(base + p + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null); };
+            var label = function (res, one, many) { return res && res.count && res.count !== "0" ? "<b>" + res.count + "</b> " + (res.count === "1" ? one : many) : null; };
+            document.querySelectorAll(".project-stats").forEach(function (el) {
+                Promise.all([get(el.dataset.views), get(el.dataset.plays), get(el.dataset.scans)]).then(function (res) {
+                    var parts = [label(res[0], "view", "views"), label(res[1], "trailer play", "trailer plays"), label(res[2], "report scan", "report scans")].filter(Boolean);
+                    if (!parts.length) return;
+                    el.innerHTML = '<span class="live-dot" aria-hidden="true"></span>' + parts.join(" · ");
+                    el.hidden = false;
+                });
             });
         })();
     </script>
