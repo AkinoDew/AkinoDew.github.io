@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mini Transformer, Built From Scratch · Project | AkinoDew</title>
-    <meta name="description" content="A small Transformer built from scratch in PyTorch with Claude Code, step by step, to turn messy dates into clean data: real attention maps, tested against a rule-based parser, and deployed as a two-key hybrid with zero silent errors.">
+    <title>Mini Transformer, Built with Claude Code · Project | AkinoDew</title>
+    <meta name="description" content="A small Transformer built from scratch in PyTorch with Claude Code to turn messy dates into clean data: real attention maps, tested against a rule-based parser, and deployed as a two-key hybrid with zero silent errors.">
 
     <link rel="icon" type="image/png" href="../../assets/akinodew-crest.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
         .analysis-head { grid-template-columns: 9rem minmax(0, 1fr); }
         .head-thumb { width: 9rem; aspect-ratio: 1; object-fit: cover; object-position: 38% 50%; background: #0e1420; }
         .analysis-body { max-width: none; }
-        .analysis-body p, .analysis-body li, .analysis-verdict p:not(.label), .map-note p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+        .analysis-body p, .analysis-body li, .analysis-verdict p:not(.label), .map-note p { text-align: justify; hyphens: none; -webkit-hyphens: none; overflow-wrap: normal; word-break: normal; }
         .wide { max-width: 100%; margin: 2rem 0; }
         .figure img { display: block; width: 100%; max-width: 760px; height: auto; }
         .table td.num { font-family: var(--sans); font-style: normal; font-weight: 700; font-size: 0.86rem; white-space: nowrap; }
@@ -108,8 +108,8 @@
                     <img class="head-thumb" src="attention-card.svg" alt="" width="144" height="144">
                     <div>
                         <p class="kicker">AI/ML project · built and tested</p>
-                        <h1>Mini Transformer, Built From Scratch</h1>
-                        <p class="paper-meta">Built by AkinoDew with Claude Code · PyTorch, no pre-built Transformer layers · 242,736 parameters · trained on a free Colab T4 GPU · Companion to <a href="../../research/attention-is-all-you-need.html">the analysis of <em>Attention Is All You Need</em></a> · <a href="../../#contact">Code available on request</a></p>
+                        <h1>Mini Transformer, Built with Claude Code</h1>
+                        <p class="paper-meta">Built with Claude Code (Opus 5.5) · PyTorch, no pre-built Transformer layers · 242,736 parameters · trained on a free Colab T4 GPU · Companion to <a href="../../research/attention-is-all-you-need.html">the analysis of <em>Attention Is All You Need</em></a> · <a href="../../#contact">Code available on request</a></p>
                         <ul class="paper-tags">
                             <li class="tag tag-red">Transformers</li>
                             <li class="tag tag-teal">Built with Claude Code</li>
@@ -122,7 +122,7 @@
 
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
-                    <p>A Transformer I built from scratch with Claude Code, step by step, learned the date formats it studied (93.8%) but not the ones it never saw (35.4%), and a rule-based parser beat it on both. Used together as a two-key check, they made zero silent errors. Its attention maps look sensible even when its answer is wrong.</p>
+                    <p>A Transformer built from scratch with Claude Code learned the date formats it studied (93.8%) but not the ones it never saw (35.4%), and a rule-based parser beat it on both. Used together as a two-key check, they made zero silent errors. Its attention maps look sensible even when its answer is wrong.</p>
                 </div>
 
                 <div class="spec" aria-label="Model at a glance">
@@ -158,7 +158,7 @@
 
                     <h2>2. What was built</h2>
                     <ul>
-                        <li><strong>Every layer written out, no shortcuts.</strong> Scaled dot-product attention, multi-head attention, sine and cosine positional encodings, encoder and decoder layers, masking and a greedy decoder. No <code>nn.Transformer</code>. The code was written step by step with Claude Code; I ran, checked and questioned each step in Colab.</li>
+                        <li><strong>Every layer written out, no shortcuts.</strong> Scaled dot-product attention, multi-head attention, sine and cosine positional encodings, encoder and decoder layers, masking and a greedy decoder. No <code>nn.Transformer</code>.</li>
                         <li><strong>Data I can trust.</strong> A seeded generator writes dates in 9 formats. The model studies 7 of them; 2 (year-first, and dates with a weekday) are held back for a final exam it has never seen. No exam question appears in the training data.</li>
                         <li><strong>Unknown input is flagged, not crashed.</strong> Characters the model never studied become an <code>&lt;unk&gt;</code> token and are logged for review. In the unseen exam, about 1 in 5 dates contained one.</li>
                         <li><strong>A fair baseline.</strong> The <code>dateutil</code> parser with day-first set, the rule-based option a business would try first.</li>
@@ -225,7 +225,7 @@
                     </ul>
 
                     <h2>6. How this was built</h2>
-                    <p>This project was built with <strong>Claude Code</strong>, Anthropic's AI coding assistant, working as a guide. It proposed and wrote the code one step at a time and explained each piece before we moved on. My part was to run every step myself in Colab, check the outputs, question what did not make sense, and make the calls that shaped the result: flagging unknown characters instead of letting the pipeline crash, keeping a hidden exam of unseen formats, choosing the two-key hybrid over either system alone, and deciding which assumptions need a named owner. This page was also drafted with Claude's help and reviewed by me. Working this way is itself part of the lesson: it is how most teams will adopt AI, with a person accountable for every decision the tools help make.</p>
+                    <p>Claude Code was the guide; the decisions were mine. I ran every step in Colab, checked the outputs, questioned what did not make sense, and made the calls that shaped the result: flagging unknown characters instead of letting the pipeline crash, keeping a hidden exam of unseen formats, choosing the two-key hybrid over either system alone, and deciding which assumptions need a named owner. This page was also drafted with Claude's help and reviewed by me. Working this way is part of the lesson: it is how most teams will adopt AI, with a person accountable for every decision the tools help make.</p>
 
                     <h2>7. What I learned</h2>
                     <p>Most of the work was not the model. It was building data I could trust, keeping a real exam hidden, and setting up a baseline that made the result mean something. The most useful finding came from comparing failures, not scores: two imperfect systems, checked against each other, beat either one alone.</p>
@@ -249,6 +249,8 @@
         </div>
     </footer>
 
+    <script>window.goatcounter = { path: "/akinodew/projects/mini-transformer" };</script>
+    <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     <script>
     (function () {
         // Attention weights exported from the trained model (attention_examples.json)
