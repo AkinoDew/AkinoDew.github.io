@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="Libre Franklin, Helvetica, Arial, sans-serif">
+<rect width="960" height="480" fill="#0e1420"/>
+<text x="60" y="92" font-size="15" font-weight="700" letter-spacing="2" fill="#a9a39b">EXACT-MATCH ACCURACY · 1,000 TEST DATES EACH</text>
+<text x="60" y="145" font-size="22" font-weight="600" fill="#f5f0e8">Formats it studied</text>
+<line x1="60.0" y1="169" x2="60.0" y2="281" stroke="#2a3346" stroke-width="1"/>
+<text x="60.0" y="299" font-size="12" fill="#a9a39b" text-anchor="middle">0%</text>
+<line x1="250.0" y1="169" x2="250.0" y2="281" stroke="#2a3346" stroke-width="1"/>
+<text x="250.0" y="299" font-size="12" fill="#a9a39b" text-anchor="middle">50%</text>
+<line x1="440.0" y1="169" x2="440.0" y2="281" stroke="#2a3346" stroke-width="1"/>
+<text x="440.0" y="299" font-size="12" fill="#a9a39b" text-anchor="middle">100%</text>
+<rect x="60" y="175" width="356.4" height="34" rx="4" fill="#e0675a"/>
+<text x="72" y="198.12" font-size="16" font-weight="700" fill="#0e1420">Transformer · 93.8%</text>
+<rect x="60" y="231" width="367.8" height="34" rx="4" fill="#4d8ee0"/>
+<text x="72" y="254.12" font-size="16" font-weight="700" fill="#0e1420">Rules · 96.8%</text>
+<text x="520" y="145" font-size="22" font-weight="600" fill="#f5f0e8">Formats it never saw</text>
+<line x1="520.0" y1="169" x2="520.0" y2="281" stroke="#2a3346" stroke-width="1"/>
+<text x="520.0" y="299" font-size="12" fill="#a9a39b" text-anchor="middle">0%</text>
+<line x1="710.0" y1="169" x2="710.0" y2="281" stroke="#2a3346" stroke-width="1"/>
+<text x="710.0" y="299" font-size="12" fill="#a9a39b" text-anchor="middle">50%</text>
+<line x1="900.0" y1="169" x2="900.0" y2="281" stroke="#2a3346" stroke-width="1"/>
+<text x="900.0" y="299" font-size="12" fill="#a9a39b" text-anchor="middle">100%</text>
+<rect x="520" y="175" width="134.5" height="34" rx="4" fill="#e0675a"/>
+<text x="664.52" y="198.12" font-size="16" font-weight="700" fill="#f5f0e8">Transformer · 35.4%</text>
+<rect x="520" y="231" width="317.7" height="34" rx="4" fill="#4d8ee0"/>
+<text x="532" y="254.12" font-size="16" font-weight="700" fill="#0e1420">Rules · 83.6%</text>
+<line x1="60" y1="369" x2="900" y2="369" stroke="#2a3346"/>
+<text x="60" y="405" font-size="22" font-weight="600" fill="#f5f0e8">Both together, two-key check: <tspan font-weight="800">0 silent errors</tspan></text>
+<text x="60" y="435" font-size="15" fill="#a9a39b">Auto-approve only when rules and model agree; everything else goes to a person.</text>
+</svg>
