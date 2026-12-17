@@ -525,7 +525,7 @@
                             the full dashboard and the field report from one app.
                         </p>
 
-                        <p class="project-stats" data-views="/coffee-strategy-app/" data-scans="/coffee-strategy-app/report-scan" hidden></p>
+                        <p class="project-stats" data-views="/coffee-strategy-app/,/coffee-strategy-dashboard/" data-scans="/coffee-strategy-app/report-scan" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
@@ -659,6 +659,20 @@
 
     </main>
 
+    <!-- Site view counts (GoatCounter), below Contact -->
+    <section class="site-stats" aria-label="AkinoDew website view counts">
+        <div class="container">
+            <div class="site-stats-row">
+                <p class="project-stats" id="site-stats" hidden></p>
+                <button type="button" class="star-btn" id="star-btn" aria-pressed="false">
+                    <span class="star-icon" aria-hidden="true">☆</span>
+                    <span class="star-text">Found this helpful? Leave a star</span>
+                    <span class="star-count" id="star-count" hidden></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
     <footer class="footer">
         <div class="container footer-inner">
             <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved.</p>
@@ -669,11 +683,28 @@
 
     <!-- Visit counts (GoatCounter, the same counter as the project pages). Every project card shows its views, trailer plays and report QR scans. -->
     <style>
-        .project-stats { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 5px 12px; border: 1px solid #cfe3df;
-                         border-radius: 999px; font-size: 13px; color: #0b4f4a; background: #f0f7f5; }
-        .project-stats .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #0f766e; animation: livepulse 2s infinite; }
+        .project-stats { display: inline-flex; align-items: center; gap: 8px; width: fit-content; max-width: 100%; align-self: flex-start;
+                         margin: 0 0 14px; padding: 5px 12px; border: 1px solid #cde9d6;
+                         border-radius: 999px; font-size: 13px; color: #2f6b46; background: #eef8f1; }
+        .project-stats .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #5fb67f; animation: livepulse 2s infinite; }
         .project-stats[hidden] { display: none; }
-        @keyframes livepulse { 0% { box-shadow: 0 0 0 0 rgba(15,118,110,.5); } 70% { box-shadow: 0 0 0 8px rgba(15,118,110,0); } 100% { box-shadow: 0 0 0 0 rgba(15,118,110,0); } }
+        .site-stats { padding: 40px 0 36px; text-align: center; }
+        .site-stats .project-stats { margin: 0; }
+        .site-stats .wave { display: inline-block; font-size: 16px; line-height: 1; transform-origin: 70% 80%; animation: wave 2.6s ease-in-out infinite; }
+        .site-stats #site-stats b { font-size: 14px; }
+        @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20% { transform: rotate(-8deg); } 40% { transform: rotate(-4deg); } 50% { transform: rotate(10deg); } }
+        .site-stats #site-stats, .star-btn { min-height: 34px; box-sizing: border-box; }
+        .site-stats-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
+        .star-btn { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border: 1px solid #cde9d6; border-radius: 999px;
+                    background: #fff; color: #2f6b46; font: inherit; font-size: 13px; cursor: pointer; transition: background .2s, transform .15s; }
+        .star-btn:hover { background: #eef8f1; }
+        .star-btn:active { transform: scale(.96); }
+        .star-btn .star-icon { font-size: 16px; line-height: 1; color: #e0a526; }
+        .star-btn .star-count { font-weight: 700; }
+        .star-btn[aria-pressed="true"] { background: #eef8f1; cursor: default; }
+        .star-btn.pop .star-icon { animation: starpop .5s ease; }
+        @keyframes starpop { 0% { transform: scale(1); } 40% { transform: scale(1.6) rotate(-12deg); } 100% { transform: scale(1); } }
+        @keyframes livepulse { 0% { box-shadow: 0 0 0 0 rgba(95,182,127,.5); } 70% { box-shadow: 0 0 0 8px rgba(95,182,127,0); } 100% { box-shadow: 0 0 0 0 rgba(95,182,127,0); } }
     </style>
     <script>window.goatcounter = { path: "/akinodew" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -691,9 +722,50 @@
             });
             // Show views, trailer plays and report QR scans on each project card, once a number is available
             var base = "https://shabcoffee.goatcounter.com/counter/";
-            var get = function (p) { return p ? fetch(base + p + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null); };
+            var getOne = function (p) { return fetch(base + p + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+            // A comma-separated list of paths is added up into one total
+            var get = function (list) {
+                if (!list) return Promise.resolve(null);
+                return Promise.all(list.split(",").map(function (p) { return getOne(p.trim()); })).then(function (all) {
+                    var n = 0, any = false;
+                    all.forEach(function (r) { if (r && r.count) { any = true; n += parseInt(String(r.count).replace(/\D/g, ""), 10) || 0; } });
+                    return any ? { count: String(n) } : null;
+                });
+            };
             var label = function (res, one, many) { return res && res.count && res.count !== "0" ? "<b>" + res.count + "</b> " + (res.count === "1" ? one : many) : null; };
-            document.querySelectorAll(".project-stats").forEach(function (el) {
+            // Bottom of the page: every view GoatCounter has counted across the whole website
+            getOne("TOTAL").then(function (r) {
+                if (!r || !r.count || r.count === "0") return;
+                var el = document.getElementById("site-stats");
+                el.innerHTML = '<span class="wave" aria-hidden="true">👋</span><b>' + r.count + '</b>';
+                el.setAttribute("aria-label", r.count + " website views");
+                el.title = r.count + " website views";
+                el.hidden = false;
+            });
+            // Star: one per visitor (remembered in this browser), counted in GoatCounter as /akinodew/star
+            (function () {
+                var btn = document.getElementById("star-btn"), countEl = document.getElementById("star-count");
+                if (!btn) return;
+                var KEY = "akinodew-starred", stars = 0;
+                var show = function () { if (stars > 0) { countEl.textContent = stars; countEl.hidden = false; } };
+                var markStarred = function () {
+                    btn.setAttribute("aria-pressed", "true");
+                    btn.querySelector(".star-icon").textContent = "★";
+                    btn.querySelector(".star-text").textContent = "Thanks for the star!";
+                };
+                var starred = false;
+                try { starred = localStorage.getItem(KEY) === "1"; } catch (e) {}
+                if (starred) markStarred();
+                get("/akinodew/star").then(function (r) { if (r && r.count) { stars = parseInt(r.count, 10) || 0; show(); } });
+                btn.addEventListener("click", function () {
+                    if (btn.getAttribute("aria-pressed") === "true") return;
+                    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/akinodew/star", title: "AkinoDew star", event: true });
+                    try { localStorage.setItem(KEY, "1"); } catch (e) {}
+                    stars += 1; show(); markStarred();
+                    btn.classList.add("pop");
+                });
+            })();
+            document.querySelectorAll(".project-stats[data-views], .project-stats[data-scans]").forEach(function (el) {
                 Promise.all([get(el.dataset.views), get(el.dataset.plays), get(el.dataset.scans)]).then(function (res) {
                     var parts = [label(res[0], "view", "views"), label(res[1], "trailer play", "trailer plays"), label(res[2], "report scan", "report scans")].filter(Boolean);
                     if (!parts.length) return;
