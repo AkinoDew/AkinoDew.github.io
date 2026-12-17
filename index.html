@@ -418,7 +418,7 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
-                            <a href="https://github.com/DewPoint-Analytics/hexlah" class="btn btn-line" target="_blank" rel="noopener">View on GitHub</a>
+                            <a href="#contact" class="btn btn-line">Code available on request</a>
                             <span class="project-count" data-views="/hexlah,/hexlah/?trailer=" data-plays="trailer-open,hexlah/trailer-play" data-scans="/hexlah/report-scan" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
@@ -442,7 +442,7 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
-                            <a href="https://github.com/DewPoint-Analytics/coffee-strategy-app" class="btn btn-line" target="_blank" rel="noopener">View on GitHub</a>
+                            <a href="#contact" class="btn btn-line">Code available on request</a>
                             <span class="project-count" data-views="/coffee-strategy-app,/coffee-strategy-dashboard,/coffee-strategy-dashboard/?from=app,/3DCoffeeHub,/3DCoffeeHub/?from=app" data-scans="/report-scan" data-links="/report-link" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
@@ -478,8 +478,8 @@
 
                     <article class="project">
                         <a class="project-media" href="projects/mini-transformer/">
-                            <img src="projects/mini-transformer/results-card.svg"
-                                alt="Accuracy chart: the Transformer scores 93.8% on formats it studied and 35.4% on unseen ones; rules score 96.8% and 83.6%; together, zero silent errors"
+                            <img src="projects/mini-transformer/attention-card.svg"
+                                alt="Real attention map: to write 2026-03-03 the model looks at 2026, March and 3rd in the messy input"
                                 width="960" height="480" loading="lazy"
                                 style="display:block;width:100%;max-width:100%;height:auto">
                         </a>
@@ -488,12 +488,12 @@
                         <h3>Mini Transformer, Built From Scratch</h3>
                         <p>
                             The architecture from <em>Attention Is All You Need</em>, written layer by layer
-                            in PyTorch to turn messy dates into clean data. It lost to plain rules on its own,
-                            but paired with them as a two-key check it made zero silent errors.
+                            in PyTorch to turn messy dates into clean data. See where it looks, where it fails,
+                            and why pairing it with plain rules gave zero silent errors.
                         </p>
 
                         <div class="actions">
-                            <a href="projects/mini-transformer/" class="btn btn-dark">See the results</a>
+                            <a href="projects/mini-transformer/" class="btn btn-dark">See where it looks</a>
                             <a href="research/attention-is-all-you-need.html" class="btn btn-line">Read the paper analysis</a>
                         </div>
                     </article>
@@ -529,7 +529,7 @@
                                 <p class="paper-meta">Ashish Vaswani, Noam Shazeer, Niki Parmar, +5 authors · Jun 2017</p>
                                 <p class="paper-excerpt">Introduces the Transformer, a translation model built only on attention, with no recurrence or convolution. It beat every earlier English-German result by over 2 BLEU and set a new single-model best for English-French, at a fraction of the training cost.</p>
                                 <ul class="paper-tags">
-                                    <li class="tag tag-red">Transformers</li>
+                                    <li class="tag tag-red tag-link" role="link" tabindex="0" data-href="projects/mini-transformer/" title="See the Mini Transformer I built from this paper">Transformers: see my build <span aria-hidden="true">→</span></li>
                                     <li class="tag tag-teal">Machine translation</li>
                                     <li class="tag">Self-attention</li>
                                     <li class="tag">Deep learning</li>
@@ -836,6 +836,18 @@
                 });
             });
         })();
+    </script>
+    <style>
+        .tag-link { cursor: pointer; transition: background-color 0.15s, color 0.15s; }
+        .tag-link:hover, .tag-link:focus-visible { background: var(--red); color: #fff; outline: none; }
+    </style>
+    <script>
+        // A tag inside the paper card that opens a different page than the card itself
+        document.querySelectorAll('.tag-link[data-href]').forEach(function (tag) {
+            function go(e) { e.preventDefault(); e.stopPropagation(); window.location.href = tag.dataset.href; }
+            tag.addEventListener('click', go);
+            tag.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') go(e); });
+        });
     </script>
 </body>
 </html>
