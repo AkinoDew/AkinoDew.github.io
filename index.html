@@ -488,7 +488,7 @@
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
                                 aria-label="Hexlah trailer"
-                                data-play-path="/hexlah/trailer-play">
+                                data-play-path="hexlah/trailer-play">
                             </video>
                         </div>
 
@@ -500,7 +500,7 @@
                             out-earns Kuala Lumpur.
                         </p>
 
-                        <p class="project-stats" data-views="/hexlah/" data-plays="/hexlah/trailer-play" data-scans="/hexlah/report-scan" hidden></p>
+                        <p class="project-stats" data-views="/hexlah,/hexlah/?trailer=" data-plays="trailer-open,hexlah/trailer-play" data-scans="/hexlah/report-scan" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
@@ -525,7 +525,7 @@
                             the full dashboard and the field report from one app.
                         </p>
 
-                        <p class="project-stats" data-views="/coffee-strategy-app/,/coffee-strategy-dashboard/" data-scans="/coffee-strategy-app/report-scan" hidden></p>
+                        <p class="project-stats" data-views="/coffee-strategy-app,/coffee-strategy-dashboard,/coffee-strategy-dashboard/?from=app,/3DCoffeeHub,/3DCoffeeHub/?from=app" data-scans="/report-scan" data-links="/report-link" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
@@ -543,7 +543,7 @@
                                 controls playsinline preload="none"
                                 aria-label="MyRasa SmartMart trailer"
                                 id="myrasa2-trailer"
-                                data-play-path="/myrasa2/trailer-play">
+                                data-play-path="myrasa2/trailer-play">
                             </video>
                         </div>
 
@@ -556,7 +556,7 @@
                             Hypothetical data.
                         </p>
 
-                        <p class="project-stats" id="myrasa2-stats" data-views="/myrasa2/dashboard/" data-plays="/myrasa2/trailer-play" data-scans="/myrasa2/report-scan" hidden></p>
+                        <p class="project-stats" id="myrasa2-stats" data-views="/myrasa2/dashboard" data-plays="myrasa2/trailer-play" data-scans="/myrasa2/report-scan" data-links="/myrasa2/report-link" hidden></p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" class="btn btn-dark" target="_blank" rel="noopener">Open dashboard</a>
@@ -722,7 +722,7 @@
             });
             // Show views, trailer plays and report QR scans on each project card, once a number is available
             var base = "https://shabcoffee.goatcounter.com/counter/";
-            var getOne = function (p) { return fetch(base + p + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+            var getOne = function (p) { return fetch(base + encodeURIComponent(p) + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
             // A comma-separated list of paths is added up into one total
             var get = function (list) {
                 if (!list) return Promise.resolve(null);
@@ -756,18 +756,28 @@
                 var starred = false;
                 try { starred = localStorage.getItem(KEY) === "1"; } catch (e) {}
                 if (starred) markStarred();
-                get("/akinodew/star").then(function (r) { if (r && r.count) { stars = parseInt(r.count, 10) || 0; show(); } });
+                // GoatCounter caches counts for up to four hours, so a new star can take a while to appear there.
+                // Remember the count this visitor saw after starring, and never show less than that.
+                var seen = 0;
+                try { seen = parseInt(localStorage.getItem(KEY + "-count"), 10) || 0; } catch (e) {}
+                if (starred) { stars = Math.max(seen, 1); show(); }
+                get("akinodew/star").then(function (r) {
+                    var server = r && r.count ? parseInt(r.count, 10) || 0 : 0;
+                    stars = Math.max(stars, server, starred ? Math.max(seen, 1) : 0);
+                    show();
+                });
                 btn.addEventListener("click", function () {
                     if (btn.getAttribute("aria-pressed") === "true") return;
                     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/akinodew/star", title: "AkinoDew star", event: true });
                     try { localStorage.setItem(KEY, "1"); } catch (e) {}
-                    stars += 1; show(); markStarred();
+                    starred = true; stars += 1; show(); markStarred();
+                    try { localStorage.setItem(KEY + "-count", String(stars)); } catch (e) {}
                     btn.classList.add("pop");
                 });
             })();
             document.querySelectorAll(".project-stats[data-views], .project-stats[data-scans]").forEach(function (el) {
-                Promise.all([get(el.dataset.views), get(el.dataset.plays), get(el.dataset.scans)]).then(function (res) {
-                    var parts = [label(res[0], "view", "views"), label(res[1], "trailer play", "trailer plays"), label(res[2], "report scan", "report scans")].filter(Boolean);
+                Promise.all([get(el.dataset.views), get(el.dataset.plays), get(el.dataset.scans), get(el.dataset.links)]).then(function (res) {
+                    var parts = [label(res[0], "view", "views"), label(res[1], "trailer play", "trailer plays"), label(res[2], "report scan", "report scans"), label(res[3], "report click", "report clicks")].filter(Boolean);
                     if (!parts.length) return;
                     el.innerHTML = '<span class="live-dot" aria-hidden="true"></span>' + parts.join(" · ");
                     el.hidden = false;
