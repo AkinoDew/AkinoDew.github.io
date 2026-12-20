@@ -35,7 +35,6 @@
                 <a href="#projects">Projects</a>
                 <a href="#research">AI research</a>
                 <a href="#case-studies">Case studies</a>
-                <a href="#writing">Writing</a>
                 <a href="#contact">Contact</a>
             </nav>
         </div>
@@ -285,19 +284,10 @@
                             how leaders read it.
                         </p>
                     </div>
-                    <div>
-                        <p class="label">The work</p>
-                        <p>
-                            <strong>Case studies</strong> analysed in depth.
-                            <strong>AI research papers</strong> read closely.
-                            <strong>Projects</strong> rebuilt from the field's best work.
-                        </p>
-                    </div>
                 </div>
 
                 <dl class="brief-stats">
                     <div><dt>15</dt><dd>strategy simulation runs, each an experiment</dd></div>
-                    <div><dt>28+</dt><dd>case studies, from Uber to the Facebook IPO</dd></div>
                     <div><dt>1,284</dt><dd>hexes in an economic atlas of Malaysia</dd></div>
                     <div><dt>41</dt><dd>data lenses on official statistics</dd></div>
                 </dl>
@@ -350,19 +340,22 @@
                         <ul class="pillars">
                             <li>
                                 <strong>Case studies.</strong> Real business decisions taken
-                                apart in depth: what was at stake, what was chosen, and what
-                                it teaches. Each is written up as a Harvard-style report and deck.
+                                apart in depth: the facts and pressures at the time, the options
+                                on the table, what was chosen and why, and what the numbers show
+                                happened next. Each ends with the lesson that carries over to
+                                other companies.
                             </li>
                             <li>
                                 <strong>AI research papers.</strong> Landmark papers read
-                                closely and summarised in my own words: what was asked, what
-                                was shown, and what it changes.
+                                closely and critically: what was demonstrated, what was only
+                                claimed, and which research gaps remain open.
                             </li>
                             <li>
                                 <strong>Projects.</strong> Built in the spirit of the field's
                                 great minds: studying their work, rebuilding it to understand
                                 it, then extending it into something of my own. Hexlah began
-                                this way, from Andrej Karpathy's USACiv renderer.
+                                this way, from Andrej Karpathy's USACiv renderer. The newest test
+                                the gaps a paper leaves open, as the Mini Transformer does.
                             </li>
                         </ul>
 
@@ -407,7 +400,6 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
-                            <a href="#contact" class="btn btn-line">Code available on request</a>
                             <span class="project-count" data-views="/hexlah,/hexlah/?trailer=" data-plays="trailer-open,hexlah/trailer-play" data-scans="/hexlah/report-scan" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
@@ -431,8 +423,7 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
-                            <a href="#contact" class="btn btn-line">Code available on request</a>
-                            <span class="project-count" data-views="/coffee-strategy-app,/coffee-strategy-dashboard,/coffee-strategy-dashboard/?from=app,/3DCoffeeHub,/3DCoffeeHub/?from=app" data-scans="/report-scan" data-links="/report-link" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <span class="project-count" data-views="/coffee-strategy-app,/coffee-strategy-dashboard,/coffee-strategy-dashboard/?from=app,/coffee-strategy-dashboard/?ref=streamlit&amp;from=app,/coffee-strategy-dashboard-scan,/3DCoffeeHub,/3DCoffeeHub/?from=app,/3DCoffeeHub/?ref=streamlit&amp;from=app" data-scans="/report-scan" data-links="/report-link" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
 
@@ -501,7 +492,7 @@
             <div class="container">
                 <div class="section-top">
                     <p class="kicker">AI research papers</p>
-                    <h2>Separating what was demonstrated from what was claimed</h2>
+                    <h2>Where the paper ends, the work begins</h2>
                 </div>
 
                 <!--
@@ -558,7 +549,41 @@
                     <h2>Test decisions against the facts available at the time</h2>
                 </div>
 
-                <p class="source">Case write-ups are in preparation and will be added here as they are published.</p>
+                <!-- Case tiles. When an analysis is published, turn its <div class="case is-soon"> into <a class="case" href="case-studies/SLUG.html"> and remove the "soon" line. -->
+                <ul class="cases">
+                    <li>
+                        <div class="case is-soon">
+                            <p class="case-sector">Retail</p>
+                            <h3 class="case-name">H&amp;M</h3>
+                            <p class="case-q">A stumble in China</p>
+                            <p class="case-soon">Analysis coming soon</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="case is-soon">
+                            <p class="case-sector">Automotive</p>
+                            <h3 class="case-name">Ford</h3>
+                            <p class="case-q">The arithmetic of the Pinto</p>
+                            <p class="case-soon">Analysis coming soon</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="case is-soon">
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">BlackBerry</h3>
+                            <p class="case-q">A lost decade</p>
+                            <p class="case-soon">Analysis coming soon</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="case is-soon">
+                            <p class="case-sector">Toys</p>
+                            <h3 class="case-name">LEGO</h3>
+                            <p class="case-q">Back from the brink</p>
+                            <p class="case-soon">Analysis coming soon</p>
+                        </div>
+                    </li>
+                </ul>
 
                 <!-- Exhibit 1 (case studies by discipline), hidden for now. Restore by removing this comment wrapper.
                 <div class="exhibit">
@@ -603,36 +628,6 @@
             </div>
         </section>
 
-        <!-- Writing -->
-        <section id="writing" class="section">
-            <div class="container">
-                <div class="section-top">
-                    <p class="kicker">Writing · Three areas of focus</p>
-                    <h2>Analysis that shows its working</h2>
-                </div>
-
-                <div class="rules">
-                    <article>
-                        <p class="rule-num">01</p>
-                        <h3>Business cases, analysed</h3>
-                        <p>From the facts of the case to a clear, defensible recommendation.</p>
-                        <p class="status">Articles forthcoming</p>
-                    </article>
-                    <article>
-                        <p class="rule-num">02</p>
-                        <h3>AI research papers, explained</h3>
-                        <p>What a paper set out to do, what it found, and why it matters outside the lab.</p>
-                        <p class="status">Articles forthcoming</p>
-                    </article>
-                    <article>
-                        <p class="rule-num">03</p>
-                        <h3>Playable data, behind the build</h3>
-                        <p>How each project was made: the data, the decisions and what the numbers revealed.</p>
-                        <p class="status">Articles forthcoming</p>
-                    </article>
-                </div>
-            </div>
-        </section>
 
         <!-- Contact -->
         <section id="contact" class="section">
@@ -692,6 +687,29 @@
 
     <!-- Visit counts (GoatCounter, the same counter as the project pages). Every project card shows its views, trailer plays and report QR scans. -->
     <style>
+
+        /* Case study tiles */
+        .cases { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+        .case { display: flex; flex-direction: column; height: 100%; padding: 1.4rem 1.3rem 1.2rem; border: 1px solid var(--rule); border-top: 3px solid var(--red); background: var(--paper); color: var(--ink); text-decoration: none; transition: border-color 0.15s, transform 0.15s; }
+        a.case:hover, a.case:focus-visible { border-color: var(--ink); transform: translateY(-2px); }
+        .case-sector { font-family: var(--sans); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); margin: 0; }
+        .case-name { font-family: var(--serif); font-weight: 600; font-size: 2rem; line-height: 1.1; margin: 0.6rem 0 0.4rem; }
+        .case-q { font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--muted); margin: 0 0 1.2rem; }
+        .case-soon { margin: auto 0 0; font-family: var(--sans); font-size: 0.78rem; color: var(--soft); }
+        .case.is-soon { opacity: 0.92; }
+        .brief-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .brief-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        #about .prose p, #about .pillars li { text-align: justify; hyphens: none; -webkit-hyphens: none; }
+        @media (max-width: 900px) { .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 720px) {
+            .brief-stats, .brief-cols { grid-template-columns: 1fr; }
+            #about .prose p, #about .pillars li { text-align: left; }
+        }
+        /* Contact heading on one line on desktop */
+        @media (min-width: 900px) {
+            .nudge { max-width: 60rem; }
+            .nudge h2 { white-space: nowrap; font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+        }
         .project-stats { display: inline-flex; align-items: center; gap: 8px; width: fit-content; max-width: 100%; align-self: flex-start;
                          margin: 0 0 14px; padding: 5px 12px; border: 1px solid #cde9d6;
                          border-radius: 999px; font-size: 13px; color: #2f6b46; background: #eef8f1; }
