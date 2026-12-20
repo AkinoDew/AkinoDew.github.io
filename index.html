@@ -423,7 +423,7 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
-                            <span class="project-count" data-views="/coffee-strategy-app,/coffee-strategy-dashboard,/coffee-strategy-dashboard/?from=app,/coffee-strategy-dashboard/?ref=streamlit&amp;from=app,/coffee-strategy-dashboard-scan,/3DCoffeeHub,/3DCoffeeHub/?from=app,/3DCoffeeHub/?ref=streamlit&amp;from=app" data-scans="/report-scan" data-links="/report-link" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <span class="project-count" data-coffee hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
 
@@ -741,6 +741,8 @@
     </style>
     <script>window.goatcounter = { path: "/akinodew" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <!-- Coffee Strategy App views: the shared total its own pages show (read only, does not add a view) -->
+    <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
     <script>
         (function () {
             // Count each trailer play once per page view
@@ -802,6 +804,18 @@
             })();
             // Each project card: one number, the total of its views, trailer plays, report scans and report clicks
             document.querySelectorAll(".project-count").forEach(function (el) {
+                // Coffee Strategy App: the same shared total its app, dashboard and 3D café show
+                if (el.hasAttribute("data-coffee")) {
+                    if (!window.coffeeViews) return;
+                    window.coffeeViews.then(function (n) {
+                        if (!n) return;
+                        el.querySelector(".pc-num").textContent = n.toLocaleString("en");
+                        el.title = n + " views across the app, dashboard, 3D café and report";
+                        el.setAttribute("aria-label", el.title);
+                        el.hidden = false;
+                    });
+                    return;
+                }
                 Promise.all([get(el.dataset.views), get(el.dataset.plays), get(el.dataset.scans), get(el.dataset.links)]).then(function (res) {
                     var n = res.reduce(function (sum, r) { return sum + (r && r.count ? parseInt(r.count, 10) || 0 : 0); }, 0);
                     if (!n) return;
