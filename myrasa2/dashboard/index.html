@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyRasa SmartMart – KPI Dashboard</title>
+
+  <!-- Chart.js: draws the charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+  <style>
+    /* ---------- Colours and base styles ---------- */
+    :root {
+      --navy: #0b1f33;
+      --teal-dark: #0b4f4a;
+      --teal: #0f766e;        /* accent: SmartStore */
+      --green: #16a34a;
+      --grey: #94a3b8;        /* comparison: Standard */
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --rule: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* ---------- Header ---------- */
+    /* ---------- Header: matches the README banner ---------- */
+    header {
+      position: relative; overflow: hidden; color: #fff;
+      background:
+        radial-gradient(circle at 92% -10%, rgba(255,255,255,.06) 0 160px, transparent 161px),
+        radial-gradient(rgba(255,255,255,.08) 1.4px, transparent 1.6px) 0 0 / 22px 22px,
+        linear-gradient(120deg, var(--teal-dark), var(--teal) 55%, var(--green));
+    }
+    header .hero { max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; gap: 24px; }
+    header .hero-text { flex: 1; min-width: 0; }
+    header .pill { display: inline-block; background: #facc15; color: #0b4f4a; font-size: 12px; font-weight: 800;
+                   letter-spacing: 1.5px; padding: 4px 12px; border-radius: 999px; }
+    header h1 { margin: 10px 0 2px; font-size: 38px; font-weight: 800; letter-spacing: -.5px; line-height: 1.1; }
+    header .lede { margin: 0; font-size: 18px; color: #ccfbf1; }
+    header .facts { margin: 10px 0 0; font-size: 13px; color: #99f6e4; letter-spacing: .3px; }
+    header .hero-art { height: 170px; width: auto; flex: none; display: block; }
+    @media (max-width: 900px) { header .hero-art { display: none; } header h1 { font-size: 30px; } }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 28px 24px; }
+    #status { color: var(--muted); margin: 0 0 16px; font-size: 13px; }
+
+    /* ---------- Executive summary ---------- */
+    .summary {
+      background: var(--navy);
+      color: #e2e8f0;
+      border-radius: 14px;
+      padding: 22px 28px;
+      margin-bottom: 20px;
+    }
+    .summary h2 {
+      margin: 0 0 10px; font-size: 13px; letter-spacing: 1.5px;
+      text-transform: uppercase; color: #5eead4;
+    }
+    .summary ol { margin: 0; padding-left: 20px; }
+    .summary li { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.5; margin: 4px 0; }
+    .summary b { color: #ffffff; }
+
+    /* ---------- KPI tiles ---------- */
+    .tiles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .tile {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+      border-top: 4px solid var(--teal);
+    }
+    .tile .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
+    .tile .value { font-size: 30px; font-weight: 700; margin-top: 6px; }
+    .tile .note  { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+    /* ---------- Exhibits (board-style chart cards) ---------- */
+    .exhibit {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 22px 26px 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+      margin-top: 20px;
+    }
+    .exhibit .tag {
+      font-size: 12px; font-weight: 700; letter-spacing: 1.2px;
+      text-transform: uppercase; color: var(--teal);
+    }
+    /* The "action title": the headline states the insight, not the topic */
+    .exhibit h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700; font-size: 22px; line-height: 1.3;
+      margin: 6px 0 4px; color: var(--navy);
+    }
+    .exhibit .sub { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+    .exhibit .source {
+      border-top: 1px solid var(--rule); margin-top: 12px; padding-top: 8px;
+      font-size: 11px; color: var(--muted);
+    }
+    .chart-box { position: relative; height: 300px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .five-col { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .two-col > *, .five-col > * { min-width: 0; }   /* let charts shrink to fit their column */
+    .mini h3 { margin: 0; font-size: 13px; color: var(--text); }
+    .mini .stage { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
+    .mini .chart-box { height: 210px; margin-top: 10px; }
+    @media (max-width: 900px) {
+      .two-col, .five-col { grid-template-columns: 1fr; }
+    }
+
+    /* ---------- Legends ---------- */
+    .legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; margin-bottom: 10px; color: var(--text); }
+    .legend span::before {
+      content: ""; display: inline-block; width: 12px; height: 12px;
+      border-radius: 3px; margin-right: 6px; vertical-align: -1px;
+      background: var(--c);
+    }
+
+    /* ---------- Journey overview strip ---------- */
+    .journey { display: grid; grid-template-columns: 1fr 28px 1fr 28px 1fr; align-items: stretch; margin-bottom: 18px; }
+    .journey > * { min-width: 0; }
+    .stage-card { border-radius: 12px; padding: 14px 16px; border-top: 5px solid var(--c); background: #f8fafc; }
+    .stage-card h3 { margin: 0 0 8px; font-size: 15px; color: var(--navy); }
+    .stage-card .kpi { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-top: 1px solid var(--rule); font-size: 13px; }
+    .stage-card .kpi:first-of-type { border-top: none; }
+    .stage-card .kpi b { font-size: 15px; }
+    .stage-card .cmp { display: block; font-size: 11px; color: var(--muted); }
+    .arrow { display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 22px; }
+
+    /* ---------- TOE panel ---------- */
+    .toe { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .toe > * { min-width: 0; }
+    .toe-card { border: 1px solid var(--rule); border-radius: 12px; padding: 16px; }
+    .toe-head { display: flex; align-items: center; gap: 10px; }
+    .toe-letter {
+      width: 34px; height: 34px; border-radius: 8px; background: var(--navy); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px;
+    }
+    .toe-head h3 { margin: 0; font-size: 16px; color: var(--navy); }
+    .toe-head p { margin: 0; font-size: 12px; color: var(--muted); }
+    .toe-nums { display: flex; gap: 18px; margin: 14px 0 6px; }
+    .toe-nums div { font-size: 12px; color: var(--muted); }
+    .toe-nums b { display: block; font-size: 24px; color: var(--text); }
+    .toe-nums .smart b { color: var(--teal); }
+    .toe-gap { font-size: 13px; margin-bottom: 8px; }
+    .toe-card .chart-box { height: 190px; }
+    .toe-link { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .toe-link b { color: var(--text); }
+    @media (max-width: 900px) { .toe, .journey { grid-template-columns: 1fr; } .arrow { transform: rotate(90deg); } }
+
+    /* ---------- Control bar (sticks to the top while scrolling) ---------- */
+    .controls {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(244, 246, 248, 0.96); backdrop-filter: blur(6px);
+      padding: 14px 0 10px; margin-bottom: 8px; border-bottom: 1px solid var(--rule);
+    }
+    .controls .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .controls .lbl { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; margin-right: 4px; }
+    .chip {
+      border: 1px solid #cbd5e1; background: #fff; color: var(--text);
+      border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer;
+      font-family: inherit; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .chip:hover { border-color: var(--teal); }
+    .chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c, #94a3b8); }
+    .chip.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .chip.play { background: var(--teal); color: #fff; border-color: var(--teal); font-weight: 600; }
+    .chip.play.on { background: #dc2626; border-color: #dc2626; }
+    select {
+      border: 1px solid #cbd5e1; border-radius: 8px; padding: 6px 10px;
+      font-size: 13px; font-family: inherit; background: #fff; color: var(--text);
+    }
+    .chip.reset { color: var(--muted); }
+
+    /* Scenario banner: explains the month you picked */
+    .banner {
+      display: none; margin-top: 4px; padding: 10px 14px; border-radius: 10px;
+      font-size: 14px; border-left: 5px solid var(--c); background: #fff;
+    }
+    .banner.show { display: block; }
+
+    /* ---------- Report call-to-action with QR code (same layout as the coffee dashboard) ---------- */
+    .report-cta { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; background: #fff;
+                  border: 1px solid var(--rule); border-top: 5px solid var(--teal); border-radius: 18px; padding: 36px 44px; margin-top: 20px; }
+    .report-cta .tag { font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
+    .report-cta h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 40px; line-height: 1.05;
+                     letter-spacing: -.02em; color: var(--navy); margin: 12px 0 12px; }
+    .report-cta h2 em { color: var(--teal); }
+    .report-cta p { color: var(--muted); margin: 0; font-size: 16px; }
+    .report-qr { margin: 0; text-align: center; }
+    .qr-link { display: inline-block; border-radius: 12px; transition: transform .2s, box-shadow .2s; }
+    .qr-link:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(15, 118, 110, .18); }
+    .report-qr img { display: block; width: 180px; height: 180px; border-radius: 12px; border: 1px solid var(--rule); background: #fff; padding: 8px; }
+    .report-qr figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; }
+    .report-cta .report-count { margin: 6px 0 0; font-size: 13px; color: var(--teal); font-weight: 600; }
+    @media (max-width: 700px) { .report-cta { grid-template-columns: 1fr; padding: 28px 22px; } .report-cta h2 { font-size: 32px; } .report-qr img { margin: 0 auto; } }
+
+    /* ---------- Live view counter (same as the coffee dashboard) ---------- */
+    .visits { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 10px; padding: 6px 14px; border: 1px solid var(--rule);
+              border-radius: 999px; background: #fff; color: var(--navy); font-size: 13px; }
+    .visits b { font-weight: 700; }
+    .visits[hidden], .report-count[hidden] { display: none; }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 0 rgba(15,118,110,.5); animation: livepulse 2s infinite; }
+    @keyframes livepulse { 70% { box-shadow: 0 0 0 8px rgba(15,118,110,0); } 100% { box-shadow: 0 0 0 0 rgba(15,118,110,0); } }
+
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px; }
+  </style>
+  <!-- Visit counting (GoatCounter). QR scans (?utm_source=qr) count as /myrasa2/dashboard-scan, other visits as /myrasa2/dashboard -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search), scan = q.get("utm_source") === "qr";
+      window.goatcounter = { path: scan ? "/myrasa2/dashboard-scan" : "/myrasa2/dashboard",
+                             referrer: scan ? "scan: qr" : (q.get("ref") ? "link: " + q.get("ref") : undefined) };
+    })();
+  </script>
+  <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <div class="hero-text">
+        <span class="pill">SMART RETAIL</span>
+        <h1>MyRasa SmartMart</h1>
+        <p class="lede">Smart Grocery Retail KPI Dashboard</p>
+        <p class="facts">21 outlets · 5 pilot SmartStores · TOE framework · Customer journey · Hypothetical data</p>
+      </div>
+      <svg class="hero-art" viewBox="680 0 600 320" aria-hidden="true">
+    <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4f4a"/>
+      <stop offset="0.55" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="hscreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="1" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <pattern id="hdots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <!-- Store front -->
+  <g transform="translate(700,40)">
+    <rect x="0" y="40" width="300" height="220" rx="10" fill="#f8fafc"/>
+    <!-- awning -->
+    <g>
+      <path d="M-10 40 L310 40 L300 0 L0 0 Z" fill="#0b4f4a"/>
+      <g>
+        <path d="M-10 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#facc15"/>
+        <path d="M30 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#ffffff"/>
+        <path d="M70 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#facc15"/>
+        <path d="M110 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#ffffff"/>
+        <path d="M150 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#facc15"/>
+        <path d="M190 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#ffffff"/>
+        <path d="M230 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#facc15"/>
+        <path d="M270 40 h40 v18 a20 20 0 0 1 -40 0 z" fill="#ffffff"/>
+      </g>
+      <text x="150" y="27" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff" letter-spacing="3">SMARTMART</text>
+    </g>
+    <!-- shelves -->
+    <g transform="translate(0,16)">
+      <rect x="20" y="92" width="150" height="6" rx="3" fill="#94a3b8"/>
+      <rect x="20" y="150" width="150" height="6" rx="3" fill="#94a3b8"/>
+      <rect x="20" y="208" width="150" height="6" rx="3" fill="#94a3b8"/>
+      <!-- produce row 1: apples, oranges -->
+      <circle cx="36" cy="80" r="11" fill="#ef4444"/><circle cx="58" cy="80" r="11" fill="#dc2626"/><circle cx="80" cy="80" r="11" fill="#ef4444"/>
+      <circle cx="108" cy="80" r="11" fill="#f97316"/><circle cx="130" cy="80" r="11" fill="#fb923c"/><circle cx="152" cy="80" r="11" fill="#f97316"/>
+      <rect x="35" y="66" width="2" height="5" fill="#166534"/><rect x="79" y="66" width="2" height="5" fill="#166534"/>
+      <!-- row 2: greens + bananas -->
+      <ellipse cx="42" cy="138" rx="18" ry="11" fill="#22c55e"/><ellipse cx="70" cy="138" rx="16" ry="11" fill="#16a34a"/>
+      <path d="M100 128 q20 26 50 4 q-26 10 -46 -10 z" fill="#facc15"/><path d="M104 132 q22 22 50 2 q-26 8 -46 -8 z" fill="#eab308"/>
+      <!-- row 3: packaged goods -->
+      <rect x="28" y="172" width="26" height="36" rx="3" fill="#0ea5e9"/><rect x="58" y="178" width="26" height="30" rx="3" fill="#8b5cf6"/>
+      <rect x="88" y="168" width="26" height="40" rx="3" fill="#14b8a6"/><rect x="118" y="176" width="40" height="32" rx="3" fill="#f59e0b"/>
+      <rect x="32" y="182" width="18" height="6" rx="2" fill="#ffffff" opacity="0.8"/><rect x="92" y="180" width="18" height="6" rx="2" fill="#ffffff" opacity="0.8"/>
+      <!-- price tags -->
+      <rect x="40" y="99" width="22" height="10" rx="2" fill="#facc15"/><rect x="112" y="99" width="22" height="10" rx="2" fill="#facc15"/>
+      <rect x="44" y="157" width="22" height="10" rx="2" fill="#22d3ee"/><rect x="112" y="157" width="22" height="10" rx="2" fill="#22d3ee"/>
+    </g>
+    <!-- self-checkout kiosk -->
+    <g transform="translate(200,90)">
+      <rect x="0" y="0" width="80" height="120" rx="8" fill="#0f172a"/>
+      <rect x="8" y="8" width="64" height="58" rx="4" fill="url(#hscreen)"/>
+      <rect x="16" y="46" width="8" height="14" fill="#0f766e"/><rect x="28" y="36" width="8" height="24" fill="#14b8a6"/>
+      <rect x="40" y="28" width="8" height="32" fill="#16a34a"/><rect x="52" y="18" width="8" height="42" fill="#22c55e"/>
+      <rect x="14" y="76" width="52" height="8" rx="4" fill="#22c55e"/>
+      <rect x="18" y="94" width="44" height="14" rx="3" fill="#334155"/>
+      <rect x="22" y="99" width="36" height="4" rx="2" fill="#ef4444" opacity="0.9"/>
+      <rect x="30" y="120" width="20" height="40" fill="#0f172a"/>
+    </g>
+  </g>
+
+  <!-- Trolley -->
+  <g transform="translate(1030,150)" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 0 h28 l26 92 h120 l24 -70 H44"/>
+    <path d="M58 104 h118"/>
+    <circle cx="74" cy="132" r="11" fill="#0b4f4a"/>
+    <circle cx="160" cy="132" r="11" fill="#0b4f4a"/>
+  </g>
+  <g transform="translate(1030,150)">
+    <circle cx="88" cy="10" r="15" fill="#ef4444"/>
+    <ellipse cx="122" cy="6" rx="20" ry="14" fill="#22c55e"/>
+    <circle cx="156" cy="12" r="13" fill="#f97316"/>
+    <rect x="96" y="-24" width="22" height="34" rx="3" fill="#0ea5e9"/>
+    <path d="M136 -4 q20 26 46 4 q-24 8 -42 -10 z" fill="#facc15"/>
+  </g>
+
+  <!-- Phone with app -->
+  <g transform="translate(1196,14) scale(0.76)">
+    <rect x="0" y="0" width="76" height="132" rx="12" fill="#0f172a"/>
+    <rect x="6" y="12" width="64" height="108" rx="6" fill="url(#hscreen)"/>
+    <rect x="28" y="4" width="20" height="4" rx="2" fill="#334155"/>
+    <circle cx="38" cy="44" r="20" fill="none" stroke="#ccfbf1" stroke-width="7"/>
+    <circle cx="38" cy="44" r="20" fill="none" stroke="#0f766e" stroke-width="7" stroke-dasharray="94 126" transform="rotate(-90 38 44)"/>
+    <text x="38" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0b4f4a">75%</text>
+    <rect x="14" y="76" width="48" height="7" rx="3" fill="#14b8a6"/>
+    <rect x="14" y="89" width="36" height="7" rx="3" fill="#94a3b8"/>
+    <rect x="14" y="102" width="42" height="7" rx="3" fill="#22c55e"/>
+  </g>
+    </svg>
+    </div>
+  </header>
+
+  <main>
+    <!-- Controls: everything below redraws when you change these -->
+    <section class="controls">
+      <div class="row">
+        <span class="lbl">Month</span>
+        <button class="chip play" id="play">▶ Play the year</button>
+        <button class="chip active" data-month="all">All year</button>
+        <span id="month-chips"></span>
+      </div>
+      <div class="row">
+        <span class="lbl">Filters</span>
+        <select id="f-region"><option value="all">All regions</option></select>
+        <select id="f-type"><option value="all">All store types</option></select>
+        <select id="f-segment"><option value="all">All segments</option></select>
+        <button class="chip reset" id="reset">↺ Reset</button>
+        <span id="status" style="margin:0 0 0 auto">Loading data…</span>
+      </div>
+      <div class="banner" id="banner"></div>
+    </section>
+
+    <!-- Executive summary: three sentences a director can read in 10 seconds -->
+    <section class="summary">
+      <h2>Key messages for the board</h2>
+      <ol id="summary-list"><li>Loading…</li></ol>
+    </section>
+
+    <!-- The four headline KPI tiles -->
+    <section class="tiles">
+      <div class="tile">
+        <div class="label">Total sales</div>
+        <div class="value" id="kpi-sales">–</div>
+        <div class="note" id="kpi-sales-note">RM, all 21 outlets, 2026</div>
+      </div>
+      <div class="tile">
+        <div class="label">Footfall</div>
+        <div class="value" id="kpi-footfall">–</div>
+        <div class="note">Shoppers entering the outlets</div>
+      </div>
+      <div class="tile">
+        <div class="label">Average NPS</div>
+        <div class="value" id="kpi-nps">–</div>
+        <div class="note" id="kpi-nps-note">Net Promoter Score</div>
+      </div>
+      <div class="tile">
+        <div class="label">Self-checkout share</div>
+        <div class="value" id="kpi-selfco">–</div>
+        <div class="note" id="kpi-selfco-note">Of all transactions</div>
+      </div>
+    </section>
+
+    <!-- Exhibit 1: seasonality -->
+    <section class="exhibit">
+      <div class="tag">Exhibit 1 · Seasonality</div>
+      <h2 id="title-1">–</h2>
+      <p class="sub">Monthly sales, RM, for your selected outlets and segment. Click a month above to focus on it.</p>
+      <div class="legend">
+        <span style="--c:#16a34a">Festive</span>
+        <span style="--c:#dc2626">School holiday start</span>
+        <span style="--c:#f59e0b">Holiday recovery</span>
+        <span style="--c:#94a3b8">Normal</span>
+      </div>
+      <div class="chart-box"><canvas id="chart-months"></canvas></div>
+      <div class="source">Source: MyRasa2 dataset (1,008 outlet-month-segment rows, hypothetical); AkinoDew analysis</div>
+    </section>
+
+    <!-- Exhibit 2: SmartStore vs Standard along the customer journey -->
+    <section class="exhibit">
+      <div class="tag">Exhibit 2 · Customer journey</div>
+      <h2 id="title-2">–</h2>
+      <p class="sub">Average per outlet-month for your selection, SmartStore pilots vs Standard outlets</p>
+      <div class="legend">
+        <span style="--c:#0f766e">SmartStore (5 pilots)</span>
+        <span style="--c:#94a3b8">Standard (16 outlets)</span>
+      </div>
+      <div class="journey" id="journey-strip"></div>
+      <div class="five-col" id="journey-grid"></div>
+      <div class="source">Source: MyRasa2 dataset (hypothetical); AkinoDew analysis</div>
+    </section>
+
+    <!-- Exhibit 3: festive strain on the in-store experience -->
+    <section class="exhibit">
+      <div class="tag">Exhibit 3 · In-store experience</div>
+      <h2 id="title-3">–</h2>
+      <p class="sub">Monthly averages; shaded columns are festive months</p>
+      <div class="legend">
+        <span style="--c:#0f766e">SmartStore</span>
+        <span style="--c:#94a3b8">Standard</span>
+      </div>
+      <div class="two-col">
+        <div><div class="mini"><h3>Average checkout wait (minutes) · lower is better</h3></div>
+          <div class="chart-box"><canvas id="chart-wait"></canvas></div></div>
+        <div><div class="mini"><h3>Net Promoter Score · higher is better</h3></div>
+          <div class="chart-box"><canvas id="chart-nps"></canvas></div></div>
+      </div>
+      <div class="source">Source: MyRasa2 dataset (hypothetical); AkinoDew analysis</div>
+    </section>
+
+    <!-- Exhibit 4: TOE readiness panel -->
+    <section class="exhibit">
+      <div class="tag">Exhibit 4 · TOE framework</div>
+      <h2 id="title-toe">–</h2>
+      <p class="sub">One driver per TOE dimension: SmartStore vs Standard for your selection, and how the driver moves a customer outcome (each dot = one outlet in one month)</p>
+      <div class="legend">
+        <span style="--c:#0f766e">SmartStore</span>
+        <span style="--c:#94a3b8">Standard</span>
+      </div>
+      <div class="toe" id="toe-grid"></div>
+      <div class="source">r = correlation coefficient (−1 to +1); it shows association, not proof of cause. Source: MyRasa2 dataset (hypothetical); AkinoDew analysis</div>
+    </section>
+
+    <!-- Exhibit 5: outlet ranking -->
+    <section class="exhibit">
+      <div class="tag">Exhibit 5 · Outlet performance</div>
+      <h2 id="title-4">–</h2>
+      <p class="sub">Sales by outlet for your selection, RM, ranked</p>
+      <div class="legend">
+        <span style="--c:#0f766e">SmartStore</span>
+        <span style="--c:#94a3b8">Standard</span>
+      </div>
+      <div class="chart-box" style="height:560px"><canvas id="chart-outlets"></canvas></div>
+      <div class="source">Source: MyRasa2 dataset (hypothetical); AkinoDew analysis</div>
+    </section>
+
+    <!-- Exhibit 6: customer segments -->
+    <section class="exhibit">
+      <div class="tag">Exhibit 6 · Customer segments</div>
+      <h2 id="title-5">–</h2>
+      <p class="sub">Share of sales for your selection, %</p>
+      <div class="chart-box" style="height:230px"><canvas id="chart-segments"></canvas></div>
+      <div class="source">Source: MyRasa2 dataset (hypothetical); AkinoDew analysis</div>
+    </section>
+
+    <!-- Call to action: the full case report, with a QR code for phones -->
+    <section class="report-cta" id="report">
+      <div>
+        <span class="tag">The full report</span>
+        <h2>Read the full<br><em>report.</em></h2>
+        <p>Scan the QR code with your phone camera to read the report.</p>
+      </div>
+      <figure class="report-qr">
+        <img src="../images/qr-report.png" width="180" height="180" alt="QR code for the full report. Scan it with your phone camera." draggable="false">
+        <figcaption>Scan with your phone camera</figcaption>
+        <p class="report-count" id="reportCount" hidden></p>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p class="visits" id="visits" hidden><span class="live-dot" aria-hidden="true"></span><b>—</b> views</p><br>
+    © 2026 AkinoDew. All rights reserved. No part of this work may be copied, reproduced or distributed without written permission. All data is hypothetical.
+  </footer>
+
+  <script>
+    // ============================================================
+    // 1. Settings
+    // ============================================================
+    const DATA_URL = "../data/myrasa2_data.csv";   // one folder up, then into data/
+    const TEAL = "#0f766e", GREY = "#94a3b8", INK = "#334155", RULE = "#e2e8f0";
+    const SIGNAL_COLOURS = { Green: "#16a34a", Red: "#dc2626", Amber: "#f59e0b", Grey: "#94a3b8" };
+
+    // ============================================================
+    // 2. Small helpers
+    // ============================================================
+    const sum = (rows, col) => rows.reduce((total, r) => total + r[col], 0);
+    const avg = (rows, col) => sum(rows, col) / rows.length;
+    const fmt = (n, digits = 0) =>
+      n.toLocaleString("en-MY", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    // Money in a readable size: RM 21.9M, RM 412k or RM 950
+    const money = v => v >= 1e6 ? "RM " + fmt(v / 1e6, 1) + "M" : v >= 1e3 ? "RM " + fmt(v / 1e3, 0) + "k" : "RM " + fmt(v, 0);
+    const setText = (id, text) => (document.getElementById(id).textContent = text);
+    const setHTML = (id, html) => (document.getElementById(id).innerHTML = html);
+
+    // Group rows by a column: groupBy(rows, "month") -> { "2026-01": [...], ... }
+    function groupBy(rows, col) {
+      const groups = {};
+      rows.forEach(r => (groups[r[col]] = groups[r[col]] || []).push(r));
+      return groups;
+    }
+
+    // Turn CSV text into a list of row objects
+    function parseCSV(text) {
+      const lines = text.trim().split("\n");
+      const headers = lines[0].trim().split(",");
+      return lines.slice(1).map(line => {
+        const values = line.trim().split(",");
+        const row = {};
+        headers.forEach((h, i) => (row[h] = isNaN(values[i]) ? values[i] : Number(values[i])));
+        return row;
+      });
+    }
+
+    // ============================================================
+    // 3. Chart look: board style = quiet axes, few gridlines, labels on the data
+    // ============================================================
+    Chart.defaults.font.family = '"Segoe UI", "Helvetica Neue", Arial, sans-serif';
+    Chart.defaults.font.size = 12;
+    Chart.defaults.color = "#64748b";
+    Chart.defaults.plugins.legend.display = false;   // we use our own legends above each chart
+    Chart.defaults.maintainAspectRatio = false;
+
+    // Plugin: writes the value on top of (or beside) each bar
+    const valueLabels = {
+      id: "valueLabels",
+      afterDatasetsDraw(chart, args, opts) {
+        if (!opts || !opts.format) return;
+        const ctx = chart.ctx;
+        const horizontal = chart.options.indexAxis === "y";
+        chart.data.datasets.forEach((ds, i) => {
+          chart.getDatasetMeta(i).data.forEach((bar, j) => {
+            const text = opts.format(ds.data[j], j, i);
+            if (!text) return;
+            ctx.save();
+            ctx.font = "600 12px 'Segoe UI', Arial, sans-serif";
+            ctx.fillStyle = INK;
+            if (horizontal) {
+              ctx.textAlign = "left"; ctx.textBaseline = "middle";
+              ctx.fillText(text, bar.x + 6, bar.y);
+            } else {
+              ctx.textAlign = "center"; ctx.textBaseline = "bottom";
+              ctx.fillText(text, bar.x, bar.y - 4);
+            }
+            ctx.restore();
+          });
+        });
+      },
+    };
+
+    // Plugin: shades the festive months behind a chart
+    const seasonBands = {
+      id: "seasonBands",
+      beforeDatasetsDraw(chart, args, opts) {
+        if (!opts || !opts.signals) return;
+        const { ctx, chartArea, scales } = chart;
+        const step = scales.x.getPixelForValue(1) - scales.x.getPixelForValue(0);
+        opts.signals.forEach((sig, i) => {
+          if (sig !== "Green") return;
+          const x = scales.x.getPixelForValue(i);
+          ctx.save();
+          ctx.fillStyle = "rgba(22, 163, 74, 0.08)";
+          ctx.fillRect(x - step / 2, chartArea.top, step, chartArea.bottom - chartArea.top);
+          ctx.restore();
+        });
+        if (opts.selected >= 0) {          // dashed line on the month you picked
+          const x = scales.x.getPixelForValue(opts.selected);
+          ctx.save();
+          ctx.strokeStyle = "#0b1f33"; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.5;
+          ctx.beginPath(); ctx.moveTo(x, chartArea.top); ctx.lineTo(x, chartArea.bottom); ctx.stroke();
+          ctx.restore();
+        }
+      },
+    };
+    Chart.register(valueLabels, seasonBands);
+
+    const quietY = (extra = {}) => ({
+      beginAtZero: true, grace: "12%", border: { display: false },
+      grid: { color: RULE }, ticks: { maxTicksLimit: 5 }, ...extra,
+    });
+    const noGridX = { grid: { display: false }, border: { color: "#cbd5e1" } };
+
+    // ============================================================
+    // 4. Executive summary and tiles
+    // ============================================================
+    function drawSummary(rows) {
+      // Bullet 1: seasonality (uses the whole year, so a single month can be compared)
+      const year = pick("month");
+      const byMonth = groupBy(year, "month");
+      const monthSales = Object.values(byMonth).map(g => sum(g, "sales_rm"));
+      const avgMonth = monthSales.reduce((a, b) => a + b, 0) / monthSales.length;
+      let bullet1;
+      if (state.month === "all") {
+        const bySignal = groupBy(year, "signal");
+        const perMonth = sig => sum(bySignal[sig], "sales_rm") / new Set(bySignal[sig].map(r => r.month)).size;
+        bullet1 = `Seasonality is the biggest swing factor: festive months earn <b>${fmt(perMonth("Green") / perMonth("Red"), 1)}×</b> the sales of school-holiday starts.`;
+      } else {
+        const r = byMonth[state.month][0];
+        const diff = sum(byMonth[state.month], "sales_rm") / avgMonth - 1;
+        bullet1 = `${r.month_name} is a <b>${r.signal}</b> month – ${r.scenario}: sales are <b>${fmt(Math.abs(diff) * 100, 0)}% ${diff >= 0 ? "above" : "below"}</b> the average month.`;
+      }
+
+      // Bullets 2 and 3: SmartStore vs Standard (ignores the store-type filter so both exist)
+      const byType = groupBy(pick("type"), "store_type");
+      const S = byType["SmartStore"] || [], N = byType["Standard"] || [];
+      let bullet2 = "", bullet3 = "";
+      if (S.length && N.length) {
+        const npsGap = avg(S, "nps") - avg(N, "nps");
+        const waitCut = 1 - avg(S, "avg_wait_min") / avg(N, "avg_wait_min");
+        const perOutlet = g => sum(g, "sales_rm") / new Set(g.map(r => r.outlet_id)).size;
+        const salesGap = perOutlet(S) / perOutlet(N) - 1;
+        bullet2 = `SmartStores deliver a clearly better experience: NPS <b>${npsGap >= 0 ? "+" : ""}${fmt(npsGap, 0)} points</b> and checkout waits <b>${fmt(waitCut * 100, 0)}% shorter</b>.`;
+        bullet3 = salesGap < 0.10
+          ? `That advantage has not yet reached revenue: sales per SmartStore are <b>${salesGap >= 0 ? "+" : ""}${fmt(salesGap * 100, 0)}%</b> vs Standard outlets, so the next phase should target conversion and basket size.`
+          : `The experience lead is paying off: sales per SmartStore are <b>+${fmt(salesGap * 100, 0)}%</b> vs Standard outlets.`;
+        setText("kpi-nps-note", `SmartStore ${fmt(avg(S, "nps"), 0)} vs Standard ${fmt(avg(N, "nps"), 0)}`);
+        setText("kpi-selfco-note", `SmartStore ${fmt(avg(S, "self_checkout_pct"), 0)}% vs Standard ${fmt(avg(N, "self_checkout_pct"), 0)}%`);
+      }
+      setHTML("summary-list", [bullet1, bullet2, bullet3].filter(Boolean).map(b => `<li>${b}</li>`).join(""));
+
+      // Tiles use the full selection
+      setText("kpi-sales", money(sum(rows, "sales_rm")));
+      setText("kpi-footfall", fmt(sum(rows, "footfall")));
+      setText("kpi-nps", fmt(avg(rows, "nps"), 1));
+      setText("kpi-selfco", fmt(avg(rows, "self_checkout_pct"), 1) + "%");
+      setText("kpi-sales-note", (state.month === "all" ? "Full year 2026" : "Selected month") + " · selected outlets");
+    }
+
+    // ============================================================
+    // 5. Exhibit 1 — monthly sales coloured by season
+    // ============================================================
+    function drawSeasonality(rows) {
+      const byMonth = groupBy(rows, "month");
+      const months = Object.keys(byMonth).sort();
+      const first = m => byMonth[m][0];
+      const sales = months.map(m => sum(byMonth[m], "sales_rm"));
+
+      const bySignal = groupBy(rows, "signal");
+      const perMonth = sig => sum(bySignal[sig], "sales_rm") / new Set(bySignal[sig].map(r => r.month)).size;
+      setText("title-1",
+        `Festive months deliver ${fmt(perMonth("Green") / perMonth("Red"), 1)}× the sales of school-holiday starts ` +
+        `(${money(perMonth("Green"))} vs ${money(perMonth("Red"))} a month)`);
+
+      new Chart(document.getElementById("chart-months"), {
+        type: "bar",
+        data: {
+          labels: months.map(m => first(m).month_name.slice(0, 3)),
+          datasets: [{
+            data: sales,
+            // When a month is picked, the other bars fade so the chosen one stands out
+            backgroundColor: months.map(m => SIGNAL_COLOURS[first(m).signal] +
+              (state.month === "all" || state.month === m ? "" : "40")),
+            borderRadius: 4, maxBarThickness: 44,
+          }],
+        },
+        options: {
+          plugins: {
+            valueLabels: { format: v => money(v).replace("RM ", "") },
+            tooltip: { callbacks: {
+              title: c => `${first(months[c[0].dataIndex]).month_name} · ${first(months[c[0].dataIndex]).scenario}`,
+              label: c => `Sales: ${money(c.parsed.y)}`,
+            } },
+          },
+          scales: { x: noGridX, y: quietY({ display: false }) },
+        },
+      });
+    }
+
+    // ============================================================
+    // 6. Exhibit 2 — SmartStore vs Standard, one mini chart per journey KPI
+    // ============================================================
+    const JOURNEY_KPIS = [
+      { stage: "Pre-purchase",  col: "promo_redemption_pct", name: "App offer redemption", unit: "%",    digits: 1 },
+      { stage: "In-store",      col: "self_checkout_pct",    name: "Self-checkout share",  unit: "%",    digits: 1 },
+      { stage: "In-store",      col: "avg_wait_min",         name: "Checkout wait",        unit: " min", digits: 1, lowerIsBetter: true },
+      { stage: "Post-purchase", col: "repeat_rate_pct",      name: "30-day repeat rate",   unit: "%",    digits: 1 },
+      { stage: "Post-purchase", col: "nps",                  name: "Net Promoter Score",   unit: "",     digits: 0 },
+    ];
+
+    function drawJourney(rows) {
+      const byType = groupBy(rows, "store_type");
+      const S = byType["SmartStore"], N = byType["Standard"];
+      const grid = document.getElementById("journey-grid");
+      grid.innerHTML = "";
+
+      const wins = JOURNEY_KPIS.filter(k => k.lowerIsBetter ? avg(S, k.col) < avg(N, k.col) : avg(S, k.col) > avg(N, k.col)).length;
+      setText("title-2",
+        (wins === JOURNEY_KPIS.length ? "SmartStores lead at every stage of the journey" : `SmartStores lead on ${wins} of ${JOURNEY_KPIS.length} journey KPIs`) +
+        `: NPS ${avg(S, "nps") >= avg(N, "nps") ? "+" : ""}${fmt(avg(S, "nps") - avg(N, "nps"), 0)} points ` +
+        `and checkout waits ${fmt((1 - avg(S, "avg_wait_min") / avg(N, "avg_wait_min")) * 100, 0)}% shorter`);
+
+      JOURNEY_KPIS.forEach((k, i) => {
+        const box = document.createElement("div");
+        box.className = "mini";
+        box.innerHTML = `<div class="stage">${k.stage}</div><h3>${k.name}${k.lowerIsBetter ? " (lower is better)" : ""}</h3>
+                         <div class="chart-box"><canvas id="mini-${i}"></canvas></div>`;
+        grid.appendChild(box);
+
+        new Chart(document.getElementById(`mini-${i}`), {
+          type: "bar",
+          data: {
+            labels: ["SmartStore", "Standard"],
+            datasets: [{ data: [avg(S, k.col), avg(N, k.col)], backgroundColor: [TEAL, GREY], borderRadius: 4, maxBarThickness: 46 }],
+          },
+          options: {
+            plugins: {
+              valueLabels: { format: v => fmt(v, k.digits) + k.unit },
+              tooltip: { callbacks: { label: c => fmt(c.parsed.y, k.digits) + k.unit } },
+            },
+            scales: { x: { ...noGridX, ticks: { font: { size: 11 } } }, y: quietY({ display: false, grace: "22%" }) },
+          },
+        });
+      });
+    }
+
+    // ============================================================
+    // 7. Exhibit 3 — wait time and NPS through the year
+    // ============================================================
+    function drawExperience(rows) {
+      const byMonth = groupBy(rows, "month");
+      const months = Object.keys(byMonth).sort();
+      const labels = months.map(m => byMonth[m][0].month_name.slice(0, 3));
+      const signals = months.map(m => byMonth[m][0].signal);
+      const series = (type, col) => months.map(m => avg(byMonth[m].filter(r => r.store_type === type), col));
+
+      const waitS = series("SmartStore", "avg_wait_min"), waitN = series("Standard", "avg_wait_min");
+      const isFestive = i => signals[i] === "Green", isNormal = i => signals[i] === "Grey";
+      const mean = (arr, keep) => { const xs = arr.filter((_, i) => keep(i)); return xs.reduce((a, b) => a + b, 0) / xs.length; };
+      const addN = mean(waitN, isFestive) - mean(waitN, isNormal);
+      const addS = mean(waitS, isFestive) - mean(waitS, isNormal);
+      setText("title-3",
+        `Festive rushes add ${fmt(addN, 1)} minutes to Standard checkout waits but only ${fmt(addS, 1)} at SmartStores, ` +
+        `which keep NPS high all year`);
+
+      const line = (canvasId, dataS, dataN, digits, unit) => new Chart(document.getElementById(canvasId), {
+        type: "line",
+        data: {
+          labels,
+          datasets: [
+            { label: "SmartStore", data: dataS, borderColor: TEAL, backgroundColor: TEAL, borderWidth: 2.5, pointRadius: 4, tension: 0.25 },
+            { label: "Standard",   data: dataN, borderColor: GREY, backgroundColor: GREY, borderWidth: 2.5, pointRadius: 4, tension: 0.25 },
+          ],
+        },
+        options: {
+          interaction: { mode: "index", intersect: false },
+          plugins: {
+            seasonBands: { signals, selected: months.indexOf(state.month) },
+            tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmt(c.parsed.y, digits)}${unit}` } },
+          },
+          scales: { x: noGridX, y: quietY() },
+        },
+      });
+      line("chart-wait", waitS, waitN, 1, " min");
+      line("chart-nps", series("SmartStore", "nps"), series("Standard", "nps"), 0, "");
+    }
+
+    // ============================================================
+    // 8. Exhibit 4 — outlets ranked by sales
+    // ============================================================
+    function drawOutlets(rows) {
+      const byOutlet = groupBy(rows, "outlet_name");
+      const outlets = Object.keys(byOutlet).sort((a, b) => sum(byOutlet[b], "sales_rm") - sum(byOutlet[a], "sales_rm"));
+      const isSmart = o => byOutlet[o][0].store_type === "SmartStore";
+      const topN = Math.min(5, outlets.length);
+      const smartInTop = outlets.slice(0, topN).filter(isSmart).length;
+      const smartCount = outlets.filter(isSmart).length;
+      const rm = o => money(sum(byOutlet[o], "sales_rm"));
+
+      if (smartCount === 0 || smartCount === outlets.length) {
+        setText("title-4", `${outlets[0]} leads with ${rm(outlets[0])}; ${outlets[outlets.length - 1]} trails at ${rm(outlets[outlets.length - 1])}`);
+      } else if (smartInTop / smartCount >= 0.6) {
+        setText("title-4", `SmartStores lead on sales here: ${smartInTop} of ${smartCount} pilots rank in the top ${topN}`);
+      } else {
+        setText("title-4", `SmartStores win on experience but not yet on sales: only ${smartInTop} of ${smartCount} pilots ` +
+          `${smartInTop === 1 ? "ranks" : "rank"} in the top ${topN}`);
+      }
+
+      new Chart(document.getElementById("chart-outlets"), {
+        type: "bar",
+        data: {
+          labels: outlets,
+          datasets: [{
+            data: outlets.map(o => sum(byOutlet[o], "sales_rm")),
+            backgroundColor: outlets.map(o => (isSmart(o) ? TEAL : GREY)),
+            borderRadius: 4, maxBarThickness: 18,
+          }],
+        },
+        options: {
+          indexAxis: "y",
+          plugins: {
+            valueLabels: { format: v => money(v).replace("RM ", "") },
+            tooltip: { callbacks: { label: c => `${money(c.parsed.x)} · ${byOutlet[outlets[c.dataIndex]][0].store_type}` } },
+          },
+          scales: {
+            x: { display: false, beginAtZero: true, grace: "8%" },
+            y: { grid: { display: false }, border: { display: false },
+                 ticks: { color: c => (isSmart(outlets[c.index]) ? TEAL : "#475569"),
+                          font: c => ({ weight: isSmart(outlets[c.index]) ? "700" : "400" }) } },
+          },
+        },
+      });
+    }
+
+    // ============================================================
+    // 9. Exhibit 5 — sales share by segment
+    // ============================================================
+    function drawSegments(rows) {
+      const bySeg = groupBy(rows, "segment");
+      const total = sum(rows, "sales_rm");
+      const segs = Object.keys(bySeg).sort((a, b) => sum(bySeg[b], "sales_rm") - sum(bySeg[a], "sales_rm"));
+      const share = s => (sum(bySeg[s], "sales_rm") / total) * 100;
+      const chosen = state.segment;
+
+      if (chosen === "all") {
+        setText("title-5",
+          `${segs[0]} generate ${fmt(share(segs[0]), 0)}% of sales; together with ${segs[1].toLowerCase()} ` +
+          `they make up ${fmt(share(segs[0]) + share(segs[1]), 0)}%`);
+      } else {
+        const rank = segs.indexOf(chosen) + 1;
+        setText("title-5", `${chosen} generate ${fmt(share(chosen), 0)}% of sales, ranking #${rank} of ${segs.length} segments`);
+      }
+
+      new Chart(document.getElementById("chart-segments"), {
+        type: "bar",
+        data: {
+          labels: segs,
+          datasets: [{
+            data: segs.map(share),
+            // Highlight the chosen segment, or the top two when none is chosen
+            backgroundColor: segs.map((s, i) => ((chosen === "all" ? i < 2 : s === chosen) ? TEAL : GREY)),
+            borderRadius: 4, maxBarThickness: 30,
+          }],
+        },
+        options: {
+          indexAxis: "y",
+          plugins: {
+            valueLabels: { format: v => fmt(v, 0) + "%" },
+            tooltip: { callbacks: { label: c => fmt(c.parsed.x, 1) + "% of sales" } },
+          },
+          scales: {
+            x: { display: false, beginAtZero: true, grace: "10%" },
+            y: { grid: { display: false }, border: { display: false }, ticks: { color: "#334155", font: { size: 13 } } },
+          },
+        },
+      });
+    }
+
+    // ============================================================
+    // 9b. Journey overview: the three stages side by side
+    // ============================================================
+    const STAGES = [
+      { name: "🔍 Pre-purchase", colour: "#3b82f6", kpis: [
+        { label: "App sessions per 100 visitors", calc: g => sum(g, "app_sessions") / sum(g, "footfall") * 100, d: 0 },
+        { label: "App offer redemption", calc: g => avg(g, "promo_redemption_pct"), d: 1, unit: "%" },
+      ] },
+      { name: "🏬 In-store", colour: "#22c55e", kpis: [
+        { label: "Conversion", calc: g => avg(g, "conversion_pct"), d: 1, unit: "%" },
+        { label: "Average basket", calc: g => avg(g, "avg_basket_rm"), d: 0, pre: "RM " },
+        { label: "Checkout wait", calc: g => avg(g, "avg_wait_min"), d: 1, unit: " min" },
+      ] },
+      { name: "⭐ Post-purchase", colour: "#f97316", kpis: [
+        { label: "30-day repeat rate", calc: g => avg(g, "repeat_rate_pct"), d: 1, unit: "%" },
+        { label: "Net Promoter Score", calc: g => avg(g, "nps"), d: 0 },
+        { label: "Complaints per 1,000 visitors", calc: g => sum(g, "complaints") / sum(g, "footfall") * 1000, d: 2 },
+      ] },
+    ];
+
+    function drawJourneyStrip(rows, compareRows) {
+      const byType = groupBy(compareRows, "store_type");
+      const S = byType["SmartStore"] || [], N = byType["Standard"] || [];
+      const show = (k, g) => g.length ? (k.pre || "") + fmt(k.calc(g), k.d) + (k.unit || "") : "–";
+      setHTML("journey-strip", STAGES.map((st, i) => `
+        ${i ? '<div class="arrow">➜</div>' : ""}
+        <div class="stage-card" style="--c:${st.colour}">
+          <h3>${st.name}</h3>
+          ${st.kpis.map(k => `
+            <div class="kpi"><span>${k.label}<span class="cmp">SmartStore ${show(k, S)} · Standard ${show(k, N)}</span></span>
+            <b>${show(k, rows)}</b></div>`).join("")}
+        </div>`).join(""));
+    }
+
+    // ============================================================
+    // 9c. TOE panel: one driver per dimension, and what it moves
+    // ============================================================
+    const TOE = [
+      { letter: "T", name: "Technology", question: "Is the smart tech working?",
+        driver: "system_uptime_pct", driverLabel: "System uptime", unit: "%", d: 1,
+        outcome: "nps", outcomeLabel: "NPS" },
+      { letter: "O", name: "Organisation", question: "Are our people ready?",
+        driver: "staff_trained_pct", driverLabel: "Staff trained", unit: "%", d: 1,
+        outcome: "self_checkout_pct", outcomeLabel: "self-checkout share" },
+      { letter: "E", name: "Environment", question: "What is happening outside?",
+        driver: "competitor_pressure", driverLabel: "Competitor pressure (0–100)", unit: "", d: 0,
+        outcome: "repeat_rate_pct", outcomeLabel: "30-day repeat rate", lowerIsBetter: true },
+    ];
+
+    // Pearson correlation: +1 = move together, −1 = move opposite, 0 = no link
+    function correlation(xs, ys) {
+      const n = xs.length, mx = xs.reduce((a, b) => a + b, 0) / n, my = ys.reduce((a, b) => a + b, 0) / n;
+      let sxy = 0, sxx = 0, syy = 0;
+      for (let i = 0; i < n; i++) { sxy += (xs[i] - mx) * (ys[i] - my); sxx += (xs[i] - mx) ** 2; syy += (ys[i] - my) ** 2; }
+      return sxx && syy ? sxy / Math.sqrt(sxx * syy) : 0;
+    }
+    const strength = r => Math.abs(r) >= 0.6 ? "strong" : Math.abs(r) >= 0.3 ? "moderate" : "weak";
+
+    function drawTOE(compareRows) {
+      // Drivers are measured per outlet per month, so first combine the 4 segment rows
+      const points = Object.values(groupBy(compareRows.map(r => ({ ...r, key: r.outlet_id + r.month })), "key"))
+        .map(g => ({ type: g[0].store_type, ...Object.fromEntries(
+          ["system_uptime_pct", "staff_trained_pct", "competitor_pressure", "nps", "self_checkout_pct", "repeat_rate_pct"]
+            .map(c => [c, avg(g, c)])) }));
+      const byType = groupBy(points, "type");
+      const S = byType["SmartStore"] || [], N = byType["Standard"] || [];
+
+      const results = TOE.map(t => ({
+        ...t,
+        s: S.length ? avg(S, t.driver) : NaN,
+        n: N.length ? avg(N, t.driver) : NaN,
+        r: points.length > 2 ? correlation(points.map(p => p[t.driver]), points.map(p => p[t.outcome])) : 0,
+      }));
+
+      // Headline: the widest readiness gap and the strongest link
+      const gapT = results[0], gapO = results[1], env = results[2];
+      setText("title-toe",
+        `Organisation is the widest readiness gap (staff trained ${fmt(gapO.s, 0)}% vs ${fmt(gapO.n, 0)}%); ` +
+        `technology uptime ${gapT.r >= 0.3 ? "tracks" : "barely moves"} NPS (r = ${fmt(gapT.r, 2)}) and competitor pressure ` +
+        `${env.r <= -0.3 ? "erodes loyalty" : "has little effect on loyalty"} (r = ${fmt(env.r, 2)})`);
+
+      const grid = document.getElementById("toe-grid");
+      grid.innerHTML = results.map((t, i) => {
+        const gap = t.s - t.n;
+        const good = t.lowerIsBetter ? gap < 0 : gap > 0;
+        return `
+        <div class="toe-card">
+          <div class="toe-head"><div class="toe-letter">${t.letter}</div>
+            <div><h3>${t.name}</h3><p>${t.question}</p></div></div>
+          <div class="toe-nums">
+            <div class="smart">SmartStore<b>${isNaN(t.s) ? "–" : fmt(t.s, t.d) + t.unit}</b></div>
+            <div>Standard<b>${isNaN(t.n) ? "–" : fmt(t.n, t.d) + t.unit}</b></div>
+          </div>
+          <div class="toe-gap">${t.driverLabel}: ${isNaN(gap) ? "pick both store types to compare" :
+            `<b>${gap >= 0 ? "+" : ""}${fmt(gap, t.d)}${t.unit === "%" ? " pts" : ""}</b> for SmartStores ${good ? "✔ advantage" : "⚠ watch"}`}</div>
+          <div class="chart-box"><canvas id="toe-${i}"></canvas></div>
+          <div class="toe-link">${t.driverLabel} vs ${t.outcomeLabel}: <b>r = ${fmt(t.r, 2)}</b> · ${strength(t.r)} ${t.r >= 0 ? "positive" : "negative"} link</div>
+        </div>`;
+      }).join("");
+
+      results.forEach((t, i) => {
+        new Chart(document.getElementById(`toe-${i}`), {
+          type: "scatter",
+          data: { datasets: [
+            { label: "Standard",   data: N.map(p => ({ x: p[t.driver], y: p[t.outcome] })), backgroundColor: GREY + "99", pointRadius: 3 },
+            { label: "SmartStore", data: S.map(p => ({ x: p[t.driver], y: p[t.outcome] })), backgroundColor: TEAL + "cc", pointRadius: 3 },
+          ] },
+          options: {
+            plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${t.driverLabel} ${fmt(c.parsed.x, 1)}, ${t.outcomeLabel} ${fmt(c.parsed.y, 1)}` } } },
+            scales: {
+              x: { grid: { display: false }, border: { color: "#cbd5e1" }, ticks: { maxTicksLimit: 5 },
+                   title: { display: true, text: t.driverLabel, font: { size: 11 } } },
+              y: { grid: { color: RULE }, border: { display: false }, ticks: { maxTicksLimit: 4 },
+                   title: { display: true, text: t.outcomeLabel, font: { size: 11 } } },
+            },
+          },
+        });
+      });
+    }
+
+    // ============================================================
+    // 10. Interactivity: the current selection and the filters
+    // ============================================================
+    let ALL = [];                       // all 1,008 rows, loaded once
+    const state = { month: "all", region: "all", type: "all", segment: "all" };
+
+    const SCENARIO_TEXT = {
+      Green: "Festive peak: footfall and baskets jump, but checkout queues get longer.",
+      Red:   "School holidays start: families travel, footfall drops and NPS dips.",
+      Amber: "Holiday recovery: shoppers return and KPIs climb back toward normal.",
+      Grey:  "Normal trading month: the baseline the other scenarios are compared against.",
+    };
+
+    // Keep rows that match the selection. "ignore" lets an exhibit skip one filter,
+    // e.g. the monthly chart ignores the month so it can still show the whole year.
+    function pick(...ignore) {
+      return ALL.filter(r =>
+        (ignore.includes("month")   || state.month   === "all" || r.month      === state.month) &&
+        (ignore.includes("region")  || state.region  === "all" || r.region     === state.region) &&
+        (ignore.includes("type")    || state.type    === "all" || r.store_type === state.type) &&
+        (ignore.includes("segment") || state.segment === "all" || r.segment    === state.segment));
+    }
+
+    // Remove old charts before drawing new ones
+    function clearCharts() {
+      document.querySelectorAll("canvas").forEach(c => Chart.getChart(c)?.destroy());
+    }
+
+    // Redraw the whole page from the current selection
+    function render() {
+      clearCharts();
+      const rows = pick();
+      const monthName = state.month === "all" ? "All year" : ALL.find(r => r.month === state.month).month_name;
+      setText("status", `${fmt(rows.length)} rows · ${monthName}` +
+        (state.region  !== "all" ? ` · ${state.region}` : "") +
+        (state.type    !== "all" ? ` · ${state.type}` : "") +
+        (state.segment !== "all" ? ` · ${state.segment}` : ""));
+
+      // Month chips: highlight the selected one
+      document.querySelectorAll("[data-month]").forEach(b => b.classList.toggle("active", b.dataset.month === state.month));
+
+      // Scenario banner for a single month
+      const banner = document.getElementById("banner");
+      if (state.month === "all") {
+        banner.classList.remove("show");
+      } else {
+        const r = ALL.find(x => x.month === state.month);
+        banner.style.setProperty("--c", SIGNAL_COLOURS[r.signal]);
+        banner.innerHTML = `<b>${r.month_name} 2026 · ${r.scenario} (${r.signal})</b> — ${SCENARIO_TEXT[r.signal]}`;
+        banner.classList.add("show");
+      }
+
+      drawSummary(rows);
+      drawSeasonality(pick("month"));
+      drawJourneyStrip(rows, pick("type"));
+      drawJourney(pick("type"));
+      drawTOE(pick("type"));
+      drawExperience(pick("month", "type"));
+      drawOutlets(rows);
+      drawSegments(pick("segment"));
+    }
+
+    // Fill a dropdown with the distinct values of a column
+    function fillSelect(id, col, key) {
+      const sel = document.getElementById(id);
+      [...new Set(ALL.map(r => r[col]))].sort().forEach(v => sel.add(new Option(v, v)));
+      sel.addEventListener("change", () => { state[key] = sel.value; stopPlay(); render(); });
+    }
+
+    // "Play the year": step through the months like a film
+    let timer = null;
+    function stopPlay() {
+      clearInterval(timer); timer = null;
+      const b = document.getElementById("play");
+      b.classList.remove("on"); b.textContent = "▶ Play the year";
+    }
+    function startPlay() {
+      const months = [...new Set(ALL.map(r => r.month))].sort();
+      let i = state.month === "all" ? 0 : (months.indexOf(state.month) + 1) % months.length;
+      const b = document.getElementById("play");
+      b.classList.add("on"); b.textContent = "■ Stop";
+      const step = () => { state.month = months[i]; render(); i = (i + 1) % months.length; };
+      step();
+      timer = setInterval(step, 1800);
+    }
+
+    function setupControls() {
+      // One chip per month, with a dot in its season colour
+      const holder = document.getElementById("month-chips");
+      const months = [...new Set(ALL.map(r => r.month))].sort();
+      months.forEach(m => {
+        const r = ALL.find(x => x.month === m);
+        const b = document.createElement("button");
+        b.className = "chip"; b.dataset.month = m;
+        b.style.setProperty("--c", SIGNAL_COLOURS[r.signal]);
+        b.innerHTML = `<span class="dot"></span>${r.month_name.slice(0, 3)}`;
+        b.title = r.scenario;
+        holder.appendChild(b);
+      });
+      document.querySelectorAll("[data-month]").forEach(b =>
+        b.addEventListener("click", () => { stopPlay(); state.month = b.dataset.month; render(); }));
+
+      fillSelect("f-region", "region", "region");
+      fillSelect("f-type", "store_type", "type");
+      fillSelect("f-segment", "segment", "segment");
+
+      document.getElementById("play").addEventListener("click", () => (timer ? stopPlay() : startPlay()));
+      document.getElementById("reset").addEventListener("click", () => {
+        stopPlay();
+        Object.assign(state, { month: "all", region: "all", type: "all", segment: "all" });
+        ["f-region", "f-type", "f-segment"].forEach(id => (document.getElementById(id).value = "all"));
+        render();
+      });
+    }
+
+    // ============================================================
+    // 11. Load the data once, then build the controls and draw
+    // ============================================================
+    fetch(DATA_URL)
+      .then(response => response.text())
+      .then(text => {
+        ALL = parseCSV(text);
+        setupControls();
+        render();
+      })
+      .catch(err => setText("status", "Could not load the data: " + err));
+  </script>
+
+  <script>
+    /* ---------- Public visitor counts (hidden until a number is available) ---------- */
+    (function () {
+      const GC = "https://shabcoffee.goatcounter.com/counter/";
+      const get = path => fetch(GC + path + ".json").then(r => (r.ok ? r.json() : null)).catch(() => null);
+      const show = n => {
+        const el = document.getElementById("visits"), v = Number(String(n).replace(/,/g, ""));
+        el.querySelector("b").textContent = v.toLocaleString("en-US");
+        el.lastChild.textContent = v === 1 ? " view" : " views";
+        el.hidden = false;
+      };
+      const timed = (url, pick) => Promise.race([
+        fetch(url).then(r => (r.ok ? r.json() : Promise.reject())).then(j => { const v = pick(j); if (v == null || isNaN(v)) throw 0; return v; }),
+        new Promise((_, no) => setTimeout(no, 6000)),
+      ]);
+      // Every page open is counted by two free services at once, so one being down does not hide the number
+      const abacus = timed("https://abacus.akinodew.workers.dev/hit/akinodew/myrasa2-views", j => j.value);
+      const capi = timed("https://api.counterapi.dev/v1/dewpoint-analytics/myrasa2-dashboard-views/up", j => j.count);
+      abacus.then(show).catch(() => capi.then(show).catch(() => get("/myrasa2/dashboard").then(t => { if (t && t.count) show(t.count); })));
+      capi.catch(() => {});
+      get("/myrasa2/report-scan").then(r => {
+        if (r && r.count) {
+          const el = document.getElementById("reportCount");
+          el.textContent = "Scanned " + r.count + (r.count === "1" ? " time" : " times");
+          el.hidden = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
