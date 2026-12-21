@@ -386,7 +386,8 @@
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
                                 aria-label="Hexlah trailer"
-                                data-play-path="hexlah/trailer-play">
+                                data-play-path="hexlah/trailer-play"
+                                data-count-key="hexlah-trailer-plays">
                             </video>
                         </div>
 
@@ -400,7 +401,7 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
-                            <span class="project-count" data-views="/hexlah,/hexlah/?trailer=" data-plays="trailer-open,hexlah/trailer-play" data-scans="/hexlah/report-scan" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <span class="project-count" data-count-show="hexlah-views,hexlah-trailer-plays,hexlah-report-views" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
 
@@ -437,7 +438,8 @@
                                 controls playsinline preload="none"
                                 aria-label="MyRasa SmartMart trailer"
                                 id="myrasa2-trailer"
-                                data-play-path="myrasa2/trailer-play">
+                                data-play-path="myrasa2/trailer-play"
+                                data-count-key="myrasa2-trailer-plays">
                             </video>
                         </div>
 
@@ -452,7 +454,7 @@
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" class="btn btn-dark" target="_blank" rel="noopener">Open dashboard</a>
-                            <span class="project-count" data-views="/myrasa2/dashboard" data-plays="myrasa2/trailer-play" data-scans="/myrasa2/report-scan" data-links="/myrasa2/report-link" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <span class="project-count" data-count-show="myrasa2-views,myrasa2-trailer-plays,myrasa2-report-views" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
 
@@ -475,7 +477,7 @@
                         <div class="actions">
                             <a href="projects/mini-transformer/" class="btn btn-dark">See where it looks</a>
                             <a href="research/attention-is-all-you-need.html" class="btn btn-line">Read the paper analysis</a>
-                            <span class="project-count" data-views="/akinodew/projects/mini-transformer" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <span class="project-count" data-count-show="projects-mini-transformer" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
 
@@ -499,7 +501,7 @@
                     Paper list. Newest first. To add a paper, copy one <li> block,
                     change its link, cover image, title, authors, date, excerpt and tags,
                     and create its analysis page from research/paper-template.html.
-                    When an analysis is published, turn its <div class="paper is-soon"> into <a class="paper" href="research/PAPER-SLUG.html">.
+                    When an analysis is published, turn its <div class="paper is-soon"> into <a class="paper" href="research/PAPER-SLUG.html">. The page is counted automatically when it is made from research/paper-template.html.
                 -->
                 <ol class="papers">
                     <li>
@@ -549,7 +551,7 @@
                     <h2>Test decisions against the facts available at the time</h2>
                 </div>
 
-                <!-- Case tiles. When an analysis is published, turn its <div class="case is-soon"> into <a class="case" href="case-studies/SLUG.html"> and remove the "soon" line. -->
+                <!-- Case tiles. When an analysis is published, turn its <div class="case is-soon"> into <a class="case" href="case-studies/SLUG.html"> and remove the "soon" line. Put <script src="/count.js"></script> before </body> on the new page so every open is counted. -->
                 <ul class="cases">
                     <li>
                         <div class="case is-soon">
@@ -642,7 +644,7 @@
                         <h2>Psst, want to build something together?</h2>
                         <p class="nudge-line">Drop your email and a line about your idea. I'll get back to you.</p>
 
-                        <form class="nudge-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <form class="nudge-form" id="contact-form" data-count-key="contact-messages" action="https://api.web3forms.com/submit" method="POST">
                             <!-- Web3Forms access key: it is safe to publish and keeps the inbox address private. -->
                             <input type="hidden" name="access_key" value="61f8965f-36b8-45b8-9cfa-9c44f19f15cc">
                             <input type="hidden" name="subject" value="New collaboration nudge from the AkinoDew website">
@@ -663,12 +665,12 @@
 
     </main>
 
-    <!-- Site view counts (GoatCounter), below Contact -->
+    <!-- Website total (own counter): every open, play and scan across the homepage and every project, below Contact -->
     <section class="site-stats" aria-label="AkinoDew website view counts">
         <div class="container">
             <div class="site-stats-row">
                 <p class="project-stats" id="site-stats" hidden></p>
-                <button type="button" class="star-btn" id="star-btn">
+                <button type="button" class="star-btn" id="star-btn" data-count-key="star-clicks">
                     <span class="star-icon" aria-hidden="true">☆</span>
                     <span class="star-text">Found this helpful? Leave a star</span>
                     <span class="star-count" id="star-count" hidden></span>
@@ -741,7 +743,9 @@
     </style>
     <script>window.goatcounter = { path: "/akinodew" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <!-- Coffee Strategy App views: the shared total its own pages show (read only, does not add a view) -->
+    <!-- Own view counter: counts this homepage open and every trailer play, and fills each card's total -->
+    <script src="count.js" data-key="home"></script>
+    <!-- Coffee Strategy App views: adds its four counters together (read only, does not add a view) -->
     <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
     <script>
         (function () {
@@ -767,15 +771,27 @@
                     return any ? { count: String(n) } : null;
                 });
             };
-            // Bottom of the page: every view GoatCounter has counted across the whole website
-            getOne("TOTAL").then(function (r) {
-                if (!r || !r.count || r.count === "0") return;
-                var el = document.getElementById("site-stats");
-                el.innerHTML = '<span class="wave" aria-hidden="true">👋</span><b>' + r.count + '</b>';
-                el.setAttribute("aria-label", r.count + " website views");
-                el.title = r.count + " website views";
-                el.hidden = false;
+            // Bottom of the page: the grand total of every counter (homepage, projects, case studies,
+            // research analyses, trailer plays and report scans) plus the Coffee Strategy App's four counters
+            Promise.all([
+                fetch("https://abacus.akinodew.workers.dev/list/akinodew").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+                window.coffeeViews ? window.coffeeViews.catch(function () { return 0; }) : 0
+            ]).then(function (res) {
+                var n = (res[1] || 0);
+                if (res[0] && res[0].values) Object.keys(res[0].values).forEach(function (k) { n += res[0].values[k] || 0; });
+                // Own counter unreachable: show GoatCounter's website total instead
+                if (!res[0]) return getOne("TOTAL").then(function (r) { if (r && r.count && r.count !== "0") show(parseInt(String(r.count).replace(/\D/g, ""), 10) || 0); });
+                show(n);
             });
+            function show(n) {
+                if (!n) return;
+                var label = n.toLocaleString("en");
+                var el = document.getElementById("site-stats");
+                el.innerHTML = '<span class="wave" aria-hidden="true">👋</span><b>' + label + '</b>';
+                el.setAttribute("aria-label", label + " website views");
+                el.title = label + " website views: every open, trailer play and report scan";
+                el.hidden = false;
+            }
             // Star: every tap is sent to GoatCounter as the event "akinodew/star"
             (function () {
                 var btn = document.getElementById("star-btn"), countEl = document.getElementById("star-count");
@@ -803,7 +819,7 @@
                 });
             })();
             // Each project card: one number, the total of its views, trailer plays, report scans and report clicks
-            document.querySelectorAll(".project-count").forEach(function (el) {
+            document.querySelectorAll(".project-count:not([data-count-show])").forEach(function (el) {
                 // Coffee Strategy App: the same shared total its app, dashboard and 3D café show
                 if (el.hasAttribute("data-coffee")) {
                     if (!window.coffeeViews) return;
