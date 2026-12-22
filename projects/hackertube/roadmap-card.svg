@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="Libre Franklin, Helvetica, Arial, sans-serif">
+<title>HackerTube.AI: an 11-stage road from first steps to AI agents and frontier research</title>
+<style>
+.d{stroke-dasharray:1695;animation:d 14s linear infinite}@keyframes d{0%{stroke-dashoffset:1695}72%,100%{stroke-dashoffset:0}}
+.s0{transform-box:fill-box;transform-origin:center;animation:s0 14s ease-out infinite}@keyframes s0{0%,0.00%{transform:scale(1)}1.60%{transform:scale(1.22)}4.00%,100%{transform:scale(1)}}
+.s1{transform-box:fill-box;transform-origin:center;animation:s1 14s ease-out infinite}@keyframes s1{0%,6.46%{transform:scale(1)}8.06%{transform:scale(1.22)}10.46%,100%{transform:scale(1)}}
+.s2{transform-box:fill-box;transform-origin:center;animation:s2 14s ease-out infinite}@keyframes s2{0%,12.91%{transform:scale(1)}14.51%{transform:scale(1.22)}16.91%,100%{transform:scale(1)}}
+.s3{transform-box:fill-box;transform-origin:center;animation:s3 14s ease-out infinite}@keyframes s3{0%,19.37%{transform:scale(1)}20.97%{transform:scale(1.22)}23.37%,100%{transform:scale(1)}}
+.s4{transform-box:fill-box;transform-origin:center;animation:s4 14s ease-out infinite}@keyframes s4{0%,25.82%{transform:scale(1)}27.42%{transform:scale(1.22)}29.82%,100%{transform:scale(1)}}
+.s5{transform-box:fill-box;transform-origin:center;animation:s5 14s ease-out infinite}@keyframes s5{0%,32.28%{transform:scale(1)}33.88%{transform:scale(1.22)}36.28%,100%{transform:scale(1)}}
+.s6{transform-box:fill-box;transform-origin:center;animation:s6 14s ease-out infinite}@keyframes s6{0%,46.18%{transform:scale(1)}47.78%{transform:scale(1.22)}50.18%,100%{transform:scale(1)}}
+.s7{transform-box:fill-box;transform-origin:center;animation:s7 14s ease-out infinite}@keyframes s7{0%,52.63%{transform:scale(1)}54.23%{transform:scale(1.22)}56.63%,100%{transform:scale(1)}}
+.s8{transform-box:fill-box;transform-origin:center;animation:s8 14s ease-out infinite}@keyframes s8{0%,59.09%{transform:scale(1)}60.69%{transform:scale(1.22)}63.09%,100%{transform:scale(1)}}
+.s9{transform-box:fill-box;transform-origin:center;animation:s9 14s ease-out infinite}@keyframes s9{0%,65.54%{transform:scale(1)}67.14%{transform:scale(1.22)}69.54%,100%{transform:scale(1)}}
+.s10{transform-box:fill-box;transform-origin:center;animation:s10 14s ease-out infinite}@keyframes s10{0%,72.00%{transform:scale(1)}73.60%{transform:scale(1.22)}76.00%,100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="80" y1="190" x2="920" y2="350"><stop offset="0" stop-color="#f08a3e"/><stop offset=".55" stop-color="#e05d8c"/><stop offset="1" stop-color="#6db5de"/></linearGradient></defs>
+<rect width="960" height="480" fill="#0e1420"/>
+<text x="44" y="66" font-family="Georgia, Times New Roman, serif" font-size="36" fill="#f4f7f9">The road from zero to <tspan fill="#f08a3e">AI agents</tspan></text><text x="44" y="100" font-size="19" fill="#a9b8c4">Videos engineers keep recommending, in the order to watch them</text>
+<path d="M80 190H840A80 80 0 0 1 840 350H156" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="12" stroke-linecap="round"/><path class="d" d="M80 190H840A80 80 0 0 1 840 350H156" fill="none" stroke="url(#g)" stroke-width="12" stroke-linecap="round"/>
+<g class="s0"><circle cx="80" cy="190" r="25" fill="hsl(200 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="80" y="197" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">1</text></g>
+<text x="80" y="241" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Start here</text>
+<g class="s1"><circle cx="232" cy="190" r="25" fill="hsl(233 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="232" y="197" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">2</text></g>
+<text x="232" y="241" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Math &amp;</text>
+<text x="232" y="262" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">statistics</text>
+<g class="s2"><circle cx="384" cy="190" r="25" fill="hsl(266 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="384" y="197" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">3</text></g>
+<text x="384" y="241" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Python,</text>
+<text x="384" y="262" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">SQL &amp; SWE</text>
+<g class="s3"><circle cx="536" cy="190" r="25" fill="hsl(299 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="536" y="197" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">4</text></g>
+<text x="536" y="241" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Classical</text>
+<text x="536" y="262" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">ML</text>
+<g class="s4"><circle cx="688" cy="190" r="25" fill="hsl(332 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="688" y="197" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">5</text></g>
+<text x="688" y="241" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Deep</text>
+<text x="688" y="262" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">learning</text>
+<g class="s5"><circle cx="840" cy="190" r="25" fill="hsl(5 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="840" y="197" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">6</text></g>
+<text x="840" y="241" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Transformers</text>
+<text x="840" y="262" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">&amp; LLMs</text>
+<g class="s6"><circle cx="764" cy="350" r="25" fill="hsl(38 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="764" y="357" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">7</text></g>
+<text x="764" y="401" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Fine-tuning</text>
+<text x="764" y="422" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">&amp; RLHF</text>
+<g class="s7"><circle cx="612" cy="350" r="25" fill="hsl(71 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="612" y="357" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">8</text></g>
+<text x="612" y="401" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">RAG, evals</text>
+<text x="612" y="422" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">&amp; apps</text>
+<g class="s8"><circle cx="460" cy="350" r="25" fill="hsl(104 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="460" y="357" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">9</text></g>
+<text x="460" y="401" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Agentic AI</text>
+<text x="460" y="422" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">&amp; Claude</text>
+<g class="s9"><circle cx="308" cy="350" r="25" fill="hsl(137 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="308" y="357" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">10</text></g>
+<text x="308" y="401" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">AI safety</text>
+<text x="308" y="422" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">&amp; ethics</text>
+<g class="s10"><circle cx="156" cy="350" r="25" fill="hsl(170 55% 38%)" stroke="#f4f7f9" stroke-width="3"/><text x="156" y="357" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">11</text></g>
+<text x="156" y="401" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">Frontier</text>
+<text x="156" y="422" font-size="18" font-weight="600" fill="#e6edf2" text-anchor="middle">research</text>
+<text x="44" y="456" font-size="17" fill="#a9b8c4"><tspan font-weight="700" fill="#f4f7f9">HackerTube.AI</tspan>  ·  picks from Hacker News, MIT, Stanford and Harvard</text></svg>

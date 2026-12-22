@@ -378,6 +378,29 @@
 
                 <div class="projects">
                     <article class="project">
+                        <a class="project-media" href="https://dewpoint-analytics.github.io/hackertube.ai/" target="_blank" rel="noopener">
+                            <img src="projects/hackertube/roadmap-card.svg"
+                                alt="HackerTube.AI roadmap: 11 stages from first steps through maths, machine learning and LLMs to AI agents, safety and frontier research"
+                                width="960" height="480" loading="lazy"
+                                style="display:block;width:100%;max-width:100%;height:auto">
+                        </a>
+
+                        <p class="exhibit-label">AI learning roadmap</p>
+                        <h3>HackerTube.AI</h3>
+                        <p>
+                            What should you watch to learn AI, and in what order? The videos Hacker News
+                            engineers keep recommending, plus MIT, Stanford and Harvard courses, arranged
+                            as one path in 11 stages. An unofficial data-science edition of Andrej
+                            Karpathy's <a href="https://hackertube.org" target="_blank" rel="noopener">HackerTube</a>.
+                        </p>
+
+                        <div class="actions">
+                            <a href="https://dewpoint-analytics.github.io/hackertube.ai/" class="btn btn-dark" target="_blank" rel="noopener">Start the roadmap</a>
+                            <span class="project-count" data-count-show="hackertube-views" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                        </div>
+                    </article>
+
+                    <article class="project">
                         <div class="project-media">
                             <video
                                 src="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer.mp4"
@@ -480,11 +503,6 @@
                             <span class="project-count" data-count-show="projects-mini-transformer" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
-
-                    <!--
-                    HACKER TUBE: when the repo is public, copy one of the project articles
-                    above here and swap in its media, title, one-to-two-line description and links.
-                    -->
                 </div>
             </div>
         </section>
@@ -717,10 +735,11 @@
                          border-radius: 999px; font-size: 13px; color: #2f6b46; background: #eef8f1; }
         .project-stats .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #5fb67f; animation: livepulse 2s infinite; }
         .project-stats[hidden] { display: none; }
-        .project-count { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.7rem 1rem; margin-bottom: 1.4rem; line-height: 1.65;
+        .project-count { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.7rem 1rem; line-height: 1.65;
                          border: 1px solid #cde9d6; background: #eef8f1; color: #2f6b46; border-radius: 999px;
                          font-family: var(--sans); font-size: 0.85rem; font-weight: 600; }
         .project .actions { align-items: flex-start; }
+        .projects { row-gap: 1.6rem; }
         .project-count[hidden] { display: none; }
         .project-count .pc-icon { font-size: 1em; line-height: 1; color: #5fb67f; }
         .project-count .pc-num { font-weight: 700; }
