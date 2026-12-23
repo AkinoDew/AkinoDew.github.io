@@ -562,6 +562,8 @@ strong {
 
 .project-media {
     display: block;
+    border-radius: 16px;
+    overflow: hidden;
     margin-bottom: 1.1rem;
     background: #0e1420;
     line-height: 0;
