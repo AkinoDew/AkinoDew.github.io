@@ -1185,12 +1185,13 @@ strong {
     }
 }
 
-/* ---------- Brand seal ---------- */
+/* ---------- Brand mark: the penguin holding the AkinoDew globe ---------- */
 
 .brand-seal {
     display: block;
-    width: 4.2rem;
-    height: auto;
+    width: auto;
+    height: 4.3rem;
+    border-radius: 0.7rem;
     margin: 0.2rem 0;
 }
 
