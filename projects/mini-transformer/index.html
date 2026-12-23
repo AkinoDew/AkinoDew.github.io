@@ -16,8 +16,9 @@
     <style>
         /* Wider, justified reading column for this page */
         .analysis > .container, .masthead > .container, .footer > .container { max-width: 1200px; }
-        .analysis-head { grid-template-columns: 9rem minmax(0, 1fr); }
-        .head-thumb { width: 9rem; aspect-ratio: 1; object-fit: cover; object-position: 38% 50%; background: #0e1420; }
+        .analysis-head { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); align-items: center; }
+        .head-thumb { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; background: #0f0719; }
+        @media (max-width: 900px) { .analysis-head { grid-template-columns: minmax(0, 1fr); } }
         .analysis-body { max-width: none; }
         .analysis-body p, .analysis-body li, .analysis-verdict p:not(.label), .map-note p { text-align: justify; hyphens: none; -webkit-hyphens: none; overflow-wrap: normal; word-break: normal; }
         .wide { max-width: 100%; margin: 2rem 0; }
@@ -72,7 +73,6 @@
         }
         @media (max-width: 720px) {
             .analysis-head { grid-template-columns: 1fr; }
-            .head-thumb { width: 6rem; }
             .analysis-body p, .analysis-body li, .analysis-verdict p:not(.label), .map-note p { text-align: left; }
             .spec { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .exhibit.wide { overflow-x: auto; }
@@ -108,7 +108,7 @@
                 <a class="analysis-back" href="../../#projects"><span aria-hidden="true">←</span> All projects</a>
 
                 <header class="analysis-head">
-                    <img class="head-thumb" src="attention-card.svg?v=2" alt="" width="144" height="144">
+                    <img class="head-thumb" src="digital-dna.gif" alt="Two machines read the same date, 11th of March 2043. The Transformer writes 2034, with the 3 and 4 swapped; the LSTM writes 2043 correctly" width="960" height="480">
                     <div>
                         <p class="kicker">AI/ML project · built and tested</p>
                         <h1>Mini Transformer, Built with Claude Code</h1>
