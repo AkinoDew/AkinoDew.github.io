@@ -378,12 +378,20 @@
 
                 <div class="projects">
                     <article class="project">
-                        <a class="project-media" href="https://dewpoint-analytics.github.io/hackertube.ai/" target="_blank" rel="noopener">
-                            <img src="projects/hackertube/hackertube-logo.svg"
-                                alt="HackerTube.AI logo: open the site"
-                                width="960" height="480" loading="lazy"
-                                style="display:block;width:100%;max-width:100%;height:auto">
-                        </a>
+                        <div class="project-media" style="background:#fff;box-shadow:inset 0 0 0 1px #dcdcdc">
+                            <!-- White side bars match the logo cover; they turn dark once the logo scene ends -->
+                            <video
+                                src="projects/hackertube/hackertube-trailer.mp4"
+                                poster="projects/hackertube/hackertube-trailer-poster.jpg"
+                                width="1920" height="1080"
+                                style="display:block;width:100%;max-width:100%;height:auto;background:#fff;box-shadow:inset 0 0 0 1px #dcdcdc"
+                                ontimeupdate="this.style.background=this.currentTime&gt;3?'#0b151d':'#fff'"
+                                controls playsinline preload="none"
+                                aria-label="HackerTube.AI trailer"
+                                data-play-path="hackertube/trailer-play"
+                                data-count-key="hackertube-trailer-plays">
+                            </video>
+                        </div>
 
                         <p class="exhibit-label">AI learning roadmap</p>
                         <h3>HackerTube.AI</h3>
@@ -395,8 +403,8 @@
                         </p>
 
                         <div class="actions">
-                            <a href="https://dewpoint-analytics.github.io/hackertube.ai/" class="btn btn-dark" target="_blank" rel="noopener">Start the roadmap</a>
-                            <span class="project-count" data-count-show="hackertube-views" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <a href="https://dewpoint-analytics.github.io/hackertube.ai/" class="btn btn-dark" target="_blank" rel="noopener" data-count-key="hackertube-clicks">Start the roadmap</a>
+                            <span class="project-count" data-count-show="hackertube-views,hackertube-trailer-plays" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                     </article>
 
