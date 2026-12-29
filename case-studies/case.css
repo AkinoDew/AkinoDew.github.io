@@ -1,0 +1,160 @@
+/* AkinoDew: layout for every case study page. Loaded after ../../style.css. */
+
+.analysis-head {
+    display: block;
+    margin-top: 1rem;
+    padding-bottom: 1.1rem;
+}
+
+.analysis-head .kicker {
+    margin-bottom: 0.4rem;
+}
+
+.analysis-verdict {
+    margin: 1.25rem 0 0;
+    padding: 1.1rem 1.5rem 1.2rem;
+}
+
+.analysis-body {
+    max-width: none;
+    line-height: 1.6;
+}
+
+.analysis-body h2 {
+    margin: 1.9rem 0 0.6rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--rule);
+    font-size: 1.5rem;
+    line-height: 1.25;
+}
+
+.analysis-body h2:first-child {
+    margin-top: 0.5rem;
+    border-top: 0;
+}
+
+.analysis-body p + p {
+    margin-top: 0.8rem;
+}
+
+.analysis-body ul {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Text, tables and figures all run the full width of the page */
+.analysis-body p + ul,
+.analysis-body ul + p {
+    margin-top: 0.8rem;
+}
+
+.analysis-body .table {
+    margin: 1.1rem 0;
+}
+
+.analysis-body .table td {
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+}
+
+.case-figure {
+    margin: 1.1rem 0;
+    padding: 1.1rem 1.35rem;
+    background: var(--cream);
+}
+
+.case-figure .exhibit-label {
+    margin: 0 0 0.3rem;
+}
+
+.case-figure .case-figure-title {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    color: var(--ink);
+}
+
+.case-figure svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 1rem;
+}
+
+.case-figure figcaption {
+    margin-top: 0.8rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.case-sources {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.analysis-back-end {
+    margin-top: 1.75rem;
+}
+
+/* Straight edges on both sides. Phones stay left-aligned, because short lines would leave wide gaps */
+@media (min-width: 721px) {
+    .analysis-verdict p:not(.label),
+    .analysis-body > p,
+    .analysis-body > ul:not(.case-sources) > li {
+        text-align: justify;
+    }
+}
+
+@media (min-width: 821px) {
+    /* Words on the left, drawing on the right, so the drawing is not oversized */
+    .case-figure {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 31rem;
+        grid-template-rows: auto auto 1fr;
+        column-gap: 2.5rem;
+    }
+
+    .case-figure svg {
+        grid-column: 2;
+        grid-row: 1 / span 3;
+        align-self: center;
+        margin-top: 0;
+    }
+
+    .case-figure figcaption {
+        grid-column: 1;
+        grid-row: 3;
+        align-self: end;
+    }
+
+    ul.case-sources {
+        columns: 2;
+        column-gap: 2.75rem;
+    }
+
+    .case-sources li {
+        break-inside: avoid;
+    }
+}
+
+@media (max-width: 720px) {
+    .analysis-body .table td {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .analysis-body .table tr {
+        padding: 0.7rem 0;
+    }
+
+    .analysis-verdict,
+    .case-figure {
+        padding-left: 1.1rem;
+        padding-right: 1.1rem;
+    }
+}
