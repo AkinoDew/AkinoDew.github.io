@@ -42,6 +42,14 @@
     margin-bottom: 0;
 }
 
+/* Headings fill the line before they wrap. The site style would split them into two short, even lines */
+.analysis h1,
+.analysis-body h2,
+.analysis-body h3 {
+    max-width: none;
+    text-wrap: wrap;
+}
+
 /* Text, tables and figures all run the full width of the page */
 .analysis-body p + ul,
 .analysis-body ul + p {
@@ -95,6 +103,17 @@
 .case-sources {
     font-size: 0.95rem;
     line-height: 1.5;
+}
+
+/* The background reading note at the foot of each page */
+p.case-sources {
+    padding: 0.9rem 1.25rem 1rem;
+    background: var(--cream);
+    font-style: italic;
+}
+
+.analysis-body ul + p.case-sources {
+    margin-top: 1.4rem;
 }
 
 .analysis-back-end {
