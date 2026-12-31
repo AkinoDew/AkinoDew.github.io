@@ -1244,3 +1244,42 @@ strong {
 .analysis-body ul + p {
     margin-top: 0.75rem;
 }
+
+/* ---------- Phones and tablets, every page ---------- */
+.nav a { white-space: nowrap; }
+@media (min-width: 721px) { .nav { flex-wrap: nowrap; } }
+@media (max-width: 1180px) {
+    .nav { gap: 0 1.25rem; }
+    .nav a { padding: 0; line-height: 44px; font-size: 0.78rem; letter-spacing: 0.08em; }
+    .kicker, .label, .exhibit-label { font-size: 0.78rem; letter-spacing: 0.1em; }
+    .btn, .star-btn, .paper-cta { min-height: 44px; }
+    .analysis-back { line-height: 44px; }
+    .footer-inner { font-size: 0.8rem; align-items: center; }
+    .footer a { display: inline-flex; align-items: center; min-height: 44px; }
+    .nudge-form input { font-size: 1rem; min-height: 44px; } /* 16px stops iPhones zooming in on the form */
+    .tag-link { line-height: 44px; padding-top: 0; padding-bottom: 0; }
+    .paper-tags { align-items: center; }
+    main .attn-body { grid-template-columns: minmax(0, 1fr); }
+    main .table th { font-size: 0.78rem; letter-spacing: 0.08em; }
+    main .source, main .pill, main .attn-title, main .attn-io .lbl, main .attn-foot, main .attn-legend, main .attn-legend span { font-size: 0.78rem; }
+    main .attn-models button, main .attn-tabs button { min-height: 44px; }
+    .site-stats .star-btn, .site-stats #site-stats { min-height: 44px; }
+}
+@media (min-width: 721px) and (max-width: 960px) {
+    .nudge-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nudge-form .btn { justify-self: start; }
+}
+@media (max-width: 720px) {
+    .cover h1 { font-size: min(2.8rem, 10vw); }
+    .masthead-inner { gap: 0.2rem; padding-bottom: 0.3rem; }
+    .nav { gap: 0 1.1rem; }
+    /* Detailed charts on the Mini Transformer page keep a readable size and slide inside their own frame */
+    main .attn-plot { overflow-x: auto; }
+    main .attn-plot svg { min-width: 640px; }
+    main .figure.wide img { min-width: 600px; }
+    /* Case study charts use the full width of the phone, so their labels are larger */
+    .analysis-body .case-figure { margin-left: calc(-1 * var(--pad)); margin-right: calc(-1 * var(--pad)); padding-left: 0.75rem; padding-right: 0.75rem; }
+}
+@media (max-width: 370px) { .nav { gap: 0 0.85rem; } .nav a { letter-spacing: 0.03em; } }
+/* A phone held sideways: let the header scroll away, as the screen is short */
+@media (max-height: 500px) { .masthead { position: static; } }

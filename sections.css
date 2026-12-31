@@ -1,4 +1,4 @@
-/* Homepage and section pages (Projects, AI research, Case studies, CC-Skills) */
+/* Homepage and section pages (Projects, AI research, Case studies, HannaH $kill$) */
 /* Case study tiles: postage stamps, postmarked with the year of the decision */
 .cases { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.9rem; }
 .cases li { min-width: 0; position: relative; z-index: 0; }
@@ -78,30 +78,45 @@ a.case:hover .case-name { text-decoration: underline; text-decoration-thickness:
 /* Section headings stay on one line; only phones wrap them */
 @media (min-width: 721px) { .page-top h1, .section-top h2 { white-space: nowrap; max-width: none; } }
 @media (max-width: 720px) { .page-top h1 { font-size: 2.1rem; } }
-.page-intro { margin-top: 1rem; max-width: 40em; font-style: italic; font-size: clamp(1.1rem, 1.8vw, 1.25rem); line-height: 1.5; }
+.page-body .rules article { border-top-width: 1px; }
+.page-intro { margin-top: 1rem; max-width: 40em; text-wrap: balance; font-style: italic; font-size: clamp(1.1rem, 1.8vw, 1.25rem); line-height: 1.5; }
 .page-body { margin-top: 2.25rem; }
-.page-body .cases { margin-top: 0; padding-top: 1.75rem; border-top: 1px solid var(--ink); }
+.page-body .cases { margin-top: 0; padding-top: 1.5rem; border-top: 1px solid var(--ink); }
 
-/* Projects page: one project to a row */
-.projects-list { display: grid; gap: clamp(2.5rem, 5vw, 3.5rem); }
-.project-row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1.5rem, 3.5vw, 2.75rem); align-items: center; padding-top: 1.5rem; }
+/* One pattern for every project, paper and case study:
+   picture on the left; title, grey line, text and buttons on the right; thin line below */
+.projects-list { border-top: 1px solid var(--ink); }
+.projects-list .project-row { border-top: 0; }
+.project-row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.1rem clamp(1.5rem, 3.5vw, 2.5rem); align-items: start;
+               padding: 1.5rem 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
 .project-row .project-media { margin-bottom: 0; }
-.project-body > p:not(.exhibit-label) { font-size: 1.05rem; line-height: 1.55; margin-bottom: 1.4rem; }
+.showcase .project-media video, .showcase .project-media img { aspect-ratio: 16 / 9; }
+.project-row .project-body h3.paper-title { font-family: var(--serif); font-weight: 600; font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.25; margin: 0; }
+.project-body > p:not(.paper-meta), .paper .paper-excerpt { margin: 0.75rem 0 0; font-size: 1.05rem; line-height: 1.55; }
+.project-row .actions { margin-top: 1.1rem; gap: 0.5rem; align-items: center; }
+.paper { grid-template-columns: 188px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 1.1rem clamp(1.5rem, 3.5vw, 2.5rem); padding: 1.5rem 0; }
+.paper > :first-child { grid-row: 1 / 3; }
+.paper .paper-cta { grid-column: 2; align-self: start; justify-self: start; background: var(--ink); color: var(--paper); }
+.paper:hover .paper-cta { background: var(--red); border-color: var(--red); color: var(--paper); }
+.project-row .btn, .project-row .project-count, .paper .paper-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; font-size: 0.85rem; line-height: 1.2; }
+.project-row .project-count[hidden] { display: none; }
 
-/* "See all" link under each homepage showcase */
-.see-all { margin-top: 1.4rem; font-family: var(--sans); font-size: 0.95rem; font-weight: 600; }
-.see-all a { display: inline-block; padding: 0.35rem 0; }
+/* Homepage showcases */
+.showcase { padding-top: clamp(2.5rem, 4.5vw, 3.25rem); }
+.showcase .section-top { margin-bottom: 1.1rem; }
+.see-all { margin-top: 0.5rem; font-family: var(--sans); font-size: 0.95rem; font-weight: 600; }
+.see-all a { display: inline-block; line-height: 44px; }
+@media (min-width: 600px) { .page-body .rules { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .pillars a { font-weight: 700; }
 
 /* Homepage case study: the same stamp as on the Case studies page, beside its question */
-.paper.has-stamp { grid-template-columns: 188px minmax(0, 1fr) auto; align-items: center; }
 .has-stamp .case { height: auto; }
 .has-stamp .case::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #efe7da;
     --perf: radial-gradient(3.5px, #0000 96%, #000) round -5.5px -5.5px / 11px 11px, linear-gradient(#000 0 0) no-repeat 50% / calc(100% - 11px) calc(100% - 11px);
     -webkit-mask: var(--perf); mask: var(--perf); }
 .has-stamp .case { z-index: 0; }
 .has-stamp .case > span { display: block; }
-@media (max-width: 720px) { .paper.has-stamp { grid-template-columns: minmax(0, 1fr); } .has-stamp .case { width: 188px; } .has-stamp .paper-cta { grid-column: 1; } }
+@media (max-width: 720px) { .paper.has-stamp { grid-template-columns: minmax(0, 1fr); } .has-stamp .case { width: 188px; }  .paper.has-stamp > * { grid-row: auto; grid-column: 1; } }
 .is-full .paper-excerpt { display: block; overflow: visible; }
 
 /* Hook lines at the top of the homepage */
@@ -111,12 +126,19 @@ a.case:hover .case-name { text-decoration: underline; text-decoration-thickness:
 .brief-stats dd { font-size: 0.92rem; line-height: 1.45; color: var(--text); }
 .brief-stats dd a { font-weight: 600; }
 
-/* CC-Skills */
+/* HannaH $kill$: the name keeps its own capitals in the menu */
+
 .skills-empty { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 1.75rem 0; max-width: none; }
 .skills-empty h3 { font-family: var(--serif); font-weight: 600; font-size: 1.4rem; color: var(--ink); }
+/* The banner's own picture has wide empty margins: show only the middle. Brightness lifts its near-white background to the page's white */
+.hannah-banner { position: relative; overflow: hidden; width: 100%; max-width: 680px; aspect-ratio: 1040 / 410; margin: 0 auto 0.4rem; }
+.hannah-banner img { position: absolute; left: -22.12%; top: -2.44%; width: 144.23%; max-width: none; height: auto; filter: brightness(1.02); }
+.page-top:has(.hannah-banner) { text-align: center; }
+.page-top:has(.hannah-banner) .page-intro { margin-left: auto; margin-right: auto; text-wrap: balance; }
+.skills-empty .skills-note { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); }
 .skills-empty p { margin-top: 0.5rem; max-width: 42em; }
 
 @media (max-width: 900px) { .project-row { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 720px) {
-    .nav a { padding: 0.45rem 0; }
+    .paper { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem 1.1rem; }
 }
