@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #e8f0ea; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
     <style>
         .case-figure-wide { display: block; }
@@ -56,28 +56,45 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#2a7843;--case-deep:#1d522d;--red:#2a7843;--red-light:#9fc2aa;--paper:#f8faf8;--cream:#e8f0ea;--rule:#c3d9ca;--rule-light:#d4e4d9;--ink:#17241a;--text:#222923;--muted:#576359;--espresso:#17311e;--hero:#2a7843;--hero-deep:#1d522d;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:33">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Fashion</p>
                         <h1>H&amp;M: one answer in every language</h1>
                         <p class="paper-meta">H&amp;M Group, Sweden and China · Decision date: July 2021</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/hm.webp" width="792" height="590" alt="" style="view-transition-name:stamp-hm"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>H&amp;M should have kept its decision not to buy cotton from Xinjiang, because it could no longer check how that cotton was grown. China was about 5% of its sales, so the decision could be afforded. Its mistake was in the telling. It gave one answer in 2020 and a vaguer one in 2021, when it needed a single short answer that it could repeat in every language.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The empty shop</a> <a href="#q2">2. The quiet reward</a> <a href="#q3">3. The unverifiable</a> <a href="#q4">4. The order of answers</a> <a href="#q5">5. The sentence read twice</a> <a href="#q6">6. The cheaper virtue</a> <a href="#q7">7. The shop and the workshop</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What I would have done</a></li>
+                            <li><a href="#part-6">What happened next</a></li>
+                            <li><a href="#part-7">The strongest case against this verdict</a></li>
+                            <li><a href="#part-8">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-<h2>1. The decision</h2><p>In September 2020 H&amp;M said that it would no longer source cotton from Xinjiang, in western China, because of reports of forced labour there (<a href="https://www.business-humanrights.org/en/latest-news/hm-ends-relationship-with-chinese-yarn-producer-over-accusations-of-forced-labour" target="_blank" rel="noopener">Hong Kong Free Press and AFP</a>). Little happened. Six months later, on 24 March 2021, the Communist Youth League brought the statement back to public attention. Within a day H&amp;M had vanished from China’s main shopping sites. Its shops could no longer be found on some maps (<a href="https://kinacentrum.se/wp-content/uploads/2022/07/purchasing-with-the-party-chinese-consumer-boycotts-of-foreign-companies-20082021-3.pdf" target="_blank" rel="noopener">Swedish National China Centre</a>).</p><p>On 31 March the company answered. It said that China mattered to it, and that it wanted to win back trust. It did not mention Xinjiang. Its chief executive, Helena Helmersson, confirmed that about 20 shops were closed and would not say why (<a href="https://www.cnbc.com/2021/03/31/hm-vows-to-rebuild-trust-in-china-after-xinjiang-backlash.html" target="_blank" rel="noopener">CNBC</a>).</p><p>By July 2021 the first figures were in, and Helmersson had four choices. Go back to Xinjiang cotton. Keep the decision and say nothing. Keep it and explain it. Or leave China. This page is about that choice. What is happening in Xinjiang is a graver matter than any company’s sales, and it is disputed. I report who says what, and give my verdict only on what H&amp;M should have done.</p>
-<h2>2. What was known then</h2><p>Everything in this table was public by July 2021.</p><table class="table">
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The empty shop</a> <a href="#q2">2. The quiet reward</a> <a href="#q3">3. The unverifiable</a> <a href="#q4">4. The order of answers</a> <a href="#q5">5. The sentence read twice</a> <a href="#q6">6. The cheaper virtue</a> <a href="#q7">7. The shop and the workshop</a></nav>
+
+<h2 id="part-1">1. The decision</h2><p>In September 2020 H&amp;M said that it would no longer source cotton from Xinjiang, in western China, because of reports of forced labour there (<a href="https://www.business-humanrights.org/en/latest-news/hm-ends-relationship-with-chinese-yarn-producer-over-accusations-of-forced-labour" target="_blank" rel="noopener">Hong Kong Free Press and AFP</a>). Little happened. Six months later, on 24 March 2021, the Communist Youth League brought the statement back to public attention. Within a day H&amp;M had vanished from China’s main shopping sites. Its shops could no longer be found on some maps (<a href="https://kinacentrum.se/wp-content/uploads/2022/07/purchasing-with-the-party-chinese-consumer-boycotts-of-foreign-companies-20082021-3.pdf" target="_blank" rel="noopener">Swedish National China Centre</a>).</p><p>On 31 March the company answered. It said that China mattered to it, and that it wanted to win back trust. It did not mention Xinjiang. Its chief executive, Helena Helmersson, confirmed that about 20 shops were closed and would not say why (<a href="https://www.cnbc.com/2021/03/31/hm-vows-to-rebuild-trust-in-china-after-xinjiang-backlash.html" target="_blank" rel="noopener">CNBC</a>).</p><p>By July 2021 the first figures were in, and Helmersson had four choices. Go back to Xinjiang cotton. Keep the decision and say nothing. Keep it and explain it. Or leave China. This page is about that choice. What is happening in Xinjiang is a graver matter than any company’s sales, and it is disputed. I report who says what, and give my verdict only on what H&amp;M should have done.</p>
+<h2 id="part-2">2. What was known then</h2><p>Everything in this table was public by July 2021.</p><table class="table">
 <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
 <tbody>
 <tr><td>China in H&amp;M’s sales, 2020</td><td>SEK 9.7 billion of 187 billion, or 5.2%. Fourth largest market, with 505 stores</td><td><a href="https://hmgroup.com/wp-content/uploads/2021/04/HM-Annual-Report-2020.pdf" target="_blank" rel="noopener">H&amp;M annual report 2020</a></td></tr>
@@ -90,8 +107,8 @@
 <tr><td>Chinese law</td><td>Since 10 June 2021, a company in China could be sued for helping to apply foreign measures judged discriminatory</td><td><a href="https://www.jonesday.com/en/insights/2021/06/china-enacts-law-to-counter-foreign-sanctions" target="_blank" rel="noopener">Jones Day</a></td></tr>
 </tbody>
 </table><p>And here are the positions, as each side put them:</p><ul><li><strong>The reports.</strong> The Australian Strategic Policy Institute wrote in March 2020 that Uyghur workers were being moved into factories under a labour transfer programme, and it named H&amp;M among the brands that benefited (<a href="https://www.business-humanrights.org/en/latest-news/hm-ends-relationship-with-chinese-yarn-producer-over-accusations-of-forced-labour" target="_blank" rel="noopener">Hong Kong Free Press and AFP</a>).</li><li><strong>H&amp;M.</strong> It denied any link with the factory named in the report. It said it had become “increasingly difficult to conduct credible due diligence in the region” (<a href="https://notochina.org/wp-content/uploads/2023/12/Xinjiang-Statement.pdf" target="_blank" rel="noopener">H&amp;M’s statement</a>).</li><li><strong>The Chinese government.</strong> It rejected the accusations as false, and warned companies not to turn business into politics (<a href="https://www.aljazeera.com/news/2021/3/29/china-slams-western-nations-firms-over-xinjiang-cotton-boycott" target="_blank" rel="noopener">Al Jazeera</a>). It also denied being behind the boycott: consumers, it said, “have the right to make their own choices” (<a href="https://globaltimes.cn/page/202103/1219853.shtml" target="_blank" rel="noopener">Global Times</a>).</li><li><strong>The cotton body itself.</strong> The Better Cotton Initiative left Xinjiang in October 2020. In March 2021 its own Chinese branch said it had found no forced labour there (<a href="https://m.investing.com/news/stock-market-news/timeline-hms-china-sales-hit-as-boycott-bites-2548754?ampMode=1" target="_blank" rel="noopener">Reuters timeline</a>).</li></ul>
-<h2>3. Real limits and old habits</h2><ul><li><strong>Real: the American border.</strong> A shirt with Xinjiang cotton in it might not enter H&amp;M’s second largest market.</li><li><strong>Real: nobody independent could check.</strong> H&amp;M could not repair this with money or effort.</li><li><strong>Real: the platforms decide who is visible.</strong> In China a shop that is missing from the shopping sites and the maps is missing from much of daily life.</li><li><strong>Real: staff in China.</strong> Whatever Stockholm writes, somebody in Shanghai has to stand beside it.</li><li><strong>Habit: a different message for each audience.</strong> This worked when audiences could not read each other’s post. Now each reads both.</li><li><strong>Habit: treating a boycott as a mood.</strong> A mood can be waited out. A removed listing cannot.</li><li><strong>Habit: thinking a promise about cotton is the same as knowledge about cotton.</strong> Question 5 shows the gap.</li></ul>
-<h2>4. Seven questions, answered</h2><p>The first five begin from what the case asks: the brand in China, the brand elsewhere, the sourcing decision, the audiences and the next statement. I have put them in my own way. The last two are mine.</p><h3 id="q1">Question 1. When customers stop buying, have they rejected the brand, or has somebody moved the door?</h3>
+<h2 id="part-3">3. Real limits and old habits</h2><ul><li><strong>Real: the American border.</strong> A shirt with Xinjiang cotton in it might not enter H&amp;M’s second largest market.</li><li><strong>Real: nobody independent could check.</strong> H&amp;M could not repair this with money or effort.</li><li><strong>Real: the platforms decide who is visible.</strong> In China a shop that is missing from the shopping sites and the maps is missing from much of daily life.</li><li><strong>Real: staff in China.</strong> Whatever Stockholm writes, somebody in Shanghai has to stand beside it.</li><li><strong>Habit: a different message for each audience.</strong> This worked when audiences could not read each other’s post. Now each reads both.</li><li><strong>Habit: treating a boycott as a mood.</strong> A mood can be waited out. A removed listing cannot.</li><li><strong>Habit: thinking a promise about cotton is the same as knowledge about cotton.</strong> Question 5 shows the gap.</li></ul>
+<h2 id="part-4">4. Seven questions, answered</h2><p>The first five begin from what the case asks: the brand in China, the brand elsewhere, the sourcing decision, the audiences and the next statement. I have put them in my own way. The last two are mine.</p><h3 id="q1">Question 1. When customers stop buying, have they rejected the brand, or has somebody moved the door?</h3>
 <p><strong>Both happened, and they need different cures. Anger fades by itself. A missing door has to be put back, and H&amp;M did not hold the key.</strong></p><p>We say “boycott” as if it were one thing. In China in 2021 it was at least three, done by three different groups of people.</p><table class="table">
 <thead><tr><th scope="col">What happened</th><th scope="col">Who did it</th><th scope="col">How it usually ends</th><th scope="col">What H&amp;M could do</th></tr></thead>
 <tbody>
@@ -161,7 +178,7 @@
 <tr><td>What a protest can do</td><td><span class="on-phone">Seller: </span>A great deal, in one day</td><td><span class="on-phone">Buyer: </span>Little, without hurting Chinese jobs</td></tr>
 </tbody>
 </table><p>This explains something that puzzled me at first. H&amp;M did not leave China, and China did not throw it out. The loud quarrel was about shops. The larger and quieter business of making clothes gave neither side a good reason to finish the other.</p><p>There is a lesson about risk in it. H&amp;M’s reports showed China as 5% of sales, which sounds safe. The true exposure was that 5%, plus the factories, plus every garment elsewhere that contained Chinese yarn. A company should add these together before it signs a statement and not after. It should also prepare the answer on the same day as the decision. H&amp;M had six months between September and March. I saw no sign that they were used.</p>
-<h2>5. What I would have done</h2><p>Starting in July 2021. The thresholds are my choices, and others could defend different ones.</p><table class="table">
+<h2 id="part-5">5. What I would have done</h2><p>Starting in July 2021. The thresholds are my choices, and others could defend different ones.</p><table class="table">
 <thead><tr><th scope="col">When</th><th scope="col">What to do</th><th scope="col">Why</th><th scope="col">How to know it works</th></tr></thead>
 <tbody>
 <tr><td>Week 1</td><td><span class="on-phone">Do: </span>Meet the staff in China first. Agree what they may say, and promise that nobody has to defend the company in public</td><td><span class="on-phone">Why: </span>They carry the risk</td><td><span class="on-phone">Check: </span>Each shop has had the conversation before anything is published</td></tr>
@@ -173,7 +190,7 @@
 <tr><td>Every quarter</td><td><span class="on-phone">Do: </span>Publish the China sales figure, good or bad</td><td><span class="on-phone">Why: </span>Silence is always read as worse</td><td><span class="on-phone">Check: </span>The figure is in the report</td></tr>
 </tbody>
 </table><p><strong>What would change the plan.</strong> If independent inspectors could work freely in Xinjiang and reported no coercion, the reason for the rule would be gone, and H&amp;M should say so and look again. If keeping the rule put staff in China in danger, their safety would come before the wording.</p><p><strong>When to leave.</strong> If after two years the kept shops still could not cover their own costs, I would close them in order, pay people properly, and keep the rule. I would not trade the rule for the shops.</p>
-<h2>6. What happened next</h2><p>The fall did not shrink with time. In local currency China sales were down 23% in the spring, at least 40% in the summer (<a href="https://www.bloombergquint.com/amp/onweb/h-m-s-revenue-in-china-plummets-after-labor-rights-controversy" target="_blank" rel="noopener">Bloomberg</a>) and 41% in the autumn (<a href="https://hmgroup.com/wp-content/uploads/2022/01/The-full-report-PDF.pdf" target="_blank" rel="noopener">H&amp;M, full year 2021</a>).</p><figure class="case-figure case-figure-wide">
+<h2 id="part-6">6. What happened next</h2><p>The fall did not shrink with time. In local currency China sales were down 23% in the spring, at least 40% in the summer (<a href="https://www.bloombergquint.com/amp/onweb/h-m-s-revenue-in-china-plummets-after-labor-rights-controversy" target="_blank" rel="noopener">Bloomberg</a>) and 41% in the autumn (<a href="https://hmgroup.com/wp-content/uploads/2022/01/The-full-report-PDF.pdf" target="_blank" rel="noopener">H&amp;M, full year 2021</a>).</p><figure class="case-figure case-figure-wide">
 <p class="exhibit-label">H&amp;M in China, before and after March 2021</p>
 <p class="case-figure-title">Sales fell at once. The shops went slowly, and kept going</p>
 <div class="case-pair">
@@ -184,8 +201,8 @@
 </div>
 <figcaption>Pale bars on the left are the same months a year earlier. The fall of 39% is in kronor. In local currency it was 41%. For June to August H&amp;M gave no China figure. China had left the ten largest markets, so it sold less than Spain’s SEK 1.55 billion. Sources: H&amp;M’s reports for the <a href="https://hmgroup-acc-app.azurewebsites.net/wp-content/uploads/2021/03/H-M-Hennes-Mauritz-AB-Three-month-report.pdf" target="_blank" rel="noopener">first</a>, <a href="https://hmgroup.com/wp-content/uploads/2021/07/The-full-report-PDF.pdf" target="_blank" rel="noopener">second</a>, <a href="https://hmgroup.com/wp-content/uploads/2021/09/The-full-report-PDF.pdf" target="_blank" rel="noopener">third</a> and <a href="https://hmgroup.com/wp-content/uploads/2022/01/The-full-report-PDF.pdf" target="_blank" rel="noopener">fourth</a> quarters, <a href="https://www.scmp.com/business/china-business/article/3182997/hm-closes-shanghai-flagship-store-following-lockdowns-and" target="_blank" rel="noopener">South China Morning Post</a> for 2022 and <a href="https://eu.36kr.com/en/p/3850942780838912" target="_blank" rel="noopener">36Kr</a> for 2026.</figcaption>
 </figure><p>This fits the missing door better than the passing mood, although it does not prove it. New Covid restrictions also kept shoppers at home, and every shop that closed took its sales with it. From March to November together, H&amp;M sold at least SEK 2.7 billion less in China than in the same months of 2020. That is over a third of its China sales, and less than 2% of what the whole group sold in those months.</p><p>Uniqlo is a useful comparison, though not a clean one. Its business in Greater China grew by 16.7% in the year to August 2021 (<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1015/2021101400046_c.pdf" target="_blank" rel="noopener">Fast Retailing</a>). That year includes seven months before the boycott and covers Hong Kong and Taiwan as well. Still, a foreign clothes shop could grow in China while H&amp;M shrank.</p><p>The door reopened in August 2022, when H&amp;M returned to Tmall after 16 months. Neither side explained why (<a href="https://www.euronews.com/next/2022/08/16/h-m-china" target="_blank" rel="noopener">Reuters, in Euronews</a>). By then its first shop in Shanghai had closed, after the boycott and a two-month lockdown (<a href="https://www.scmp.com/business/china-business/article/3182997/hm-closes-shanghai-flagship-store-following-lockdowns-and" target="_blank" rel="noopener">South China Morning Post</a>). Since 2022 H&amp;M has reported by region and no longer gives a figure for China, so I cannot say what it sells there now. In 2026 it was reported to have about 300 shops (<a href="https://eu.36kr.com/en/p/3850942780838912" target="_blank" rel="noopener">36Kr</a>).</p><p>The workshop is still there. In February 2026 China had more than 230 of the factories that make H&amp;M’s clothes, close to 30% of the total (<a href="https://shenglufashion.com/tag/hm/" target="_blank" rel="noopener">Sheng Lu</a>). That may be fewer than in 2021, when H&amp;M spoke of more than 350 manufacturers, although the two counts may not measure the same thing. Either way, H&amp;M closed many shops in China and went on making clothes there.</p><p>The argument itself has not been settled. In August 2022 the UN human rights office reported serious human rights violations in Xinjiang, and called for allegations of forced labour to be investigated. China rejected the report and said that there is no forced labour there (<a href="https://news.un.org/en/story/2022/08/1125932" target="_blank" rel="noopener">UN News</a>). The European Union will ban goods made with forced labour from December 2027 (<a href="https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation_en" target="_blank" rel="noopener">European Commission</a>). In 2025 China put PVH, the owner of Calvin Klein, on its list of unreliable companies, after an inquiry into an alleged boycott of Xinjiang cotton (<a href="https://www.fashiondive.com/news/pvh-added-unreliable-entities-list-china/739316/" target="_blank" rel="noopener">Fashion Dive</a>). And in late 2024 the head of Uniqlo’s parent company said that it did not use cotton from Xinjiang, and then declined to go on, because it was getting too political (<a href="https://www.rfa.org/english/uyghur/2024/11/29/uyghur-uniqlo-xinjiang-cutton/" target="_blank" rel="noopener">Radio Free Asia</a>).</p><p>H&amp;M seems to have drawn the same conclusion about words. Its modern slavery statement for 2025 names Turkmenistan and Syria as places whose cotton it bans. I found no mention of Xinjiang, or of China, anywhere in it (<a href="https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Modern-slavery-statement-2025.pdf" target="_blank" rel="noopener">H&amp;M’s 2025 modern slavery statement</a>). I do not read that as a change of sourcing. But a reader cannot tell, and that is what I would criticise.</p>
-<h2>7. The strongest case against this verdict</h2><p>The best objection is that silence would have been wiser. The Swedish study suggests as much: stay out of view, and let the anger find another target. Burberry said nothing and was not badly hurt. On this view my careful paragraph in every language would only have started the whole thing again, and the people to suffer would have been the shop staff in China, who chose none of it. This is a serious point, and I came close to agreeing with it.</p><p>My reply is that silence works for those who have not yet spoken. H&amp;M had. Its statement was already the most famous one in China. The choice was no longer between speaking and not speaking. It was between one clear text and two that did not match.</p><p>The second objection comes from the opposite side. If H&amp;M believed the reports, a polite sentence about “independent checks” is cowardly, and it should have said plainly what it thought. I understand the feeling. But a clothes company does not know more than it can check, and the more it claims, the easier it is to dismiss. The rule about checking is the strongest thing it can say truthfully.</p><p>The third is about my timing. The boycott began two days after Western governments placed sanctions on officials in Xinjiang, and the Swedish authors see it mainly as an answer to those. If so, no wording could have prevented it, and H&amp;M was unlucky more than unskilled. I think that is largely right about March. It is less right about the years afterwards.</p><p>I should admit that I knew the later figures before I wrote this. I have tried to rest the verdict on what was public by July 2021.</p><p>Three things would change my mind: proof that brands which reversed won back lasting sales in China without losing them elsewhere, evidence that a clear statement put local staff at risk, or a way to check conditions in Xinjiang that both sides would trust.</p><p><strong>The lesson:</strong> decide what you will not buy, and why, before anybody is shouting. Then say it once, in words that you would not mind having translated.</p>
-<h2>Sources</h2>
+<h2 id="part-7">7. The strongest case against this verdict</h2><p>The best objection is that silence would have been wiser. The Swedish study suggests as much: stay out of view, and let the anger find another target. Burberry said nothing and was not badly hurt. On this view my careful paragraph in every language would only have started the whole thing again, and the people to suffer would have been the shop staff in China, who chose none of it. This is a serious point, and I came close to agreeing with it.</p><p>My reply is that silence works for those who have not yet spoken. H&amp;M had. Its statement was already the most famous one in China. The choice was no longer between speaking and not speaking. It was between one clear text and two that did not match.</p><p>The second objection comes from the opposite side. If H&amp;M believed the reports, a polite sentence about “independent checks” is cowardly, and it should have said plainly what it thought. I understand the feeling. But a clothes company does not know more than it can check, and the more it claims, the easier it is to dismiss. The rule about checking is the strongest thing it can say truthfully.</p><p>The third is about my timing. The boycott began two days after Western governments placed sanctions on officials in Xinjiang, and the Swedish authors see it mainly as an answer to those. If so, no wording could have prevented it, and H&amp;M was unlucky more than unskilled. I think that is largely right about March. It is less right about the years afterwards.</p><p>I should admit that I knew the later figures before I wrote this. I have tried to rest the verdict on what was public by July 2021.</p><p>Three things would change my mind: proof that brands which reversed won back lasting sales in China without losing them elsewhere, evidence that a clear statement put local staff at risk, or a way to check conditions in Xinjiang that both sides would trust.</p><p><strong>The lesson:</strong> decide what you will not buy, and why, before anybody is shouting. Then say it once, in words that you would not mind having translated.</p>
+<h2 id="part-8">Sources</h2>
 <ul class="case-sources">
 <li><a href="https://hmgroup-acc-app.azurewebsites.net/wp-content/uploads/2021/03/H-M-Hennes-Mauritz-AB-Three-month-report.pdf" target="_blank" rel="noopener">H&amp;M Group, three-month report, March 2021</a></li>
 <li><a href="https://hmgroup.com/wp-content/uploads/2021/07/The-full-report-PDF.pdf" target="_blank" rel="noopener">H&amp;M Group, six-month report, July 2021</a></li>
@@ -221,8 +238,38 @@
 </ul>
 <p class="case-sources">Background reading: Andrew Inkpen and Jonas Gamso, “H&amp;M in China”, Thunderbird School of Global Management, 2021. It is my source for the outline of the events and for the subjects of the first five questions. The wording of the questions, the sums, the plan, the draft statement and all three illustrations are mine. No text, tables or figures from the case are reproduced here, and figures found only in the case are left out.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../meta/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/meta.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-meta">
+                            </div>
+                            <span class="case-year">2021</span>
+                            <p class="case-sector">Social media</p>
+                            <h3 class="case-name">Meta</h3>
+                            <p class="case-q">Who is allowed to say no?</p>
+                            <p class="case-after">Inspired by the Message Monsters stamps, 2021</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../sony/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/sony.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-sony">
+                            </div>
+                            <span class="case-year">2017</span>
+                            <p class="case-sector">Electronics</p>
+                            <h3 class="case-name">Sony</h3>
+                            <p class="case-q">The courage to sell fewer</p>
+                            <p class="case-after">Inspired by the Ukiyo-e series, 2017</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -236,6 +283,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/hm" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

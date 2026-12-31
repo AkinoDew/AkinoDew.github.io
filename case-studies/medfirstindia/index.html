@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f8e9eb; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,34 +47,50 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#c0344c;--case-deep:#832334;--red:#c0344c;--red-light:#e3a3af;--paper:#fdf8f9;--cream:#f8e9eb;--rule:#edc6cd;--rule-light:#f2d6db;--ink:#35171c;--text:#342124;--muted:#72575b;--espresso:#4c1921;--hero:#c0344c;--hero-deep:#832334;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:43">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Medical supplies</p>
                         <h1>MedfirstIndia: waiting for the second order</h1>
                         <p class="paper-meta">MedfirstIndia Trading Private Limited, India · Open for about three years, closed in 2018</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/medfirstindia.webp" width="792" height="590" alt="" style="view-transition-name:stamp-medfirstindia"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>The founders say their biggest mistake was not using their data. I think it was a smaller part of the problem than they believe. Their customers had already told them the main thing, which is that clinics would buy the odd instrument but would not depend on them. The number to watch was the second order. It was never going to be on the analytics screen, because nobody had asked for it.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Eight questions">Eight questions: <a href="#q1">1. The excuse</a> <a href="#q2">2. The click</a> <a href="#q3">3. The cause</a> <a href="#q4">4. The chart</a> <a href="#q5">5. The score</a> <a href="#q6">6. The clinic</a> <a href="#q7">7. The focus</a> <a href="#q8">8. The test</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Eight questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
+<nav class="case-questions" aria-label="Eight questions"><span class="label">Eight questions</span> <a href="#q1">1. The excuse</a> <a href="#q2">2. The click</a> <a href="#q3">3. The cause</a> <a href="#q4">4. The chart</a> <a href="#q5">5. The score</a> <a href="#q6">6. The clinic</a> <a href="#q7">7. The focus</a> <a href="#q8">8. The test</a></nav>
 
-                    <h2>1. The decision</h2>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>MedfirstIndia sold medical supplies online in India, from cotton balls to breathing machines. Its idea was fair and useful. Big hospitals buy in bulk and get good prices. Small hospitals, shared clinics and doctors working alone do not. A website could give them the choice and the prices that large hospitals already had. It ran for about three years and closed in 2018 (<a href="https://store.hbr.org/product/medfirstindia-digital-marketing-analytics-for-decision-making/W34167" target="_blank" rel="noopener">Harvard Business Publishing</a>).</p>
                     <p>Most of its marketing was digital: search advertisements, Facebook, email and a small call centre, planned with an outside agency. Google Analytics, a free tool that records what visitors do, was running all the time. Hardly anybody studied it. Looking back, the founders named this as their biggest mistake.</p>
                     <p>So the decision to judge is this: with little money and three years, what should the founders have measured, and what should they have done about it? And is their own explanation, that they did not use the data, the right one?</p>
                     <p>One caution before starting. One of the founders is also an author of the case. That gives it rare honesty, and it also means that the diagnosis comes from someone who was there and is looking back. I have treated it as evidence to test, not as the answer.</p>
 
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>Everything here describes the world as it was by 2018, though two of the sources were printed later.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -90,7 +106,7 @@
                     </table>
                     <p>The American prices are only a guide. Clicks in India probably cost less, but I found no reliable Indian figure for this trade. The most important number is missing altogether: how many clinics bought a second time.</p>
 
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: money.</strong> The founders ran the company largely on their own means. Every rupee spent on a click was not spent on stock, prices or people.</li>
                     <li><strong>Real: the buyer has no time.</strong> In a clinic of six people, the person who orders gauze is also doing something else.</li>
@@ -102,7 +118,7 @@
                     <li><strong>Habit: leaving the numbers to the agency.</strong> It saves time today, and it hides the one thing a founder most needs to know.</li>
                     </ul>
 
-                    <h2>4. Eight questions, answered</h2>
+                    <h2 id="part-4">4. Eight questions, answered</h2>
                     <p>The case sets no questions, so I framed these.</p>
 
                     <h3 id="q1">Question 1. If every page had been measured perfectly, what would the founders have learned that their customers had not already told them?</h3>
@@ -219,14 +235,14 @@
                     <p><strong>Why eight and four?</strong> Suppose a healthy business needs one clinic in four to come back. Then four or fewer out of forty would happen by bad luck only about 2 times in 100. And if the true figure is a hopeless one in ten, eight or more would happen by good luck only about 4 times in 100. So neither mistake is likely, and both limits are fixed before anyone has a reason to argue with them.</p>
                     <p>Forty clinics in one city cannot prove that the idea works across India. They can show that it does not work even where it has the best chance. That is the cheaper thing to learn first.</p>
 
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>The idea was not foolish. Medikabazaar began in the same year with a similar one. Two months or so after MedfirstIndia closed, it raised $5 million, and it planned to go from seven fulfilment centres to more than twenty (<a href="https://yourstory.com/2018/10/medikabazaar-raises-funding/" target="_blank" rel="noopener">YourStory</a>, 2018). By July 2019 it said that it served more than 18,000 hospitals and medical centres, and that 65 to 70% of its customers were in smaller cities and below (<a href="https://yourstory.com/2019/07/medtech-startup-medikabazaar-healthcare-india" target="_blank" rel="noopener">YourStory</a>, 2019). Those are the customers MedfirstIndia had expected and did not find.</p>
                     <p>What was the difference? I cannot prove it, but the new money was meant for technology, people, warehouses and delivery, not only for being seen. That fits question 6: a clinic pays for certainty, and certainty is made of stock that is nearby.</p>
                     <p>Yet this is not a simple story of a winner. In the year to March 2024, Medikabazaar’s gross revenue was ₹1,355.6 crore and its loss was about ₹394 crore. It spent ₹1.20 for each rupee of operating revenue (<a href="https://entrackr.com/fintrackr/medikabazaar-rebounds-with-rs-1355-cr-gross-revenue-in-fy24-9313969" target="_blank" rel="noopener">Entrackr</a>, 2025). A forensic audit also reportedly found that it had overstated the value of its sales for the year to March 2023 by more than half. Its investors made a claim, the company said it had been advised to contest it, and the co-founder who had led it denied all wrongdoing (<a href="https://medicaldialogues.in/news/industry/rs-278-cr-indemnity-claim-inflated-gmv-board-ouster-inside-the-medikabazaar-controversy-146996" target="_blank" rel="noopener">Medical Dialogues</a>, 2025).</p>
                     <p>Put the two companies side by side. One had numbers that no one read. The other had numbers that many people read, and that are now in dispute. In neither case was the number on the screen the same thing as the health of the business.</p>
                     <p>A third company, Zoplar, sold used and refurbished equipment to small and medium hospitals around Delhi. It closed in February 2025, about a month after raising $3.4 million, reportedly because a regulator ruled against importing such devices (<a href="https://inc42.com/buzz/b2b-healthcare-startup-zoplar-shuts-operations/" target="_blank" rel="noopener">Inc42</a>, 2025). Some failures have nothing to do with marketing.</p>
 
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>The first objection is that the founders were there and I was not. They say that the data could have shown them where to focus. Even poor data might have shown that people looked at instruments and ignored cotton balls. If so, reading it would have led to the same place as my advice, and sooner.</p>
                     <p>I accept part of this. Clean data on which pages clinics returned to would have made the clue in question 6 louder. But the clue was already there, in the orders, and it did not change the plan. A team that does not act on what it has heard will not act on what it has read.</p>
                     <p>The second objection is stronger. Perhaps focus was not the answer either. Medikabazaar did the opposite: it raised money and sold a very wide range. On this view MedfirstIndia did not fail because it was unfocused or because it did not measure. It failed because it was poor. In a business of thin profits and fast delivery, size may be the only thing that works, and forty happy clinics in one city would only have been a slower way to close.</p>
@@ -234,7 +250,7 @@
                     <p>Three things would change my mind: records showing that many clinics did reorder without advertising, evidence that a wide range was what brought them, or proof that the sales missing from the reports were large enough to make one of the channels pay.</p>
                     <p><strong>The lesson:</strong> data does not tell a company what to focus on. It answers the questions of a company that has already chosen. Choose something small, and then count who comes back.</p>
 
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://store.hbr.org/product/medfirstindia-digital-marketing-analytics-for-decision-making/W34167" target="_blank" rel="noopener">Harvard Business Publishing, public summary of the MedfirstIndia case, 2024</a></li>
                     <li><a href="https://nipfp.org.in/media/documents/WP_254_2019.pdf" target="_blank" rel="noopener">National Institute of Public Finance and Policy, on private hospitals in India, working paper 254, 2019</a></li>
@@ -252,8 +268,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Lambert, Lavin, Racherla and Karpuram, “MedfirstIndia: Digital Marketing Analytics for Decision-Making”, Ivey Publishing, 2024. It is my source for the company’s story, its marketing, its tracking faults and the two maps, all told here in my own words. The company’s own figures are left out on purpose. The questions, the sums, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../webtoon/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/webtoon.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-webtoon">
+                            </div>
+                            <span class="case-year">2022</span>
+                            <p class="case-sector">Comics</p>
+                            <h3 class="case-name">WEBTOON</h3>
+                            <p class="case-q">Win the reader before the screen</p>
+                            <p class="case-after">Inspired by the Chaekado bookshelf stamps, 2022</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../silver-bird/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/silver-bird.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-silver-bird">
+                            </div>
+                            <span class="case-year">2012</span>
+                            <p class="case-sector">Bakery</p>
+                            <h3 class="case-name">Silver Bird</h3>
+                            <p class="case-q">Check the warehouse, not the papers</p>
+                            <p class="case-after">Inspired by the Malaysian Currency stamps, 2012</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -267,6 +313,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/medfirstindia" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

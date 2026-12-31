@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f7eae7; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
     <style>
         .case-figure-wide { display: block; }
@@ -56,28 +56,45 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#bb4028;--case-deep:#7f2c1b;--red:#bb4028;--red-light:#e0a99e;--paper:#fdf8f7;--cream:#f7eae7;--rule:#eccac3;--rule-light:#f1d9d4;--ink:#341914;--text:#342320;--muted:#715955;--espresso:#4a1d15;--hero:#bb4028;--hero-deep:#7f2c1b;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:43">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Electronics and entertainment</p>
                         <h1>Sony: the courage to sell fewer televisions</h1>
                         <p class="paper-meta">Kazuo Hirai, Sony Corporation, Japan · Decision date: June 2017</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/sony.webp" width="792" height="590" alt="" style="view-transition-name:stamp-sony"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Hirai was right to keep televisions and to stop measuring them by size. Sony sold 46% fewer sets, and the business went from a large loss to a steady profit while the currency worked against it. But a repaired business is not a growing one. In 2017 his next task was to make the discipline outlast him: no return to volume, a written reason to leave each business, and an early answer to who should own televisions.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The silence</a> <a href="#q2">2. The size</a> <a href="#q3">3. The listener</a> <a href="#q4">4. The proof</a> <a href="#q5">5. The pain</a> <a href="#q6">6. The new</a> <a href="#q7">7. The inch</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What I would have done</a></li>
+                            <li><a href="#part-6">What happened next</a></li>
+                            <li><a href="#part-7">The strongest case against this verdict</a></li>
+                            <li><a href="#part-8">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-<h2>1. The decision</h2><p>In June 2017 Kazuo Hirai stood before Sony’s shareholders with something rare to offer: a good forecast. The company expected an operating profit of ¥500 billion, a level it had not reached for twenty years (<a href="https://japantimes.co.jp/news/2017/05/23/business/corporate-business/sony-get-groove-back-ceo-kazuo-hirai-says" target="_blank" rel="noopener">Japan Times</a>). Televisions, which had lost money for ten years in a row, were in their third year of profit.</p><p>Hirai was an unlikely person to have done it. His career had been in music and games, and not in the electronics that Sony people thought of as the real Sony. He became responsible for televisions in 2011 and for the whole company in April 2012. He then gave up a sales target, sold famous buildings, left the computer business, cut the head office and, for one year, paid no dividend.</p><p>So there are two things to decide. The first looks back: was it his leadership that repaired Sony, or time and luck? The second looks forward. A company that has been saved by saying no is about to have money again. What should Hirai do so that it does not forget?</p>
-<h2>2. What was known then</h2><p>Everything here was public by June 2017, although some of it is easiest to read in later reports. Years end in March.</p><table class="table">
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The silence</a> <a href="#q2">2. The size</a> <a href="#q3">3. The listener</a> <a href="#q4">4. The proof</a> <a href="#q5">5. The pain</a> <a href="#q6">6. The new</a> <a href="#q7">7. The inch</a></nav>
+
+<h2 id="part-1">1. The decision</h2><p>In June 2017 Kazuo Hirai stood before Sony’s shareholders with something rare to offer: a good forecast. The company expected an operating profit of ¥500 billion, a level it had not reached for twenty years (<a href="https://japantimes.co.jp/news/2017/05/23/business/corporate-business/sony-get-groove-back-ceo-kazuo-hirai-says" target="_blank" rel="noopener">Japan Times</a>). Televisions, which had lost money for ten years in a row, were in their third year of profit.</p><p>Hirai was an unlikely person to have done it. His career had been in music and games, and not in the electronics that Sony people thought of as the real Sony. He became responsible for televisions in 2011 and for the whole company in April 2012. He then gave up a sales target, sold famous buildings, left the computer business, cut the head office and, for one year, paid no dividend.</p><p>So there are two things to decide. The first looks back: was it his leadership that repaired Sony, or time and luck? The second looks forward. A company that has been saved by saying no is about to have money again. What should Hirai do so that it does not forget?</p>
+<h2 id="part-2">2. What was known then</h2><p>Everything here was public by June 2017, although some of it is easiest to read in later reports. Years end in March.</p><table class="table">
 <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
 <tbody>
 <tr><td>The old target</td><td>40 million televisions a year, or a fifth of the world market, by March 2013</td><td><a href="https://finchannel.com/tv-business-profitability-improvement-plan/31028/tech-2/2011/11/" target="_blank" rel="noopener">2011 plan</a>, November 2011</td></tr>
@@ -90,8 +107,8 @@
 <tr><td>The whole company in 2017</td><td>Operating profit of ¥288.7 billion</td><td><a href="https://www.sec.gov/Archives/edgar/data/0000313838/000115752317001266/a51547767.htm" target="_blank" rel="noopener">results to March 2017</a></td></tr>
 </tbody>
 </table><p>The row I would look at longest is the first. Forty million was nearly double the most that Sony had ever sold. A target like that is no longer a plan. It is a way of not discussing the loss.</p>
-<h2>3. Real limits and old habits</h2><ul><li><strong>Real: the screen comes from somebody else.</strong> Sony left its panel venture with Samsung in January 2012 (<a href="https://www.sec.gov/Archives/edgar/data/313838/000119312512284981/d305818d20f.htm" target="_blank" rel="noopener">annual report, 2012</a>). From then on the largest cost in the set was bought from suppliers who also sold to its rivals.</li><li><strong>Real: the costs are in dollars.</strong> When the dollar rises, a Sony television costs more to make. No manager in Tokyo controls that.</li><li><strong>Real: people cannot be dismissed quickly in Japan.</strong> Costs come down slowly, by moving people, and the saving arrives after the pain.</li><li><strong>Habit: bigger is cheaper.</strong> True for the company that makes the panels. Much less true for one that buys them.</li><li><strong>Habit: televisions are the face of Sony.</strong> This was an honest feeling, and it made every hard question sound like disloyalty.</li><li><strong>Habit: the head office is not a cost.</strong> Each business was told to save, and the building that told them was left alone.</li></ul>
-<h2>4. Seven questions, answered</h2><p>The case sets no questions, so these seven are mine. The first five ask what was really repaired, and by whom. The last two ask what should come next.</p>
+<h2 id="part-3">3. Real limits and old habits</h2><ul><li><strong>Real: the screen comes from somebody else.</strong> Sony left its panel venture with Samsung in January 2012 (<a href="https://www.sec.gov/Archives/edgar/data/313838/000119312512284981/d305818d20f.htm" target="_blank" rel="noopener">annual report, 2012</a>). From then on the largest cost in the set was bought from suppliers who also sold to its rivals.</li><li><strong>Real: the costs are in dollars.</strong> When the dollar rises, a Sony television costs more to make. No manager in Tokyo controls that.</li><li><strong>Real: people cannot be dismissed quickly in Japan.</strong> Costs come down slowly, by moving people, and the saving arrives after the pain.</li><li><strong>Habit: bigger is cheaper.</strong> True for the company that makes the panels. Much less true for one that buys them.</li><li><strong>Habit: televisions are the face of Sony.</strong> This was an honest feeling, and it made every hard question sound like disloyalty.</li><li><strong>Habit: the head office is not a cost.</strong> Each business was told to save, and the building that told them was left alone.</li></ul>
+<h2 id="part-4">4. Seven questions, answered</h2><p>The case sets no questions, so these seven are mine. The first five ask what was really repaired, and by whom. The last two ask what should come next.</p>
 <h3 id="q1">Question 1. When a business loses money for ten years and everybody can see it, what is missing: the knowledge, or the permission to act?</h3>
 <p><strong>The permission. The loss was printed every year. What was missing was one person who was responsible for all of it, and who was allowed to say that the target itself was wrong.</strong></p><p>It is tempting to believe that Sony’s earlier leaders did not understand. I do not think that is fair. The case describes them seeing a great deal. Nobuyuki Idei said early that networks would change everything. Howard Stringer closed factories, cut thousands of jobs and tried to break down the walls between departments. Hirai himself, as the case tells it, believed that others had reached his conclusions before him.</p><p>So why did nothing change? Because every part of the company, as I read the case, had a good reason of its own to go on.</p><table class="table">
 <thead><tr><th scope="col">Who</th><th scope="col">What they wanted</th><th scope="col">Why it was reasonable</th><th scope="col">What it did to the whole</th></tr></thead>
@@ -190,7 +207,7 @@
 <tr><td>Image chips</td><td><span class="on-phone">Only Sony: </span>Skill in making them</td><td><span class="on-phone">Lasts: </span>Years, while the spending continues</td><td><span class="on-phone">Enough: </span>It sits in other companies’ inch</td></tr>
 </tbody>
 </table><p>Read downwards, the table says something uncomfortable. The businesses with the strongest protection are not the ones in which Sony’s hardware touches the customer. In games and music the feeling is owned, and can be sold again next month. In a television it is sold once, and the customer is then gone for seven years.</p><p>So <em>kando</em> is a good purpose and an incomplete strategy. It explains what to make. It does not say which businesses can keep what they earn from making it. For that, the plan of 2015 was better guidance. It put devices, games, films and music in the group meant to grow, and televisions and phones in a group where the task was to control risk (<a href="https://www.sonyrumors.net/2015/02/18/sony-launches-new-mid-term-strategy-2015-2017" target="_blank" rel="noopener">2015 plan</a>). That is a cool sentence to write about the product that made you famous, and the bravest one in the plan.</p><p>It also explains a refusal. In 2013 the investor Third Point, with about 7% of Sony, wanted up to a fifth of the entertainment business sold, to free money for electronics. The board said no, unanimously (<a href="https://iol.co.za/technology/2013-08-06-sony-rejects-proposal-for-spin-off/" target="_blank" rel="noopener">IOL</a>). If the table is right, so was the board. It would have sold part of what lasts to feed what does not.</p>
-<h2>5. What I would have done</h2><p>Starting in July 2017, with money coming in at last. This is the dangerous moment, because every department that went without will now have a good case. The limits below are my own, and others could defend different ones.</p><table class="table">
+<h2 id="part-5">5. What I would have done</h2><p>Starting in July 2017, with money coming in at last. This is the dangerous moment, because every department that went without will now have a good case. The limits below are my own, and others could defend different ones.</p><table class="table">
 <thead><tr><th scope="col">When</th><th scope="col">What to do</th><th scope="col">Why</th><th scope="col">How to know it works</th></tr></thead>
 <tbody>
 <tr><td>By September 2017</td><td><span class="on-phone">Do: </span>Take the number of units sold out of every bonus</td><td><span class="on-phone">Why: </span>Question 2. The old target will return under a new name</td><td><span class="on-phone">Check: </span>Sales staff can state the profit on a set</td></tr>
@@ -201,9 +218,9 @@
 <tr><td>By March 2019</td><td><span class="on-phone">Do: </span>Ask who would be the best owner of televisions, while they still make money</td><td><span class="on-phone">Why: </span>A healthy business can choose its partner. A sick one is chosen</td><td><span class="on-phone">Check: </span>A written answer, even if it is “us”</td></tr>
 </tbody>
 </table><p><strong>What would settle it.</strong> If televisions hold a margin of 5% through one bad year for the currency, they have earned their place, and the last question can wait. If the margin exists only in good years, Sony owns a famous product and not a good business.</p><p><strong>When to stop.</strong> If any unit asks for money to gain share, and cannot say what a customer would pay extra for, the answer is no. This is the whole lesson of the ten years, in a form that fits on a card.</p>
-<h2>6. What happened next</h2><p>The forecast was beaten. In the year to March 2018 Sony earned an operating profit of ¥734.9 billion, and televisions and audio rose to ¥85.8 billion (<a href="https://www.sec.gov/Archives/edgar/data/313838/000115752318000843/a51795106.htm" target="_blank" rel="noopener">results to March 2018</a>). Out of an increase of ¥446 billion, televisions and audio brought ¥27 billion. Image chips brought ¥172 billion and films ¥122 billion, largely because the year before had been so bad for both. In April 2018 Hirai handed over to Yoshida, the man who had said he would not always agree.</p><p>Phones went the other way. They lost ¥27.6 billion in that same year and ¥97.1 billion in the next (<a href="https://androidauthority.com/sony-smartphones-pressure-exit-980179" target="_blank" rel="noopener">Android Authority</a>). My rule of two years would have forced the question in 2019. I knew this when I wrote the rule, so it should not be counted as foresight.</p><p>Televisions stayed small. Sony sold 9.3 million in the year to March 2021 (<a href="https://the-shashi.com/tse/6758/kpi/" target="_blank" rel="noopener">The Shashi</a>). Then in January 2026 it announced that the business would move into a joint venture, with 51% held by TCL of China and 49% by Sony (<a href="https://www.sony.co.jp/en/news-release/202601/26-0120E/index.html" target="_blank" rel="noopener">Sony, January 2026</a>). The agreements that followed value the business, including home audio, at about ¥103 billion. The new company is to be called BRAVIA Inc. and should begin in April 2027, if regulators agree. Its planned chief executive is Kazuo Kii (<a href="https://www.stocktitan.net/sec-filings/SONY/6-k-sony-group-corp-current-report-foreign-issuer-262f73cb9b1a.html" target="_blank" rel="noopener">Sony’s filing</a>), who appears in the case as one of the managers who repaired Sony’s televisions.</p><p>It is worth stopping at that number. The price for the whole business is about an eighth of what televisions had lost in their ten bad years. But it is a price. In 2012, with a loss of ¥148 billion a year, it is hard to imagine anyone paying it.</p><p>Meanwhile the rest of Sony grew into what the table in question 7 suggests. In the year to March 2026 games, music and image chips earned ¥1,268 billion, nearly nine tenths of the operating profit (<a href="https://investgame.net/wp-content/uploads/2026/05/2026-05-08-25q4_sony_earnings_clean_wp.pdf" target="_blank" rel="noopener">results to March 2026</a>).</p>
-<h2>7. The strongest case against this verdict</h2><p>The best objection is that Hirai should have left televisions in 2012, and that 2026 proves it. On this view he spent five years and a great deal of talent on rescuing a business that Sony then gave up control of. The same people could have been working on games or chips.</p><p>It is a serious point, and I accept half of it. Televisions were never going to be the future. But leaving is also expensive. The sales companies in many countries were built around televisions, and would have needed closing or rebuilding too. A business that loses ¥148 billion a year can usually be given away only with money attached. Repairing it first gave Sony ten years of choice, and in the end a partner instead of a rescuer. I would have asked the question of ownership sooner than Sony did. I would not have asked it in 2012.</p><p>The second objection is that I have told the story of a hero. Sony also had the good fortune of a successful PlayStation in 2013 and of every phone maker wanting better cameras. I have tried to allow for this by judging Hirai mainly on televisions, where luck was mostly against him. For the company as a whole, I cannot separate the leader from the times, and I doubt that anybody can.</p><p>The third is about the witnesses. Much of what we know about the listening comes from Hirai, from his book and from colleagues, and the case itself was reviewed by the company before it was published. I found no independent survey of what employees thought.</p><p>Three things would change my mind: a credible offer for the television business in 2012 that Sony refused, evidence that the loss would have closed at the same speed under the plan of 2011 without the changes of 2014, or a survey showing that trust inside Sony did not improve.</p><p><strong>The lesson:</strong> a leader who wants to save a company has to find out what it is proud of and what it is hiding behind, and at Sony they were the same product. Hirai kept the pride and took away the hiding place. That is harder than cutting, and it is the part worth learning.</p>
-<h2>Sources</h2>
+<h2 id="part-6">6. What happened next</h2><p>The forecast was beaten. In the year to March 2018 Sony earned an operating profit of ¥734.9 billion, and televisions and audio rose to ¥85.8 billion (<a href="https://www.sec.gov/Archives/edgar/data/313838/000115752318000843/a51795106.htm" target="_blank" rel="noopener">results to March 2018</a>). Out of an increase of ¥446 billion, televisions and audio brought ¥27 billion. Image chips brought ¥172 billion and films ¥122 billion, largely because the year before had been so bad for both. In April 2018 Hirai handed over to Yoshida, the man who had said he would not always agree.</p><p>Phones went the other way. They lost ¥27.6 billion in that same year and ¥97.1 billion in the next (<a href="https://androidauthority.com/sony-smartphones-pressure-exit-980179" target="_blank" rel="noopener">Android Authority</a>). My rule of two years would have forced the question in 2019. I knew this when I wrote the rule, so it should not be counted as foresight.</p><p>Televisions stayed small. Sony sold 9.3 million in the year to March 2021 (<a href="https://the-shashi.com/tse/6758/kpi/" target="_blank" rel="noopener">The Shashi</a>). Then in January 2026 it announced that the business would move into a joint venture, with 51% held by TCL of China and 49% by Sony (<a href="https://www.sony.co.jp/en/news-release/202601/26-0120E/index.html" target="_blank" rel="noopener">Sony, January 2026</a>). The agreements that followed value the business, including home audio, at about ¥103 billion. The new company is to be called BRAVIA Inc. and should begin in April 2027, if regulators agree. Its planned chief executive is Kazuo Kii (<a href="https://www.stocktitan.net/sec-filings/SONY/6-k-sony-group-corp-current-report-foreign-issuer-262f73cb9b1a.html" target="_blank" rel="noopener">Sony’s filing</a>), who appears in the case as one of the managers who repaired Sony’s televisions.</p><p>It is worth stopping at that number. The price for the whole business is about an eighth of what televisions had lost in their ten bad years. But it is a price. In 2012, with a loss of ¥148 billion a year, it is hard to imagine anyone paying it.</p><p>Meanwhile the rest of Sony grew into what the table in question 7 suggests. In the year to March 2026 games, music and image chips earned ¥1,268 billion, nearly nine tenths of the operating profit (<a href="https://investgame.net/wp-content/uploads/2026/05/2026-05-08-25q4_sony_earnings_clean_wp.pdf" target="_blank" rel="noopener">results to March 2026</a>).</p>
+<h2 id="part-7">7. The strongest case against this verdict</h2><p>The best objection is that Hirai should have left televisions in 2012, and that 2026 proves it. On this view he spent five years and a great deal of talent on rescuing a business that Sony then gave up control of. The same people could have been working on games or chips.</p><p>It is a serious point, and I accept half of it. Televisions were never going to be the future. But leaving is also expensive. The sales companies in many countries were built around televisions, and would have needed closing or rebuilding too. A business that loses ¥148 billion a year can usually be given away only with money attached. Repairing it first gave Sony ten years of choice, and in the end a partner instead of a rescuer. I would have asked the question of ownership sooner than Sony did. I would not have asked it in 2012.</p><p>The second objection is that I have told the story of a hero. Sony also had the good fortune of a successful PlayStation in 2013 and of every phone maker wanting better cameras. I have tried to allow for this by judging Hirai mainly on televisions, where luck was mostly against him. For the company as a whole, I cannot separate the leader from the times, and I doubt that anybody can.</p><p>The third is about the witnesses. Much of what we know about the listening comes from Hirai, from his book and from colleagues, and the case itself was reviewed by the company before it was published. I found no independent survey of what employees thought.</p><p>Three things would change my mind: a credible offer for the television business in 2012 that Sony refused, evidence that the loss would have closed at the same speed under the plan of 2011 without the changes of 2014, or a survey showing that trust inside Sony did not improve.</p><p><strong>The lesson:</strong> a leader who wants to save a company has to find out what it is proud of and what it is hiding behind, and at Sony they were the same product. Hirai kept the pride and took away the hiding place. That is harder than cutting, and it is the part worth learning.</p>
+<h2 id="part-8">Sources</h2>
 <ul class="case-sources">
 <li><a href="https://finchannel.com/tv-business-profitability-improvement-plan/31028/tech-2/2011/11/" target="_blank" rel="noopener">Sony’s plan for its television business, November 2011, as reported by the Financial Channel</a></li>
 <li><a href="https://www.slideshare.net/slideshow/fy2012-6-kpdf/47903036" target="_blank" rel="noopener">Sony, results for the year to March 2012</a></li>
@@ -239,8 +256,39 @@
 </ul>
 <p class="case-sources">Background reading: Stefan Thomke, Atsushi Osanai and Akiko Kanno, “Sony”, Harvard Business School, 2018, revised 2020. It is my source for the story of the turnaround inside the company, and where I rely on it alone the text says so. The seven questions, the sums, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../huawei/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/huawei.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-huawei">
+                                <span class="case-play"><span aria-hidden="true">▶</span> Trailer</span>
+                            </div>
+                            <span class="case-year">2012</span>
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">Huawei</h3>
+                            <p class="case-q">Giving up other people's phones</p>
+                            <p class="case-after">Inspired by the Year of the Dragon stamp, 2012</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../blackberry/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/blackberry.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-blackberry">
+                            </div>
+                            <span class="case-year">2008</span>
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">BlackBerry</h3>
+                            <p class="case-q">The rebuild that started late</p>
+                            <p class="case-after">Inspired by the Founding of Québec stamp, 2008</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -254,6 +302,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/sony" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

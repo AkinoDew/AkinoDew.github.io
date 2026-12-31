@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f9e8e8; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
     <style>
         .case-figure-wide { display: block; }
@@ -56,28 +56,45 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#c42a2a;--case-deep:#851d1d;--red:#c42a2a;--red-light:#e49f9f;--paper:#fdf8f8;--cream:#f9e8e8;--rule:#eec3c3;--rule-light:#f3d4d4;--ink:#351515;--text:#352020;--muted:#735555;--espresso:#4d1515;--hero:#c42a2a;--hero-deep:#851d1d;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:52">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Casinos</p>
                         <h1>Caesars: let the people who do the work hold the pen</h1>
                         <p class="paper-meta">Harrah’s Metropolis, Caesars Entertainment, United States · Decision date: December 2014</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/caesars.webp" width="792" height="590" alt="" style="view-transition-name:stamp-caesars"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Hirsch should have used a few experts to prepare and measure, and let the employees decide how their own work would change, in sessions of hours and not weeks. And he should have asked less of lean. It could help the casino keep its guests. There was no good reason to expect it to bring back, by itself, the four in ten visits the casino had lost.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The guests</a> <a href="#q2">2. The waste</a> <a href="#q3">3. The minutes</a> <a href="#q4">4. The proof</a> <a href="#q5">5. The pen</a> <a href="#q6">6. The fade</a> <a href="#q7">7. The clock</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What I would have done</a></li>
+                            <li><a href="#part-6">What happened next</a></li>
+                            <li><a href="#part-7">The strongest case against this verdict</a></li>
+                            <li><a href="#part-8">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-<h2>1. The decision</h2><p>In December 2014 Brad Hirsch was running Harrah’s Metropolis, a Caesars casino and hotel on the Ohio River in southern Illinois. Its new casino floor had opened a few weeks before (<a href="https://prnewswire.com/news-releases/harrahs-metropolis-to-unveil-new-look-this-november-277788831.html" target="_blank" rel="noopener">Harrah’s Metropolis</a>). The building was fresh. The way people worked inside it was not.</p><p>He had done something about that once already. In 2009 he had brought lean, the method of finding and removing waste that began at Toyota, to the Caesars casinos in Tunica, Mississippi. It was done through <em>kaizen</em> events: a small team of employees leaves its normal work for a week, studies one process, and changes it before going back. There were dozens of them, and they were judged a success. The chief executive had told investors that lean would go to the whole company (<a href="https://www.sec.gov/Archives/edgar/data/0000858339/000119312509053616/dex991.htm" target="_blank" rel="noopener">2008 results</a>).</p><p>Metropolis was a single, smaller casino, with nobody next door to lend staff. So there were two choices. Repeat Tunica and involve everyone, which is slow and takes people off the floor. Or give the job to a small team of experts, which is quicker (<a href="https://thunderbird.asu.edu/index.php/thought-leadership/journals-case-series/case-series-listing/implementing-lean-operations-caesars" target="_blank" rel="noopener">the case’s public summary</a>). The question is which to choose. Before that, I want to ask what lean could do for this casino at all.</p>
-<h2>2. What was known then</h2><p>Everything here had happened by December 2014, although some of it is easiest to read in later reports.</p><table class="table">
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The guests</a> <a href="#q2">2. The waste</a> <a href="#q3">3. The minutes</a> <a href="#q4">4. The proof</a> <a href="#q5">5. The pen</a> <a href="#q6">6. The fade</a> <a href="#q7">7. The clock</a></nav>
+
+<h2 id="part-1">1. The decision</h2><p>In December 2014 Brad Hirsch was running Harrah’s Metropolis, a Caesars casino and hotel on the Ohio River in southern Illinois. Its new casino floor had opened a few weeks before (<a href="https://prnewswire.com/news-releases/harrahs-metropolis-to-unveil-new-look-this-november-277788831.html" target="_blank" rel="noopener">Harrah’s Metropolis</a>). The building was fresh. The way people worked inside it was not.</p><p>He had done something about that once already. In 2009 he had brought lean, the method of finding and removing waste that began at Toyota, to the Caesars casinos in Tunica, Mississippi. It was done through <em>kaizen</em> events: a small team of employees leaves its normal work for a week, studies one process, and changes it before going back. There were dozens of them, and they were judged a success. The chief executive had told investors that lean would go to the whole company (<a href="https://www.sec.gov/Archives/edgar/data/0000858339/000119312509053616/dex991.htm" target="_blank" rel="noopener">2008 results</a>).</p><p>Metropolis was a single, smaller casino, with nobody next door to lend staff. So there were two choices. Repeat Tunica and involve everyone, which is slow and takes people off the floor. Or give the job to a small team of experts, which is quicker (<a href="https://thunderbird.asu.edu/index.php/thought-leadership/journals-case-series/case-series-listing/implementing-lean-operations-caesars" target="_blank" rel="noopener">the case’s public summary</a>). The question is which to choose. Before that, I want to ask what lean could do for this casino at all.</p>
+<h2 id="part-2">2. What was known then</h2><p>Everything here had happened by December 2014, although some of it is easiest to read in later reports.</p><table class="table">
 <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
 <tbody>
 <tr><td>Visits to Harrah’s Metropolis</td><td>1,027,000 in the year to June 2010, and 628,000 in the year to June 2014</td><td><a href="https://cgfa.ilga.gov/Upload/2015_wagering_in_il.pdf" target="_blank" rel="noopener">Illinois legislature</a>, Wagering in Illinois</td></tr>
@@ -89,8 +106,8 @@
 <tr><td>What became of the three casinos</td><td>Harrah’s Tunica closed on 2 June 2014. About 1,384 people were given notice</td><td><a href="https://investor.caesars.com/node/9856" target="_blank" rel="noopener">Caesars</a>; <a href="https://www.dol.gov/index.php/newsroom/releases/eta/eta20140730" target="_blank" rel="noopener">US Department of Labor</a></td></tr>
 </tbody>
 </table><p>The last row is the one I would not leave out. By the time Hirsch was asking whether to repeat Tunica, one of the three casinos he had learned it in had been shut for six months.</p>
-<h2>3. Real limits and old habits</h2><ul><li><strong>Real: a casino does not close.</strong> There is no quiet Sunday on which to rearrange the kitchen. Whoever is learning is not serving.</li><li><strong>Real: money must be watched.</strong> Two people count it, and somebody checks them. This looks like waste and is protection.</li><li><strong>Real: the tax form.</strong> In 2014 a slot win of $1,200 had to be reported. The machine locks, and an attendant must come, check the win and fill in the form (<a href="https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/" target="_blank" rel="noopener">CasinoBeats</a>).</li><li><strong>Real: there was no money to spare.</strong> Caesars had lost $2.9 billion in 2013 and owed about $21 billion (<a href="https://ggbmagazine.com/articles/weekly-feature-tough-times-in-tunica/" target="_blank" rel="noopener">Global Gaming Business</a>).</li><li><strong>Habit: the five-day week.</strong> Nothing about a kitchen shelf needs five days. The length suits the trainer’s diary.</li><li><strong>Habit: counting events and savings.</strong> Both are easy to count. Neither says whether a guest came back.</li><li><strong>Habit: thinking there are only two choices.</strong> “Everyone” and “experts” answer different parts of the same job, as question 5 will show.</li></ul>
-<h2>4. Seven questions, answered</h2><p>The case sets no questions. It ends with a manager wondering what to do next. These seven are mine, and they run from why the guests were leaving to how the work should be done.</p>
+<h2 id="part-3">3. Real limits and old habits</h2><ul><li><strong>Real: a casino does not close.</strong> There is no quiet Sunday on which to rearrange the kitchen. Whoever is learning is not serving.</li><li><strong>Real: money must be watched.</strong> Two people count it, and somebody checks them. This looks like waste and is protection.</li><li><strong>Real: the tax form.</strong> In 2014 a slot win of $1,200 had to be reported. The machine locks, and an attendant must come, check the win and fill in the form (<a href="https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/" target="_blank" rel="noopener">CasinoBeats</a>).</li><li><strong>Real: there was no money to spare.</strong> Caesars had lost $2.9 billion in 2013 and owed about $21 billion (<a href="https://ggbmagazine.com/articles/weekly-feature-tough-times-in-tunica/" target="_blank" rel="noopener">Global Gaming Business</a>).</li><li><strong>Habit: the five-day week.</strong> Nothing about a kitchen shelf needs five days. The length suits the trainer’s diary.</li><li><strong>Habit: counting events and savings.</strong> Both are easy to count. Neither says whether a guest came back.</li><li><strong>Habit: thinking there are only two choices.</strong> “Everyone” and “experts” answer different parts of the same job, as question 5 will show.</li></ul>
+<h2 id="part-4">4. Seven questions, answered</h2><p>The case sets no questions. It ends with a manager wondering what to do next. These seven are mine, and they run from why the guests were leaving to how the work should be done.</p>
 <h3 id="q1">Question 1. When a business is losing customers, what can better operations repair, and what can they not reach?</h3>
 <p><strong>They can repair the reasons people leave unhappy. They cannot give people a reason to come. Metropolis was missing visits, and nothing published shows that poor service was the cause.</strong></p><p>What a casino wins is two numbers multiplied: how many people come, and how much each visit brings in. Between 2010 and 2014 Metropolis lost $32.5 million a year. It is worth seeing which number did it.</p><figure class="case-figure case-figure-wide">
 <p class="exhibit-label">Harrah’s Metropolis, years to June 2010–2014</p>
@@ -177,7 +194,7 @@
 <tr><td>What is lost</td><td><span class="on-phone">Week: </span>Cover on the floor</td><td><span class="on-phone">Short: </span>The excitement of a shared week, which was real</td></tr>
 </tbody>
 </table><p>That is nearly four fifths less time away. It has a second advantage. A change tried between sessions meets a real Saturday night before anybody has declared it finished.</p><p>What it gives up is energy. A week together makes friends of people from different departments, and a morning does not. I would keep one full week a year, for one large problem that crosses departments, and hold it in the slowest month.</p>
-<h2>5. What I would have done</h2><p>Starting in January 2015, with the thresholds fixed in advance. They are my choices, and others could defend different ones.</p><table class="table">
+<h2 id="part-5">5. What I would have done</h2><p>Starting in January 2015, with the thresholds fixed in advance. They are my choices, and others could defend different ones.</p><table class="table">
 <thead><tr><th scope="col">When</th><th scope="col">What to do</th><th scope="col">Why</th><th scope="col">How to know it works</th></tr></thead>
 <tbody>
 <tr><td>Week 1</td><td><span class="on-phone">Do: </span>Say in one page what lean is for, what it will not touch, and what happens to saved time</td><td><span class="on-phone">Why: </span>Silence is read as job cuts</td><td><span class="on-phone">Check: </span>Ask twenty employees. Most can repeat the promise</td></tr>
@@ -188,14 +205,14 @@
 <tr><td>By month 6</td><td><span class="on-phone">Do: </span>Separately, give one person the job of bringing in guests who have not come for a year</td><td><span class="on-phone">Why: </span>Question 1. Lean will not do it</td><td><span class="on-phone">Check: </span>Share of new and returned cardholders who come again within 60 days</td></tr>
 </tbody>
 </table><p><strong>What would settle it.</strong> If at 90 days the experts’ changes have held as well as the shared ones, I was wrong about the pen, and the experts should do most of it because they are quicker. If the shared ones have kept clearly more, extend them. Eight problems can only show a large difference, so a small one should be treated as a draw. In a draw I would choose the shared way, for what it teaches.</p><p><strong>When to stop.</strong> If by December 2015 waits are shorter and returning visits are no better, the service was not what kept people away. Keep the improvements, stop adding events, and move the effort to question 1.</p>
-<h2>6. What happened next</h2><p>Within weeks the ground moved. On 15 January 2015 the main operating company of Caesars filed for bankruptcy protection, with a plan to turn $18.4 billion of debt into $8.6 billion. The casinos stayed open (<a href="https://investor.caesars.com/node/10041" target="_blank" rel="noopener">Caesars</a>). I found no public record of which approach Metropolis chose, so what follows cannot be read as a result of it.</p><p>The new floor did its work for one year. In the year to June 2015 visits rose by 11.7%. Winnings rose by 3.7%, more than at any other casino in the state. The state’s report credits the new building (<a href="https://cgfa.ilga.gov/Upload/2015_wagering_in_il.pdf" target="_blank" rel="noopener">Illinois legislature</a>). Even then, each visit brought in less than before: $119, against $128.</p><figure class="case-figure">
+<h2 id="part-6">6. What happened next</h2><p>Within weeks the ground moved. On 15 January 2015 the main operating company of Caesars filed for bankruptcy protection, with a plan to turn $18.4 billion of debt into $8.6 billion. The casinos stayed open (<a href="https://investor.caesars.com/node/10041" target="_blank" rel="noopener">Caesars</a>). I found no public record of which approach Metropolis chose, so what follows cannot be read as a result of it.</p><p>The new floor did its work for one year. In the year to June 2015 visits rose by 11.7%. Winnings rose by 3.7%, more than at any other casino in the state. The state’s report credits the new building (<a href="https://cgfa.ilga.gov/Upload/2015_wagering_in_il.pdf" target="_blank" rel="noopener">Illinois legislature</a>). Even then, each visit brought in less than before: $119, against $128.</p><figure class="case-figure">
 <p class="exhibit-label">Visits to Harrah’s Metropolis, thousands</p>
 <p class="case-figure-title">The new building bought one good year</p>
 <svg viewBox="0 0 500 252" role="img" aria-label="Bars for the years to June. 2014: 628 thousand visits. 2015: 702. 2016: 656. 2017: 563. 2018: 484. 2019: 444."><path d="M20 220H490" style="stroke:var(--ink);stroke-width:1.2;fill:none"/><path d="M24.0 67.8h54.0v152.2h-54.0z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="51.0" y="57.8" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--ink)">628</text><text x="51.0" y="243.0" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:15px;font-weight:500;fill:var(--muted)">2014</text><path d="M103.0 50.0h54.0v170.0h-54.0z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="130.0" y="40.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--red)">702</text><text x="130.0" y="243.0" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:15px;font-weight:500;fill:var(--muted)">2015</text><path d="M182.0 61.2h54.0v158.8h-54.0z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="209.0" y="51.2" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--ink)">656</text><text x="209.0" y="243.0" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:15px;font-weight:500;fill:var(--muted)">2016</text><path d="M261.0 83.6h54.0v136.4h-54.0z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="288.0" y="73.6" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--ink)">563</text><text x="288.0" y="243.0" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:15px;font-weight:500;fill:var(--muted)">2017</text><path d="M340.0 102.8h54.0v117.2h-54.0z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="367.0" y="92.8" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--ink)">484</text><text x="367.0" y="243.0" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:15px;font-weight:500;fill:var(--muted)">2018</text><path d="M419.0 112.6h54.0v107.4h-54.0z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="446.0" y="102.6" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--ink)">444</text><text x="446.0" y="243.0" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:15px;font-weight:500;fill:var(--muted)">2019</text></svg>
 <figcaption>Years to June, from <a href="https://cgfa.ilga.gov/Upload/2015_wagering_in_il.pdf" target="_blank" rel="noopener">Wagering in Illinois, 2015</a> and <a href="https://cgfa.ilga.gov/Upload/2019wageringinIllinois.pdf" target="_blank" rel="noopener">2019</a>. The new floor opened in November 2014. Flooding closed the casino for part of the last year.</figcaption>
 </figure><p>After that the guests drifted away again. By the year to June 2019 the casino won $68.7 million, 18% less than in 2015. All Illinois casinos together fell by 8% over the same years (<a href="https://cgfa.ilga.gov/Upload/2019wageringinIllinois.pdf" target="_blank" rel="noopener">Wagering in Illinois, 2019</a>). In the year to June 2025 it won $55.7 million from 380,000 visits, by which time another casino had opened at Carterville, also in southern Illinois (<a href="https://cgfa.ilga.gov/Upload/2025_Wagering_in_Illinois.pdf" target="_blank" rel="noopener">Wagering in Illinois, 2025</a>).</p><p>The jackpot rule changed too. From January 2026 the form is required at $2,000 and no longer at $1,200, a limit that had stood since 1977 (<a href="https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/" target="_blank" rel="noopener">CasinoBeats</a>). I find that instructive. A great deal of waiting was removed by altering one number that no kaizen team was allowed to touch. The best improvement is sometimes a rule, and it belongs to somebody else.</p><p>None of this proves that my plan would have done better. It was never tried.</p>
-<h2>7. The strongest case against this verdict</h2><p>The best objection is that sharing the work is the comfortable answer. Asked to choose between two things, I have chosen some of each. Hirsch had a new floor, impatient owners and perhaps one good year. On this view he needed quick results from people who already knew how, and a lesson in problem solving could wait until the casino was safe. Given how short that good year was, the objection has weight.</p><p>My reply is that speed counts only if the result stays, and that is what the paired test finds out within months. I have also tried to make “shared” mean something definite. It says who decides, and for which kind of problem.</p><p>The second objection goes deeper. If the trouble was missing guests, then lean of any kind was a distraction, and the managers’ time should have gone to filling the chairs. I half accept this, and it is why the plan has a separate line for it. But a new building brings people to look once. Whether they come a second time depends on the visit they had, and that is operations.</p><p>I should also admit that I knew the later figures before I wrote this. I have tried to rest the verdict on the years up to 2014.</p><p>Three things would change my mind: evidence that expert-made changes at Caesars were still in place a year later, proof that most lost guests left over service and not distance, or a count showing that short sessions produce weaker ideas than full weeks.</p><p><strong>The lesson:</strong> the people who do a job can make it much better, and will look after what they made. They cannot make somebody want to come. A manager has to know which of the two problems is on the table.</p>
-<h2>Sources</h2>
+<h2 id="part-7">7. The strongest case against this verdict</h2><p>The best objection is that sharing the work is the comfortable answer. Asked to choose between two things, I have chosen some of each. Hirsch had a new floor, impatient owners and perhaps one good year. On this view he needed quick results from people who already knew how, and a lesson in problem solving could wait until the casino was safe. Given how short that good year was, the objection has weight.</p><p>My reply is that speed counts only if the result stays, and that is what the paired test finds out within months. I have also tried to make “shared” mean something definite. It says who decides, and for which kind of problem.</p><p>The second objection goes deeper. If the trouble was missing guests, then lean of any kind was a distraction, and the managers’ time should have gone to filling the chairs. I half accept this, and it is why the plan has a separate line for it. But a new building brings people to look once. Whether they come a second time depends on the visit they had, and that is operations.</p><p>I should also admit that I knew the later figures before I wrote this. I have tried to rest the verdict on the years up to 2014.</p><p>Three things would change my mind: evidence that expert-made changes at Caesars were still in place a year later, proof that most lost guests left over service and not distance, or a count showing that short sessions produce weaker ideas than full weeks.</p><p><strong>The lesson:</strong> the people who do a job can make it much better, and will look after what they made. They cannot make somebody want to come. A manager has to know which of the two problems is on the table.</p>
+<h2 id="part-8">Sources</h2>
 <ul class="case-sources">
 <li><a href="https://leanbp.com/wp-content/uploads/2015/06/Lean-Applied-to-Casino-Business-Processes.pdf" target="_blank" rel="noopener">University of Tennessee account of the Tunica programme, in the Greater Knoxville Business Journal, October 2010</a></li>
 <li><a href="https://www.sec.gov/Archives/edgar/data/0000858339/000119312509053616/dex991.htm" target="_blank" rel="noopener">Harrah’s Entertainment, results for 2008, March 2009</a></li>
@@ -221,8 +238,38 @@
 </ul>
 <p class="case-sources">Background reading: Nancy Lea Hyer, Brad Hirsch and Karen A. Brown, “Implementing LEAN Operations at Caesars Casinos”, Thunderbird School of Global Management, 2014. It is my source for the outline of the two choices and of how the Tunica programme worked. The seven questions, the sums, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here, and figures found only in the case are left out.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../avalanche/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/avalanche.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-avalanche">
+                            </div>
+                            <span class="case-year">2011</span>
+                            <p class="case-sector">Ski equipment</p>
+                            <h3 class="case-name">Avalanche</h3>
+                            <p class="case-q">How much to make before it snows</p>
+                            <p class="case-after">Inspired by the Owney the Postal Dog stamp, 2011</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../hm/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/hm.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-hm">
+                            </div>
+                            <span class="case-year">2021</span>
+                            <p class="case-sector">Fashion</p>
+                            <h3 class="case-name">H&amp;M</h3>
+                            <p class="case-q">One answer in every language</p>
+                            <p class="case-after">Inspired by the Year of the Ox stamps, 2021</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -236,6 +283,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/caesars" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

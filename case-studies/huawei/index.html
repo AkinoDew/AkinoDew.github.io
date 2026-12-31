@@ -13,6 +13,8 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f7e7e8; }</style>
 </head>
 
 <body>
@@ -38,30 +40,58 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page" style="--case:#b8242a;--case-deep:#7d181d;--red:#b8242a;--red-light:#df9c9f;--paper:#fdf7f8;--cream:#f7e7e8;--rule:#ebc2c3;--rule-light:#f1d3d4;--ink:#331315;--text:#331f20;--muted:#715455;--espresso:#491315;--hero:#b8242a;--hero-deep:#7d181d;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:39">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Technology</p>
                         <h1>Huawei: giving up other people's phones</h1>
                         <p class="paper-meta">Decision date: early 2012</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/huawei.webp" width="792" height="590" alt="" style="view-transition-name:stamp-huawei"></div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="case-trailer">
+                    <video
+                        src="huawei-trailer.mp4"
+                        poster="huawei-trailer-poster.jpg"
+                        width="1920" height="1080"
+                        controls playsinline preload="none"
+                        aria-label="Huawei case study trailer"
+                        data-play-path="case-studies/huawei/trailer-play"
+                        data-count-key="huawei-trailer-plays">
+                    </video>
+                </div>
 
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>The direction was sound: about 80% of the devices Huawei shipped in 2011 did not carry its name, so the growth was building other companies' brands. The pace it promised was not.</p>
                 </div>
 
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Was it a sound decision?</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
+
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+                    <h2 id="part-1">1. The decision</h2>
                     <p>In March 2012 Richard Yu, who chaired Huawei's device business, described its past plainly: Huawei had been "mainly an ODM, working with carriers". An ODM designs and makes products that other companies sell under their own names. Vodafone, he said, had sold Huawei's phones with "no Huawei brand at all" (<a href="https://www.engadget.com/2012-03-06-engadget-interview-richard-yu-huawei-chairman-of-devices.html" target="_blank" rel="noopener">Engadget</a>).</p>
                     <p>Huawei had three realistic choices. It could keep making phones for carriers and compete on volume. It could add its own brand slowly, alongside that work. Or it could put its own name first and turn some carrier work away.</p>
                     <p>It chose the third, though not absolutely. Yu said Huawei would "still do some ODM". That year it turned down the chance to build 30 million more feature phones, the basic handsets that smartphones were replacing (<a href="https://allthingsd.com/20130308/after-making-a-business-huawei-aims-to-make-a-name-for-itself-in-smartphones/" target="_blank" rel="noopener">AllThingsD</a>).</p>
 
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>Huawei's managers would have had their own figures before the public did, so the table gives the date each one was published.</p>
                     <table class="table">
                         <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source, and when it was public</th></tr></thead>
@@ -76,7 +106,7 @@
                     <p>Two pressures were also public in March 2012. The trade press reported that most handset profit went to Apple and Samsung (<a href="https://www.mobileworldlive.com/latest-stories/huawei-device-head-very-few-vendors-can-survive-in-handset-business/" target="_blank" rel="noopener">Mobile World Live</a>). Carriers were pressing Huawei for lower prices, which Yu said "makes life quite difficult" (<a href="https://www.engadget.com/2012-03-06-engadget-interview-richard-yu-huawei-chairman-of-devices.html" target="_blank" rel="noopener">Engadget</a>).</p>
                     <p>One number is missing. The reports I read give no separate profit for the consumer business, so I cannot say what the carrier phones earned.</p>
 
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <p>Some of what held Huawei back was real. Some was only how the industry had always worked.</p>
                     <ul>
                         <li><strong>Real: money.</strong> Group profit had just halved, so Huawei could not fund a brand without limit.</li>
@@ -96,7 +126,7 @@
                     </table>
                     <p>With the profit figure missing, these are judgements and not scores. They show why staying put was the weakest choice. They cannot show that brand first beat a slower shift.</p>
 
-                    <h2>4. Was it a sound decision?</h2>
+                    <h2 id="part-4">4. Was it a sound decision?</h2>
                     <p>The direction was. Three facts support it, and none needs hindsight.</p>
                     <p><strong>The growth belonged to someone else.</strong> With about one device in five carrying its name, Huawei could ship more every year and still be unknown to the people using its phones. Yu named this as the biggest challenge: "people don't know Huawei" (<a href="https://www.mobileworldlive.com/latest-stories/huawei-device-head-very-few-vendors-can-survive-in-handset-business/" target="_blank" rel="noopener">Mobile World Live</a>).</p>
                     <figure class="case-figure">
@@ -110,7 +140,7 @@
                     <p>The pace is another matter. Huawei aimed to ship 60 million smartphones in 2012, three times the year before (<a href="https://www.mobileworldlive.com/latest-stories/huawei-device-head-very-few-vendors-can-survive-in-handset-business/" target="_blank" rel="noopener">Mobile World Live</a>). A company whose own device chief said people did not know it had little basis for that number.</p>
                     <p><strong>A smaller test was within reach.</strong> Vodafone was due to start selling Huawei-branded phones in April 2012, in more than ten countries (<a href="https://www.engadget.com/2012-03-06-engadget-interview-richard-yu-huawei-chairman-of-devices.html" target="_blank" rel="noopener">Engadget</a>). Yu named the 60 million figure in February, before that launch (<a href="https://www.bloomberg.com/news/articles/2012-02-26/huawei-s-yu-pedicts-to-ship-60-million-smartphones-worldwide-this-year" target="_blank" rel="noopener">Bloomberg</a>). Huawei could have picked a few of those countries and sold one phone under its own name beside a carrier-branded one for three months. The rule, set in advance: raise the volume only where the Huawei-named phone sells as well without a deeper discount. This test is my suggestion. I found no sign of whether Huawei considered one.</p>
 
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>The first year was hard. The own-brand share of devices jumped from 20% to 85% (<a href="https://techcrunch.com/?p=728561" target="_blank" rel="noopener">TechCrunch</a>). But Huawei shipped 32 million smartphones, just over half of that 60 million, and growth in consumer revenue slowed from 44.3% to 8.4% (<a href="https://www-file.huawei.com/dam/asset/view/2712a76e7eac4b29a245dc874335207d.pdf" target="_blank" rel="noopener">Huawei annual report 2012</a>). One analyst called the 60 million figure "aspirational" and said the high-end Ascend phones had not done as well as Huawei hoped (<a href="https://www.fierce-network.com/wireless/huawei-ships-32m-smartphones-2012-misses-its-expectations" target="_blank" rel="noopener">Fierce Network</a>).</p>
                     <p>Then it paid off. In 2015 Huawei shipped 108 million smartphones (<a href="https://www.huawei.com/en/news/2016/1/huawei-xiaofeizhe-yewu-2015nian-chao-200yi-meiyuan" target="_blank" rel="noopener">Huawei</a>), and consumer revenue reached CNY 129.1 billion (<a href="https://www.huawei.com/en/news/2016/3/huawei-reports-revenue-of-cny395billion-in2015" target="_blank" rel="noopener">Huawei</a>), nearly three times the 2011 figure. That does not prove the brand caused the rise. One company's results cannot separate it from everything else that changed in those years.</p>
                     <figure class="case-figure">
@@ -121,12 +151,12 @@
                     </figure>
                     <p>In 2021 consumer revenue fell by 49.5%, to CNY 243.4 billion, under US trade restrictions (<a href="https://www.mobileworldlive.com/huawei/huawei-profit-hits-record-high-despite-revenue-slide/" target="_blank" rel="noopener">Mobile World Live</a>). Huawei had also sold Honor, one of its phone brands (<a href="https://www.lightreading.com/5g/huawei-2021-sales-decimated-by-us-sanctions/d/d-id/774348" target="_blank" rel="noopener">Light Reading</a>). That does not make the 2012 decision wrong. It shows that owning the brand did not mean controlling the chips and software the phones depended on.</p>
 
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>Huawei may simply have been lucky. This page looks at one company that succeeded, and says nothing about any that tried the same and failed. A slower shift might have reached the same place without the poor first year.</p>
                     <p>Two pieces of evidence would change my mind: figures showing that carrier phones earned a healthy profit in 2011, or a comparable maker that stayed with carriers and did as well.</p>
                     <p><strong>The lesson:</strong> before celebrating growth, ask whose name is on it. Then set a target the evidence can support.</p>
 
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                         <li><a href="https://www-file.huawei.com/dam/asset/view/ad033471888847d3be1e65d14ac940d5.pdf" target="_blank" rel="noopener">Huawei, Annual Report 2011</a></li>
                         <li><a href="https://www-file.huawei.com/dam/asset/view/2712a76e7eac4b29a245dc874335207d.pdf" target="_blank" rel="noopener">Huawei, Annual Report 2012</a></li>
@@ -146,8 +176,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Xiao, Tong, Chen and Wu, “A Dark Horse in the Global Smartphone Market: Huawei’s Smartphone Strategy”, INSEAD, 2017. No text or exhibits from that case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../blackberry/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/blackberry.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-blackberry">
+                            </div>
+                            <span class="case-year">2008</span>
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">BlackBerry</h3>
+                            <p class="case-q">The rebuild that started late</p>
+                            <p class="case-after">Inspired by the Founding of Québec stamp, 2008</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../ryanair/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/ryanair.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-ryanair">
+                            </div>
+                            <span class="case-year">1986</span>
+                            <p class="case-sector">Airlines</p>
+                            <h3 class="case-name">Ryanair</h3>
+                            <p class="case-q">A cheap fare before cheap costs</p>
+                            <p class="case-after">Inspired by the Aer Lingus 50 years stamps, 1986</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -161,6 +221,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/huawei" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

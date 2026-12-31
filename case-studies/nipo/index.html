@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #e7f0ea; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,31 +47,47 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#29793e;--case-deep:#1c522a;--red:#29793e;--red-light:#9fc3a8;--paper:#f8faf8;--cream:#e7f0ea;--rule:#c3dac9;--rule-light:#d4e4d8;--ink:#172519;--text:#222922;--muted:#576359;--espresso:#17311c;--hero:#29793e;--hero-deep:#1c522a;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:26">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Materials</p>
                         <h1>Nipo: when to stop looking</h1>
                         <p class="paper-meta">Nipo International, Singapore · Decision date: November 2021</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/nipo.webp" width="792" height="590" alt="" style="view-transition-name:stamp-nipo"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Nipo’s search worked: borrowed ideas gave a small bitumen firm two paints worth finishing. But a paint on trial earns nothing. The next step is to stop widening the search and finish one product, the cooling waterproof paint, on roofs it can measure and for customers who need the waterproofing anyway.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The failures</a> <a href="#q2">2. The crossing</a> <a href="#q3">3. The person</a> <a href="#q4">4. The degrees</a> <a href="#q5">5. The choice</a> <a href="#q6">6. The sale</a> <a href="#q7">7. The proof</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The failures</a> <a href="#q2">2. The crossing</a> <a href="#q3">3. The person</a> <a href="#q4">4. The degrees</a> <a href="#q5">5. The choice</a> <a href="#q6">6. The sale</a> <a href="#q7">7. The proof</a></nav>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>Nipo International is a small Singapore manufacturer. Since 1980 it has made bitumen coatings that keep water out of buildings. Bitumen is a cheap by-product of crude oil, and many firms can sell it. So its director, Amanda Khoo, has spent years looking for something harder to copy.</p>
                     <p>Nipo cannot afford a research department, so she borrows other people’s. She sits through scientific talks on subjects that have nothing to do with paint, and asks what each idea could do for a building. Food packaging, a baby blanket and a shield against radiation have all been through this door.</p>
                     <p>By November 2021 the search had produced two serious products. One is an anti-corrosion paint developed with Nanyang Technological University (NTU). The other is a waterproof paint that also reflects heat, developed with the state research agency A*STAR. Both were on trial with outside users, and neither trial was finished. So what should she do next: keep looking, or start selling? And how?</p>
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>These facts were public by November 2021, except where the table says otherwise.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -88,7 +104,7 @@
                     </tbody>
                     </table>
                     <p>The most important facts were missing. I found no public figure for Nipo’s sales, its spending on research, the price of either paint, or what its licences allow. Every recommendation below has to survive without them.</p>
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: the factory.</strong> Nipo mixes liquids. An idea that arrives as a film or a fabric needs a different factory.</li>
                     <li><strong>Real: weather takes time.</strong> A year of sun and rain cannot be hurried by enthusiasm.</li>
@@ -98,7 +114,7 @@
                     <li><strong>Habit: counting every small success.</strong> It keeps spirits up. It also makes it hard to see which project is going nowhere.</li>
                     <li><strong>Habit: quoting the size of the world market.</strong> Corrosion costs trillions. Nipo needs its first ten customers.</li>
                     </ul>
-                    <h2>4. Seven questions, answered</h2>
+                    <h2 id="part-4">4. Seven questions, answered</h2>
                     <p>The case closes by asking which other innovations could take Nipo further, and how to sell the new products once the trials end. Those are questions 5 and 6 here, in my words. I added the other five, because the answers depend on them.</p>
                     <h3 id="q1">Question 1. If twenty ideas fail for every one that works, what is a failure allowed to cost?</h3>
                     <p><strong>Very little. The number of failures is mostly outside Nipo’s control. The price of each one is not, so that is the number to manage.</strong></p>
@@ -142,7 +158,7 @@
                     <p class="exhibit-label">Largest falls claimed for cool coatings</p>
                     <p class="case-figure-title">One word, “cooler”, and very different promises</p>
                     <svg viewBox="0 0 500 358" role="img" aria-label="Temperature falls claimed for cool coatings. Roof surface up to 22 degrees Celsius. Paved driveway surface up to 12. Nipo’s early paint more than 13, surface not stated. Wall surface up to 2. Outdoor air up to 2."><text x="0" y="20" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">Roof surface</text><path d="M0.5 30h374.0v26h-374.0z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="384" y="50" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">22°C</text><text x="0" y="92" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">Paved driveway surface</text><path d="M0.5 102h204.0v26h-204.0z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="214" y="122" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">12°C</text><text x="0" y="164" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">Nipo’s early paint, surface not stated</text><path d="M0.5 174h221.0v26h-221.0z" style="stroke:var(--red);stroke-width:1;fill:var(--red)"/><text x="231" y="194" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--red)">more than 13°C</text><text x="0" y="236" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">Wall surface</text><path d="M0.5 246h34.0v26h-34.0z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="44" y="266" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">2°C</text><text x="0" y="308" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">Outdoor air</text><path d="M0.5 318h34.0v26h-34.0z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="44" y="338" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">2°C</text></svg>
-                    <figcaption>Black outlines are the figures in a <a href="https://nipponpaint.com.sg/trade/cool-coatings/wp-content/uploads/NP_COOLTEC-Cool-Coatings_210524_compressed.pdf" target="_blank" rel="noopener">Nippon Paint brochure</a> from 2024, which gives 2.49°C in one estate for air, rounded here. <a href="https://www.hdb.gov.sg/about-us/news-and-publications/press-releases/07082021-JOINT-HDB-TC-Cool-Paint-Pilot-Project" target="_blank" rel="noopener">HDB</a> also spoke of up to 2°C for air. The red bar is the early result in <a href="https://www.ricemedia.co/current-affairs-features-what-unsexy-real-practical-innovation-looks-like/" target="_blank" rel="noopener">Rice Media</a>, 2019. Different tests, so this compares claims and not products.</figcaption>
+                    <figcaption>Black outlines are the figures in a <a href="https://nipponpaint.com.sg/trade/cool-coatings/wp-content/uploads/NP_COOLTEC-Cool-Coatings_210524_compressed.pdf" target="_blank" rel="noopener">Nippon Paint brochure</a> from 2024, which gives 2.49°C in one estate for air, rounded here. <a href="https://www.hdb.gov.sg/about-us/news-and-publications/press-releases/07082021-JOINT-HDB-TC-Cool-Paint-Pilot-Project" target="_blank" rel="noopener">HDB</a> also spoke of up to 2°C for air. The green bar is the early result in <a href="https://www.ricemedia.co/current-affairs-features-what-unsexy-real-practical-innovation-looks-like/" target="_blank" rel="noopener">Rice Media</a>, 2019. Different tests, so this compares claims and not products.</figcaption>
                     </figure>
                     <p>The later teaching case gives a smaller laboratory figure for the cooling paint than the 2019 article did. Both may be right, for different samples on different days. But a buyer who finds two numbers will believe neither, so Nipo needs one number, from outdoors, measured by somebody else.</p>
                     <p>Then it needs to turn degrees into money. I tried this for three kinds of roof, using Singapore’s sunshine and the electricity price of late 2021.</p>
@@ -216,17 +232,17 @@
                     </table>
                     <p><strong>When to stop.</strong> If the coated half is no cooler indoors under the metal roofs, stop selling cooling and sell a good waterproof paint. If nobody signs for the anti-corrosion paint within a year, offer it back to the university. If no stranger orders twice by month 18, the paint is an interesting object and not a business.</p>
                     <p>Six roofs can show that the paint fails. They cannot show that it works everywhere.</p>
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>Cool paint became ordinary in Singapore, and quickly. In February 2025 HDB said it would extend it to all its existing estates by 2030, after finding falls of up to 2°C in the air around the Tampines blocks, and less electricity used in the homes there (<a href="https://mothership.sg/2025/02/hdb-to-paint-all-flats-cool/" target="_blank" rel="noopener">Mothership</a>, 2025). A minister put the extra cost at S$60 million. The effect was said to last about five to ten years (<a href="https://www.99.co/singapore/insider/hdb-heat-reflective-paint/" target="_blank" rel="noopener">99.co</a>).</p>
                     <p>NTU’s own street experiment also reported up to 2°C at the hottest hour, and about 30% less heat given off by the painted buildings and pavements. The paint in that study used titanium dioxide, the material that Nipo’s beads were meant to replace in part (<a href="https://www3.ntu.edu.sg/CorpComms2/Documents/2024/04_Apr/STonline_240401_coolpaint.pdf" target="_blank" rel="noopener">Straits Times</a>, 2024).</p>
                     <p>So the demand was real, and Khoo saw it years early. It is much less clear who gained. I found no public record of the results of Nipo’s trials, of any sales of either paint, or of Nipo’s part in the HDB programme. Silence is not failure, since a firm that works behind other companies’ brands is hard to see from outside. But it means that I cannot tell you whether the story ended well.</p>
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>The first objection is that I am telling a restless company to sit still. Everything good at Nipo came from Khoo walking into the wrong seminar. Nobody could have planned the route from food wrap to a cool roof. If she spends eighteen months on sensors and lawyers, the next Dr Li will give his talk to an empty chair.</p>
                     <p>That is a fair warning, and it is why I would keep one new idea open at all times and send a second person to look. But a search has to pay for itself at some point. Question 1 suggests that a success must carry about twenty-five failures on its back. A product that is never sold carries none.</p>
                     <p>The second objection is about my sums. I priced only electricity. A cooler roof may also last longer, and make an unventilated workshop bearable where there is no air-conditioning to save on. HDB did not buy cool paint to earn a dollar a square metre. It bought it for comfort in a hotter city. If buyers think like that, I have set the price too low, and Nipo’s small extra charge would leave money on the table.</p>
                     <p>I accept that. It is another reason to measure the rooms and not only the roof. Three things would change my mind: a licence so narrow that Nipo cannot sell the cooling paint widely, a buyer in oil and gas ready to pay for the anti-corrosion trial today, or a first outdoor reading that shows no difference between the two halves of a roof.</p>
                     <p><strong>The lesson:</strong> an idea can come from anywhere, but it has to arrive in a form you can make. After that, the hard part is no longer finding the next one. It is finishing this one.</p>
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://www.ricemedia.co/current-affairs-features-what-unsexy-real-practical-innovation-looks-like/" target="_blank" rel="noopener">Rice Media, on Nipo’s projects and failures, March 2019 (paid for by A*STAR)</a></li>
                     <li><a href="https://www.asianscientist.com/2018/12/features/ipi-singapore-igniting-innovation-amanda-khoo/" target="_blank" rel="noopener">Asian Scientist, interview with Amanda Khoo, December 2018 (written by IPI)</a></li>
@@ -252,8 +268,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Crama, Lim, Kulzer Sacilotto and Ang, “Innovating Coatings at Nipo International”, Singapore Management University, 2022. It is my source for the story of the four projects, the trials and the two questions behind questions 5 and 6. The sums, the options, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../dropbox/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/dropbox.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-dropbox">
+                            </div>
+                            <span class="case-year">2020</span>
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">Dropbox</h3>
+                            <p class="case-q">Many users, few customers</p>
+                            <p class="case-after">Inspired by the Innovation stamps, 2020</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../medfirstindia/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/medfirstindia.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-medfirstindia">
+                            </div>
+                            <span class="case-year">2018</span>
+                            <p class="case-sector">Medical supplies</p>
+                            <h3 class="case-name">MedfirstIndia</h3>
+                            <p class="case-q">Would the data have saved it?</p>
+                            <p class="case-after">Inspired by the Safdarjung Hospital stamps, 2018</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -267,6 +313,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/nipo" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

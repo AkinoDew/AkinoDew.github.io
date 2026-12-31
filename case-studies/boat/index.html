@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f7e7ec; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,31 +47,47 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#b3214e;--case-deep:#7a1635;--red:#b3214e;--red-light:#dd9baf;--paper:#fcf7f9;--cream:#f7e7ec;--rule:#eac1cd;--rule-light:#f0d3dc;--ink:#32131c;--text:#331f24;--muted:#70535b;--espresso:#471222;--hero:#b3214e;--hero-deep:#7a1635;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:37">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Consumer electronics</p>
                         <h1>boAt: rented growth and earned growth</h1>
                         <p class="paper-meta">boAt Lifestyle (Imagine Marketing), India · Decision date: January 2022</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/boat.webp" width="792" height="590" alt="" style="view-transition-name:stamp-boat"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>boAt should first raise what each product leaves behind after every cost, and let the share issue wait. Its sales were growing fast on borrowed money, through other companies’ websites and out of other companies’ factories. Better products that cost less to make would ease its other problems. Solving any of the others first would not do the same.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The growth</a> <a href="#q2">2. The rent</a> <a href="#q3">3. The website</a> <a href="#q4">4. The label</a> <a href="#q5">5. The race</a> <a href="#q6">6. The price</a> <a href="#q7">7. The order</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The growth</a> <a href="#q2">2. The rent</a> <a href="#q3">3. The website</a> <a href="#q4">4. The label</a> <a href="#q5">5. The race</a> <a href="#q6">6. The price</a> <a href="#q7">7. The order</a></nav>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>boAt sells earphones, speakers and smartwatches to young Indians who want something better than the cheapest pair and cannot pay for the dearest. Aman Gupta and Sameer Mehta started its parent company, Imagine Marketing, in 2013. By 2021 no brand sold more earphones in India.</p>
                     <p>At the end of January 2022 the company asked the regulator for permission to sell shares to the public. It wanted ₹2,000 crore. (A crore is ten million, so that was about $270 million.) Newly listed companies were falling, rivals were multiplying, more than eight in ten sales went through other people’s websites, and buyers were asking why an Indian brand made its products in China.</p>
                     <p>So the decision is this: with four problems and limited time, which one should boAt deal with first?</p>
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>These figures come from the filing of January 2022, as reported by the press, and from two market trackers. The Counterpoint and Inc42 reports appeared a few weeks later but describe the same period. Years run to March.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -87,7 +103,7 @@
                     </tbody>
                     </table>
                     <p>Look at the third and fifth rows together. This was a company famous for selling directly to young people that sold less than 2% through its own website, and a profitable company that kept needing to borrow.</p>
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: stock is paid for before it is sold.</strong> The faster sales grow, the more money sits in boxes and in payments still to come.</li>
                     <li><strong>Real: the price has a ceiling.</strong> The brand’s promise is good sound at a price a student can pay. It cannot simply charge more.</li>
@@ -97,7 +113,7 @@
                     <li><strong>Habit: thinking a digital brand must sell from its own website.</strong> That is one way to know customers, and there are others.</li>
                     <li><strong>Habit: treating the share issue as the finish line.</strong> It is a way of raising money, and it is only as useful as what the money does.</li>
                     </ul>
-                    <h2>4. Seven questions, answered</h2>
+                    <h2 id="part-4">4. Seven questions, answered</h2>
                     <p>The case ends on a single question: which challenge should come first? That is question 7 here. I added the six that need answering before it.</p>
                     <h3 id="q1">Question 1. When a company doubles in size every year, what exactly is it that is growing?</h3>
                     <p><strong>Its sales, and with them its need for other people’s money. Whether its strength is growing too is a separate matter.</strong></p>
@@ -207,7 +223,7 @@
                     </tbody>
                     </table>
                     <p><strong>When to change course.</strong> If the Indian-made earphones cost more and fail as often, keep importing and say so. If cutting the range loses more than a tenth of sales, the wide choice was doing more work than I thought. And if a rival takes ten points of the earphone market while boAt is tidying its costs, defending that lead moves to the top.</p>
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>The good half year was not normal. For the full year to March 2022, sales more than doubled to ₹2,873 crore, but profit fell from ₹86.5 crore to ₹68.7 crore, and ₹369 crore of cash went out through trading (<a href="https://entrackr.com/2023/01/boat-posts-rs-2873-cr-revenue-in-fy22-profit-dips-20/" target="_blank" rel="noopener">Entrackr</a>, January 2023). Set beside the ₹118 crore already earned by September, that means the second half lost money.</p>
                     <figure class="case-figure">
                     <p class="exhibit-label">Profit, year to March 2022</p>
@@ -227,7 +243,7 @@
                     <p>Recovery came from the dull work. boAt cut its range, spent less on advertising and made more in India. What it kept after buying its goods rose from ₹22.6 to ₹29.2 of every ₹100 of sales between 2023 and 2025, and trading brought in ₹442 crore of cash in the latter year (<a href="https://inc42.com/features/has-boat-found-its-rhythm-again/" target="_blank" rel="noopener">Inc42</a>). Sales were falling at the time, which itself frees cash, so not all of that is skill. In the year to March 2026 profit reached ₹84.5 crore, watches made a small profit, and the bank loans were gone (<a href="https://www.business-standard.com/companies/quarterly-results/boat-fy26-net-profit-rises-38-to-84-5-crore-wearables-turn-profitable-126082600278_1.html" target="_blank" rel="noopener">Business Standard</a>). Sales were ₹2,931 crore, down for the third year running (<a href="https://viestories.com/insight/startup-insight/boat-fy26-results-profit-jumps-38-to-845-crore-12435719" target="_blank" rel="noopener">Viestories</a>).</p>
                     <p>The label remained awkward. In September 2023 Gupta said that 70% of products were made in India (<a href="https://inc42.com/buzz/70-boat-products-made-india-cofounder-aman-gupta" target="_blank" rel="noopener">Inc42</a>). The later filing, as <a href="https://thedailybrief.zerodha.com/p/can-boat-stay-afloat" target="_blank" rel="noopener">Zerodha</a> reads it, puts the figure under 40% for about that time, and above three quarters by 2025, with most parts still coming from abroad. The two may count different things. That is the reason to have someone outside the company do the counting.</p>
                     <p>Amazon and Flipkart still bring in about 55% of sales, down from 75% (<a href="https://newboard.in/ipo/imagine-marketing" target="_blank" rel="noopener">Newboard</a>). The company filed again for a smaller issue of ₹1,500 crore in October 2025 and put it off a second time in January 2026 (<a href="https://www.angelone.in/news/ipos/boat-ipo-deferred-again-amid-market-review-despite-sebi-approval" target="_blank" rel="noopener">Angel One</a>). I found no sign that it had listed by the end of December 2026.</p>
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>The first objection is that I would have made boAt careful at the very moment to be bold. Its lead in earphones came from moving fast, spending on fame and being everywhere at once. Brands that stop to tidy their costs can lose a market they never win back. The money spent on cricketers in 2021 may still have been selling earphones in 2025, so the thrifty years were living partly on the lavish ones.</p>
                     <p>The second objection uses the later figures. While more was being made in India, the profit margin on audio products fell, from 9.3% to 6.6% in a single year (<a href="https://thedailybrief.zerodha.com/p/can-boat-stay-afloat" target="_blank" rel="noopener">Zerodha</a>). So keeping more after the cost of goods did not simply turn into profit in the core business. Fixing the product may be necessary and still not be enough, if rivals pass every saving on to the buyer.</p>
                     <p>I accept both in part. That is why the plan defends earphones and cuts only the weakest products, and why it has a point at which defence moves to the top. But the bold path was tried in the year to March 2023, and it bought a great deal of watch sales that did not stay.</p>
@@ -235,7 +251,7 @@
                     <p>Three pieces of evidence would change my mind: proof that watch buyers came back for a boAt earphone, a cost for the website low enough to pass the ₹20 test in question 3, or figures showing that the cash shortage came only from stocking up early during the chip shortage and would have ended by itself.</p>
                     <p><strong>The lesson:</strong> growth shows that people want what you sell. What is left after each sale shows whether you can go on selling it. When everything seems urgent, start with the problem whose solution makes the others smaller.</p>
                     
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://yourstory.com/2022/01/key-takeaways-d2c-boat-ipo-filing-listing-drhp-imagine-marketing" target="_blank" rel="noopener">YourStory, on ten points from the filing, January 2022</a></li>
                     <li><a href="https://swarajyamag.com/business/boat-ipo-significant-opportunity-and-risks" target="_blank" rel="noopener">Swarajya, on the opportunity and risks in the share issue, January 2022</a></li>
@@ -261,8 +277,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Karambir Singh Dayal and Nirankush Dutta, “boAt Lifestyle: Exploring Strategies to Sustain the Growth Momentum”, Ivey Publishing, 2024, case W36149. It set the closing question and gave me the outline of the story. The figures on this page come from the public sources above. The other six questions, the sums marked as mine, the plan and all four illustrations are my own. No text, tables or exhibits from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../neeuro/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/neeuro.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-neeuro">
+                            </div>
+                            <span class="case-year">2016</span>
+                            <p class="case-sector">Health tech</p>
+                            <h3 class="case-name">Neeuro</h3>
+                            <p class="case-q">Is it the headband or the game?</p>
+                            <p class="case-after">Inspired by the Traditional Board Games stamps, 2016</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../nipo/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/nipo.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-nipo">
+                            </div>
+                            <span class="case-year">2021</span>
+                            <p class="case-sector">Materials</p>
+                            <h3 class="case-name">Nipo</h3>
+                            <p class="case-q">When to stop looking</p>
+                            <p class="case-after">Inspired by the Skyrise Greenery stamps, 2021</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -276,6 +322,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/boat" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

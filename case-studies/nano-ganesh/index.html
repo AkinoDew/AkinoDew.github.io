@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f2eee5; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,31 +47,47 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#8c6211;--case-deep:#5f430c;--red:#8c6211;--red-light:#cbb894;--paper:#fbf9f7;--cream:#f2eee5;--rule:#dfd3bc;--rule-light:#e8e0cf;--ink:#2a2010;--text:#2e271d;--muted:#695f51;--espresso:#39290d;--hero:#d1921a;--hero-deep:#ca8b18;--on-hero:#191102;--on-kick:#191102;--letters:39">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Agriculture</p>
                         <h1>Nano Ganesh: a small price, a big doubt</h1>
                         <p class="paper-meta">Ossian Agro Automation, Pune · Decision date: late 2023</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/nano-ganesh.webp" width="792" height="590" alt="" style="view-transition-name:stamp-nano-ganesh"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Will farmers adopt it? Yes, when a failure would cost them little and they can watch it work nearby first. The farmer in this case asked about risk and was answered with savings. The right next step was a free trial on one pump, with the repair terms in writing, and not a better sales talk.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Five questions">Five questions: <a href="#q1">1. The doubt</a> <a href="#q2">2. The switch</a> <a href="#q3">3. The target</a> <a href="#q4">4. The neighbours</a> <a href="#q5">5. The offer</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Five questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Five questions"><span class="label">Five questions</span> <a href="#q1">1. The doubt</a> <a href="#q2">2. The switch</a> <a href="#q3">3. The target</a> <a href="#q4">4. The neighbours</a> <a href="#q5">5. The offer</a></nav>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>Nano Ganesh is a small device that lets a farmer switch a water pump on and off by phone. It is made by Ossian Agro Automation in Pune, India. In late 2023 its consultant, Amol Shinde, visited Prabhakar Patil, a respected sugarcane farmer who got up at three in the morning to water his fields because that was when the electricity came. Prabhakar hoped his son Ramlal would take over the farm. Ramlal had watched what the work did to his father, and did not want it.</p>
                     <p>The meeting ended politely, with a promise to think about it. So the decision here is Amol’s: what should he do next, and which farmers should Ossian go after first?</p>
 
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>All of this was public by late 2023.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -87,7 +103,7 @@
                     </table>
                     <p>Put two of those rows together. After eight years, a cheap device with international awards was on about one pump in every thousand. Price alone does not explain that. One number that might help is missing: I found no public record of how often the device fails, or how long a repair takes.</p>
 
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: the hours of power.</strong> The electricity company sets them. A switch cannot add a single hour.</li>
                     <li><strong>Real: a missed watering.</strong> Sugarcane is thirsty. If the device fails on the night the power comes, the crop pays for it.</li>
@@ -97,7 +113,7 @@
                     <li><strong>Habit: a doubtful farmer is behind the times.</strong> Prabhakar had tried another product the year before and lost money and patience. His doubt came from evidence.</li>
                     </ul>
 
-                    <h2>4. Five questions, answered</h2>
+                    <h2 id="part-4">4. Five questions, answered</h2>
                     <p>The case sets no questions, so I chose these. Figures that appear only in the case stay private.</p>
 
                     <h3 id="q1">Question 1. When a farmer calls new technology risky, what is he asking to be protected from?</h3>
@@ -172,19 +188,19 @@
                     <p><strong>When to stop.</strong> If the trial misses either mark, take the unit back, charge nothing and find out why before lending another. If it passes but fewer than three neighbours are interested, the group is wrong or the offer is, and repeating the visit in the next village will not fix it.</p>
                     <p><strong>One duty beyond the sale.</strong> A pump that is easy to start is also easy to leave running. In a study of drip and sprinkler users in four Indian states, more than 65% of farmers went on to farm more land, so water saved in one field could be spent in another (<a href="https://www.indiawaterportal.org/agriculture/does-micro-irrigation-increase-demand-for-groundwater" target="_blank" rel="noopener">India Water Portal</a>). Ossian should agree a sensible running time with every farmer, and should not promise that the device saves groundwater until someone has measured it.</p>
 
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>I found no public record of whether the Patils said yes. The meeting may be a teaching scenario, with names changed or made up.</p>
                     <p>The state’s plan did move. In March 2026 the chief minister told the assembly that about 800,000 farmers were benefiting from the solar scheme (<a href="https://www.businessworld.in/article/eight-lakh-farmers-benefit-from-maha-s-solar-feeder-scheme-fadnavis-596926" target="_blank" rel="noopener">BW Businessworld</a>). The state had about 4.5 million farm electricity customers in 2023, so most were still waiting, but the group that needs help at night is getting smaller. Rivals sell similar devices too. One buying guide put them at roughly Rs 5,000 to 7,000 in August 2026 (<a href="https://technicalkisan.com/blog/kisan-raja-samrat-mobile-motor-controller" target="_blank" rel="noopener">Technical Kisan</a>).</p>
                     <p>Both facts point the same way. As night power fades and rivals match the switch, what Ossian can still own is a reputation for fixing things quickly.</p>
 
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>Prabhakar could be right to do nothing. The state had promised daytime power, and a farmer who waits might get his sleep back without buying anything. On that view, the trial only delays a sensible no.</p>
                     <p>There is also a problem of scale. Lending units and visiting farms is affordable for one respected farmer. It may not be for thousands of small ones, and a company that sells a cheap device cannot spend its margin on petrol. And I read about the solar plan’s progress before writing this, so I may be giving it more weight than Amol could have.</p>
                     <p>Against that, nobody could tell Prabhakar the date when daytime power would reach his pump, and one trial costs less than another year of three o’clock mornings. The trial is also how Ossian would learn what a visit costs and how often the device fails, which it needs to know before it grows.</p>
                     <p>Three pieces of evidence would change my mind: a firm date for daytime power on his line, a watering method that needs someone in the field anyway, or repair records showing that the device often fails.</p>
                     <p><strong>The lesson:</strong> people who have been let down do not need a better promise. They need a smaller first step.</p>
 
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://101reporters.com/article/environment/Maharashtras_Saur_Vahini_scheme_back_on_track_but_still_has_a_long_way_to_go" target="_blank" rel="noopener">101Reporters, on Maharashtra’s solar feeder scheme, September 2023</a></li>
                     <li><a href="https://wagtail.ruralindiaonline.org/en/articles/lights-out-in-kolhapurs-farms" target="_blank" rel="noopener">People’s Archive of Rural India, “Lights out in Kolhapur’s farms”, May 2023</a></li>
@@ -202,8 +218,38 @@
                     </ul>
                     <p class="case-sources">Background reading: “Nano Ganesh: Will Farmers Adopt New Tech?”, an HBR Quick Case, which is my only source for the meeting with the Patil family, and Gupta, “Segmentation and Targeting”, Harvard Business School, 2014, revised 2019, which shaped question 3. Figures found only in the case are not shown, and no text or exhibits from either are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../trussell-trust/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/trussell-trust.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-trussell-trust">
+                            </div>
+                            <span class="case-year">2016</span>
+                            <p class="case-sector">Charity</p>
+                            <h3 class="case-name">Trussell Trust</h3>
+                            <p class="case-q">What a quiet map hides</p>
+                            <p class="case-after">Inspired by the Beatrix Potter stamps, 2016</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../boat/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/boat.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-boat">
+                            </div>
+                            <span class="case-year">2022</span>
+                            <p class="case-sector">Electronics</p>
+                            <h3 class="case-name">boAt</h3>
+                            <p class="case-q">Rented growth and earned growth</p>
+                            <p class="case-after">Inspired by the Chess Olympiad stamp, 2022</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -217,6 +263,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/nano-ganesh" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

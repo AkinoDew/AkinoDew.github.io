@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #e7eff5; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,32 +47,48 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#286fa1;--case-deep:#1b4c6e;--red:#286fa1;--red-light:#9ebed5;--paper:#f7fafc;--cream:#e7eff5;--rule:#c3d7e5;--rule-light:#d4e2ec;--ink:#16222c;--text:#22282e;--muted:#57616a;--espresso:#162e3f;--hero:#286fa1;--hero-deep:#1b4c6e;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:42">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Charity</p>
                         <h1>The Trussell Trust: what a quiet map hides</h1>
                         <p class="paper-meta">The Trussell Trust, United Kingdom · Decision date: spring 2016</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/trussell-trust.webp" width="792" height="590" alt="" style="view-transition-name:stamp-trussell-trust"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>The Trust was right to map its foodbank data first, because the map was cheap and raised a good question. But a voucher records someone who reached a foodbank, and says nothing about someone who did not. So the map should choose where to go and ask. It should not, by itself, choose where to build.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The measure</a> <a href="#q2">2. The silence</a> <a href="#q3">3. The prediction</a> <a href="#q4">4. The threshold</a> <a href="#q5">5. The order</a> <a href="#q6">6. The causes</a> <a href="#q7">7. The proof</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The measure</a> <a href="#q2">2. The silence</a> <a href="#q3">3. The prediction</a> <a href="#q4">4. The threshold</a> <a href="#q5">5. The order</a> <a href="#q6">6. The causes</a> <a href="#q7">7. The proof</a></nav>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>The Trussell Trust runs the largest foodbank network in the United Kingdom. Each foodbank gives three days of emergency food to people who bring a voucher from an advice centre, the council or another agency. Every voucher is typed into a database, and by 2016 that database covered more than 400 foodbanks.</p>
                     <p>Two researchers, Giles Hindle and Richard Vidgen, worked with the Trust and a small technical team to put it to use. They began with the charity’s purpose, mapped how it works, listed what analytics could do, and then built something. The result was an interactive map showing where foodbanks were used and, from census data, where they might be needed. In one area the map showed little use and a high prediction, and the Trust began planning a new foodbank there.</p>
                     <p>So the decision is this: what should the Trust let the map decide, and what should it do first with its data?</p>
 
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>These facts were public by the end of April 2016, except where the table says otherwise.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -88,7 +104,7 @@
                     </table>
                     <p>One number was missing, and the researchers knew it. Foodbanks outside the Trust’s network were not in the data, and they said they planned to add them. The gap was not small. One estimate put the Trust’s foodbanks at only about a third of all the places giving out emergency food in Britain (<a href="https://fullfact.org/economy/more-1-million-people-used-food-banks-last-year-s-not-what-evidence-shows/" target="_blank" rel="noopener">Full Fact</a>, 2015).</p>
 
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: a voucher needs a foodbank.</strong> Where there is none within reach, there is no record, however hungry people are.</li>
                     <li><strong>Real: the census is slow.</strong> The prediction used 2011 figures. By 2016 those were five years old.</li>
@@ -99,7 +115,7 @@
                     <li><strong>Habit: reading a pale area as a healthy one.</strong> On a map of use, pale means only that few vouchers were recorded.</li>
                     </ul>
 
-                    <h2>4. Seven questions, answered</h2>
+                    <h2 id="part-4">4. Seven questions, answered</h2>
                     <p>The paper sets no questions, so I chose these.</p>
 
                     <h3 id="q1">Question 1. If a charity exists to end poverty, what is a count of food parcels a measure of?</h3>
@@ -138,7 +154,7 @@
                     <p class="exhibit-label">Prediction against record</p>
                     <p class="case-figure-title">The useful square is the one where the two disagree</p>
                     <svg viewBox="0 0 500 372" role="img" aria-label="Four squares comparing predicted need with recorded use. High prediction and few vouchers: ask here first, because it may be hidden need, another provider or a wrong guess. High prediction and many vouchers: need already known, ask why people have to return. Low prediction and few vouchers: quiet, not cleared, so check a few chosen at random. Low prediction and many vouchers: the model missed it, so find out what it left out."><path d="M100 36h196v164h-196z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="114" y="70" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--paper)">Ask here first</text><text x="114" y="102" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--paper)">Hidden need, another</text><text x="114" y="125" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--paper)">provider, or a</text><text x="114" y="148" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--paper)">wrong guess?</text><path d="M302 36h196v164h-196z" style="stroke:var(--rule);stroke-width:1.2;fill:var(--paper)"/><text x="316" y="70" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">Need already known</text><text x="316" y="102" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--muted)">Ask why people</text><text x="316" y="125" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--muted)">have to return</text><path d="M100 206h196v164h-196z" style="stroke:var(--rule);stroke-width:1.2;fill:var(--paper)"/><text x="114" y="240" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">Quiet, not cleared</text><text x="114" y="272" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--muted)">Check a few,</text><text x="114" y="295" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--muted)">chosen at random</text><path d="M302 206h196v164h-196z" style="stroke:var(--rule);stroke-width:1.2;fill:var(--paper)"/><text x="316" y="240" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">The model missed it</text><text x="316" y="272" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--muted)">Find out what it</text><text x="316" y="295" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16.5px;font-weight:500;fill:var(--muted)">left out</text><text x="198" y="22" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Few vouchers</text><text x="400" y="22" text-anchor="middle" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Many vouchers</text><text x="0" y="112" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">High</text><text x="0" y="133" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">prediction</text><text x="0" y="282" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Low</text><text x="0" y="303" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">prediction</text></svg>
-                    <figcaption>My own reading of what each combination should prompt. The paper shows one example of the red square, in a single area.</figcaption>
+                    <figcaption>My own reading of what each combination should prompt. The paper shows one example of the blue square, in a single area.</figcaption>
                     </figure>
                     <p>Three cautions come with it. The census describes 2011. The links it uses, such as sickness and deprivation, were found by looking at recorded foodbank use, so people who are hungry in some other way may be missed. And the paper shows the prediction without saying how accurate it was. Before trusting it, I would hide the figures for some areas that do have foodbanks, ask the model to guess them, and publish how far off it was.</p>
                     <p>To the team’s credit, they did not take the gap at face value. They asked whether a foodbank outside the network might explain it. That one question is worth more than a better model.</p>
@@ -179,7 +195,7 @@
                     <p class="exhibit-label">Why people were referred, 2015–16</p>
                     <p class="case-figure-title">The largest causes are not in the foodbank’s hands</p>
                     <svg viewBox="0 0 500 280" role="img" aria-label="Reasons for referral in 2015-16. Benefit delays 28 per cent, low income 23, benefit changes 14, debt 7, homelessness 5, unemployment 5, all other reasons 18."><text x="0" y="25" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Benefit delays</text><path d="M160 4h266.0v30h-266.0z" style="stroke:var(--red);stroke-width:1;fill:var(--red)"/><text x="435.0" y="26" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--red)">28%</text><text x="0" y="65" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:500;fill:var(--ink)">Low income</text><path d="M160 44h218.5v30h-218.5z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="387.5" y="66" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">23%</text><text x="0" y="105" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Benefit changes</text><path d="M160 84h133.0v30h-133.0z" style="stroke:var(--red);stroke-width:1;fill:var(--red)"/><text x="302.0" y="106" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--red)">14%</text><text x="0" y="145" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:500;fill:var(--ink)">Debt</text><path d="M160 124h64.1v30h-64.1z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="233.125" y="146" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">7%</text><text x="0" y="185" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:500;fill:var(--ink)">Homelessness</text><path d="M160 164h48.4v30h-48.4z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="217.45" y="186" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">5%</text><text x="0" y="225" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:500;fill:var(--ink)">Unemployment</text><path d="M160 204h47.8v30h-47.8z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="216.785" y="226" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">5%</text><text x="0" y="265" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:500;fill:var(--ink)">All other reasons</text><path d="M160 244h172.1v30h-172.1z" style="stroke:var(--ink);stroke-width:1;fill:var(--paper)"/><text x="341.14" y="266" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18.5px;font-weight:600;fill:var(--ink)">18%</text></svg>
-                    <figcaption>Red marks the two reasons that come from the benefit system. Rounded figures from <a href="https://www.churchtimes.co.uk/articles/2016/15-april/news/uk/trussell-trust-reports-continuing-growth-in-use-of-foodbanks" target="_blank" rel="noopener">Church Times</a>, April 2016. “All other reasons” is what is left over.</figcaption>
+                    <figcaption>Blue marks the two reasons that come from the benefit system. Rounded figures from <a href="https://www.churchtimes.co.uk/articles/2016/15-april/news/uk/trussell-trust-reports-continuing-growth-in-use-of-foodbanks" target="_blank" rel="noopener">Church Times</a>, April 2016. “All other reasons” is what is left over.</figcaption>
                     </figure>
                     <p>Benefit delays and changes account for 42% of referrals. Add low income, and it is nearly two in three. No foodbank, however well placed, can pay a late benefit or raise a wage. What it can do is show, month by month and town by town, what happens when a payment is late.</p>
                     <p>This is a stronger use of the data because it does not depend on seeing everyone. To choose a site, the Trust must know about the people it has missed. To show that late payments send people to foodbanks, it needs only enough places with foodbanks to compare. Researchers have done exactly this. Each one-point rise in the share of jobseekers whose benefits were stopped went with a rise of 0.09 of a percentage point in the rate of parcels given out, after allowing for how many foodbanks there were (<a href="https://www.ox.ac.uk/node/30939" target="_blank" rel="noopener">University of Oxford</a>, on the BMJ study).</p>
@@ -201,7 +217,7 @@
                     <p><strong>When to stop.</strong> If the ten high-prediction wards turn out no hungrier than the ten low ones, stop using the model to choose places. Keep the map of use, which is still handy for running foodbanks. If the advice makes no difference to repeat visits, change the advice before spreading it.</p>
                     <p>Twenty wards and twenty foodbanks are small samples. They can expose a bad idea. They cannot prove a good one for the whole country.</p>
 
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>The missing foodbanks were real, and there were many. In May 2017 the Independent Food Aid Network counted at least 2,024 foodbank sites, of which 651 were outside the Trust’s network (<a href="https://www.localgov.co.uk/Study-reveals-hundreds-more-food-banks-than-previously-recorded/43153" target="_blank" rel="noopener">LocalGov</a>). Nearly one site in three was not on the map. That is a smaller share than the 2015 estimate implied, because it counts foodbank sites only and leaves out other kinds of help.</p>
                     <p>The missing people were real too. In 2024, 61% of the households that could not reliably afford food had used no charitable food at all in the past year (<a href="https://cms.trussell.org.uk/sites/default/files/2025-12/accessing_charitable_food_provision.pdf" target="_blank" rel="noopener">Trussell</a>, 2025).</p>
                     <figure class="case-figure">
@@ -215,14 +231,14 @@
                     <p>The records did become evidence. A later study found that as Universal Credit, the new benefit system, spread through an area, foodbanks there gave out more parcels, and that the link was stronger where foodbanks were active (<a href="https://www.cambridge.org/core/product/E5DC1837DCA834042389BD3169566DE9" target="_blank" rel="noopener">Reeves and Loopstra</a>, 2020). That is question 2 again: the harm shows up where somebody is there to record it.</p>
                     <p>I found no public record of where the planned foodbank was, or whether it opened. None of this shows that the map caused anything that followed.</p>
 
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>The first objection is that I am asking too much of a prototype. It was made with free software, it gave the Trust its first real look at its own data, and its authors named the main weakness themselves. When people are hungry, opening a foodbank that turns out to be unnecessary is a smaller mistake than leaving a town with nothing. Question 4 gives this view some support. On it, two months of telephone calls is two months too long.</p>
                     <p>The second objection is better. The 2015 BMJ study found that parcels were higher where foodbanks were denser, but also that the supply of foodbanks was not what drove their use. Benefit cuts and sanctions still mattered after allowing for it. So the records do carry a true signal about hardship, and I should not dismiss them.</p>
                     <p>I agree, and that is why question 6 leans on them. But a signal that is true where foodbanks exist can still be silent where they do not, and silence is what the Trust was trying to read. The calls can also run while a site is being found, so they need not delay anyone’s food. I should add that the surveys and the count of other foodbanks came later, and they have made me surer than anyone could have been in 2016.</p>
                     <p>Three pieces of evidence would change my mind: a test showing that the model predicts well in areas it has never seen, a survey finding that quiet areas really do have little hunger, or a record of new foodbanks opened from the map that reached people nobody else was reaching.</p>
                     <p><strong>The lesson:</strong> a record of who came is not a record of who needed to come. Before acting on a gap in the data, go and stand in it.</p>
 
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://ideas.repec.org/a/eee/ejores/v268y2018i3p836-851.html" target="_blank" rel="noopener">Hindle and Vidgen, on a business analytics method for foodbanks, European Journal of Operational Research, 2018 (abstract)</a></li>
                     <li><a href="https://theconversation.com/food-bank-use-is-at-a-record-high-heres-what-we-know-about-the-people-using-them-57683" target="_blank" rel="noopener">Vidgen and Hindle, The Conversation, on who uses foodbanks, April 2016</a></li>
@@ -242,8 +258,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Hindle and Vidgen, “Developing a business analytics methodology: A case study in the foodbank sector”, European Journal of Operational Research, published by Elsevier. It is my source for the project, the method and the growth of the network. The threshold in question 4, the added test in question 5, the plan and all four illustrations are mine. No text, tables or figures from the paper are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../boat/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/boat.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-boat">
+                            </div>
+                            <span class="case-year">2022</span>
+                            <p class="case-sector">Electronics</p>
+                            <h3 class="case-name">boAt</h3>
+                            <p class="case-q">Rented growth and earned growth</p>
+                            <p class="case-after">Inspired by the Chess Olympiad stamp, 2022</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../neeuro/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/neeuro.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-neeuro">
+                            </div>
+                            <span class="case-year">2016</span>
+                            <p class="case-sector">Health tech</p>
+                            <h3 class="case-name">Neeuro</h3>
+                            <p class="case-q">Is it the headband or the game?</p>
+                            <p class="case-after">Inspired by the Traditional Board Games stamps, 2016</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -257,6 +303,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/trussell-trust" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

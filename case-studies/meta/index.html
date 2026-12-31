@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #efe9f5; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
     <style>
         .case-figure-wide { display: block; }
@@ -56,28 +56,45 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#6a3aa6;--case-deep:#482771;--red:#6a3aa6;--red-light:#bca6d7;--paper:#faf8fc;--cream:#efe9f5;--rule:#d5c8e6;--rule-light:#e1d8ed;--ink:#23182d;--text:#2a222f;--muted:#63586b;--espresso:#2d1b41;--hero:#6a3aa6;--hero-deep:#482771;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:41">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Social media</p>
                         <h1>Meta: trust needs somebody who can say no</h1>
                         <p class="paper-meta">Meta Platforms, formerly Facebook, United States · Decision date: October 2021</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/meta.webp" width="792" height="590" alt="" style="view-transition-name:stamp-meta"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Zuckerberg could have stayed as chief executive and kept his long view. What he needed to change was the rule that nobody could refuse him. He owned about 14% of the company and held 58% of its votes, and nine in ten of the other votes cast had just asked for equal votes. Before asking people to follow him into a new world, he should have given somebody the power to say no.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Eight questions">Eight questions: <a href="#q1">1. The word</a> <a href="#q2">2. The promise</a> <a href="#q3">3. The privilege</a> <a href="#q4">4. The room</a> <a href="#q5">5. The horizon</a> <a href="#q6">6. The habit</a> <a href="#q7">7. The repair</a> <a href="#q8">8. The two chairs</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Eight questions, answered</a></li>
+                            <li><a href="#part-5">What I would have done</a></li>
+                            <li><a href="#part-6">What happened next</a></li>
+                            <li><a href="#part-7">The strongest case against this verdict</a></li>
+                            <li><a href="#part-8">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-<h2>1. The decision</h2><p>On 28 October 2021 Mark Zuckerberg gave Facebook’s parent company a new name, Meta, and a new direction. “From now on, we will be metaverse-first, not Facebook-first,” he wrote (<a href="https://about.fb.com/news/2021/10/founders-letter/" target="_blank" rel="noopener">founder’s letter</a>). The metaverse was to be a shared virtual world that people enter instead of looking at a screen.</p><p>The timing was hard to ignore. Three weeks earlier a former employee, Frances Haugen, had told the US Senate that the company knew about harm its products did and chose growth. Zuckerberg answered that the idea of putting profit over safety and well-being was “just not true” (<a href="https://fortune.com/2021/10/05/facebook-whistleblower-testimony-frances-haugen-mark-zuckerberg-response/" target="_blank" rel="noopener">Fortune</a>).</p><p>He was founder, chief executive and chair, and he held most of the votes. So the question here is not whether he should have resigned. In practice nobody could have made him. It is what he should have changed about the way he led, so that people had a reason to follow him into something even larger.</p><p>One word on fairness. This page is about decisions and rules, which are public. It is not about a man’s character, which I cannot know. The case repeats many sharp remarks about his personality. I have left them out, because a verdict that needs them is not worth much.</p>
-<h2>2. What was known then</h2><p>Everything in this table was public by the end of October 2021.</p><table class="table">
+<nav class="case-questions" aria-label="Eight questions"><span class="label">Eight questions</span> <a href="#q1">1. The word</a> <a href="#q2">2. The promise</a> <a href="#q3">3. The privilege</a> <a href="#q4">4. The room</a> <a href="#q5">5. The horizon</a> <a href="#q6">6. The habit</a> <a href="#q7">7. The repair</a> <a href="#q8">8. The two chairs</a></nav>
+
+<h2 id="part-1">1. The decision</h2><p>On 28 October 2021 Mark Zuckerberg gave Facebook’s parent company a new name, Meta, and a new direction. “From now on, we will be metaverse-first, not Facebook-first,” he wrote (<a href="https://about.fb.com/news/2021/10/founders-letter/" target="_blank" rel="noopener">founder’s letter</a>). The metaverse was to be a shared virtual world that people enter instead of looking at a screen.</p><p>The timing was hard to ignore. Three weeks earlier a former employee, Frances Haugen, had told the US Senate that the company knew about harm its products did and chose growth. Zuckerberg answered that the idea of putting profit over safety and well-being was “just not true” (<a href="https://fortune.com/2021/10/05/facebook-whistleblower-testimony-frances-haugen-mark-zuckerberg-response/" target="_blank" rel="noopener">Fortune</a>).</p><p>He was founder, chief executive and chair, and he held most of the votes. So the question here is not whether he should have resigned. In practice nobody could have made him. It is what he should have changed about the way he led, so that people had a reason to follow him into something even larger.</p><p>One word on fairness. This page is about decisions and rules, which are public. It is not about a man’s character, which I cannot know. The case repeats many sharp remarks about his personality. I have left them out, because a verdict that needs them is not worth much.</p>
+<h2 id="part-2">2. What was known then</h2><p>Everything in this table was public by the end of October 2021.</p><table class="table">
 <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
 <tbody>
 <tr><td>What he owned, and what he controlled</td><td>About 14% of the shares and 58% of the votes. His shares carried ten votes each, and ordinary ones carried one</td><td>My sums from his <a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312521041428/d41415dsc13ga.htm" target="_blank" rel="noopener">ownership filing</a></td></tr>
@@ -89,8 +106,8 @@
 <tr><td>The board</td><td>Seven of nine directors were independent by the company’s count. Zuckerberg was the chair</td><td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680121000022/facebook2021definitiveprox.htm" target="_blank" rel="noopener">2021 shareholder statement</a></td></tr>
 </tbody>
 </table><p>The second row surprised me most. In the official result, the request for equal votes looks like the wish of a noisy minority. Take out the shares with ten votes, and it was the wish of nearly everybody else.</p>
-<h2>3. Real limits and old habits</h2><p>Before asking how a leader should change, it helps to separate what he could not change from what he had only got used to.</p><ul><li><strong>Real: he could not be dismissed.</strong> With 58% of the votes, he chose the directors who were supposed to judge him.</li><li><strong>Real: some trade-offs have no clean answer.</strong> Free speech and protection from harm pull against each other at any size, and more so with 3.6 billion users a month.</li><li><strong>Real: new technology needs patience.</strong> A company that must please investors every three months will rarely build something that takes ten years.</li><li><strong>Real: he depended on others.</strong> Facebook reached people through phones made or run by Apple and Google. Wanting a platform of its own was a serious reason, whatever else was going on.</li><li><strong>Habit: ten votes a share, for ever.</strong> The rule had no end date. A founder’s advantage at the start had become a permanent right.</li><li><strong>Habit: treating trust as a problem of communication.</strong> If people only misunderstand you, explaining is enough. If they disagree, or cannot check, it is not.</li><li><strong>Habit: one person in both chairs.</strong> The company was free to separate them. It chose not to.</li></ul>
-<h2>4. Eight questions, answered</h2><p>The case asks how Zuckerberg could restore trust, what he would need to change, and whether he could do so while staying chief executive and chair. I have reworded those and added others, because I think the first of them hides several questions inside it.</p>
+<h2 id="part-3">3. Real limits and old habits</h2><p>Before asking how a leader should change, it helps to separate what he could not change from what he had only got used to.</p><ul><li><strong>Real: he could not be dismissed.</strong> With 58% of the votes, he chose the directors who were supposed to judge him.</li><li><strong>Real: some trade-offs have no clean answer.</strong> Free speech and protection from harm pull against each other at any size, and more so with 3.6 billion users a month.</li><li><strong>Real: new technology needs patience.</strong> A company that must please investors every three months will rarely build something that takes ten years.</li><li><strong>Real: he depended on others.</strong> Facebook reached people through phones made or run by Apple and Google. Wanting a platform of its own was a serious reason, whatever else was going on.</li><li><strong>Habit: ten votes a share, for ever.</strong> The rule had no end date. A founder’s advantage at the start had become a permanent right.</li><li><strong>Habit: treating trust as a problem of communication.</strong> If people only misunderstand you, explaining is enough. If they disagree, or cannot check, it is not.</li><li><strong>Habit: one person in both chairs.</strong> The company was free to separate them. It chose not to.</li></ul>
+<h2 id="part-4">4. Eight questions, answered</h2><p>The case asks how Zuckerberg could restore trust, what he would need to change, and whether he could do so while staying chief executive and chair. I have reworded those and added others, because I think the first of them hides several questions inside it.</p>
 <h3 id="q1">Question 1. What do people lack when they say they no longer trust a leader?</h3>
 <p><strong>Usually not faith in his ability. They doubt that he wants what is good for them, or that he will do what he says. Those doubts need a different answer from the one a successful company tends to give.</strong></p><p>A well-known model divides trust into three parts: ability, benevolence and integrity (<a href="https://verdi.cs.ucl.ac.uk/constructDB/publications/mayer-integrative-1995.html" target="_blank" rel="noopener">Mayer, Davis and Schoorman</a>, 1995). Can you do it? Do you care about me? Do you keep your word? A leader can be excellent at the first and lose people on the other two.</p><p>Seen this way, “restoring trust” is not one task. Each group was missing something different.</p><table class="table">
 <thead><tr><th scope="col">Who</th><th scope="col">What they did not doubt</th><th scope="col">What they did doubt</th><th scope="col">What would answer it</th></tr></thead>
@@ -172,7 +189,7 @@
 </div>
 <figcaption>My sums, from the <a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312521041428/d41415dsc13ga.htm" target="_blank" rel="noopener">ownership filing</a>. First, his share of all votes. Then, how much of everybody else’s vote he needs to reach one half. The numbers along the bottom are votes for each of his special shares. I assume that all shares of that kind change together, and that everybody votes.</figcaption>
 </figure><p>At ten votes he needs nobody. At seven he would still have had half. At five he would have had 43%, and would need one in eight of the others to agree. At three he would have a third of all votes, more than any other shareholder could dream of, and would need to persuade about one in four.</p><p>I find this the most useful sum on the page. Nine in ten of the others had just voted to keep him. A leader with that much support has very little to fear from needing a quarter of it. What he would lose is only the ability to act when three quarters of the others think he is wrong. That is exactly the power that made people uneasy.</p>
-<h2>5. What I would have done</h2><p>Starting in the week of the new name, with the measures fixed in advance. The thresholds are my choices, and others could defend different ones.</p><table class="table">
+<h2 id="part-5">5. What I would have done</h2><p>Starting in the week of the new name, with the measures fixed in advance. The thresholds are my choices, and others could defend different ones.</p><table class="table">
 <thead><tr><th scope="col">When</th><th scope="col">What to do</th><th scope="col">Why</th><th scope="col">How to know it works</th></tr></thead>
 <tbody>
 <tr><td>Before the launch</td><td><span class="on-phone">Do: </span>Move the new name by three months. Keep the event for developers</td><td><span class="on-phone">Why: </span>Question 5. The old problem goes first</td><td><span class="on-phone">Check: </span>Coverage of the name is about the name</td></tr>
@@ -183,7 +200,7 @@
 <tr><td>May 2022</td><td><span class="on-phone">Do: </span>Ask shareholders to approve three votes a share in place of ten from 2025. An independent chair from the same meeting</td><td><span class="on-phone">Why: </span>Question 8. First the votes, then the chair</td><td><span class="on-phone">Check: </span>Most of the other shareholders approve, and he is re-elected with their votes alone</td></tr>
 </tbody>
 </table><p><strong>What would settle it.</strong> I would ask the same 3,000 users the same question every six months: is Facebook committed to protecting your privacy? It stood at 28% in 2018. If it has not passed 40% by the end of 2023, shared power has not reached the people it was meant for, and the plan needs more than governance.</p><p><strong>When to stop.</strong> If the committees only slow things down, and in two years they have changed nothing that matters, close them. A safeguard that never says no is a decoration, and an expensive one.</p><p><strong>What he should not give up.</strong> The product, the long view and the job. Nobody I have read showed that the company would have been better run by somebody else.</p>
-<h2>6. What happened next</h2><p>As far as I can find, none of that was done, so what follows says nothing about whether my plan would have worked. It does show what the other path looked like.</p><p>On 3 February 2022 the shares fell by 26% in a day. About $237 billion of value went, then the largest one-day loss in stock market history (<a href="https://www.cbsnews.com/news/stock-market-down-meta-facebook-earnings" target="_blank" rel="noopener">CBS News</a>). In October an investor, Altimeter, wrote publicly to ask for fewer staff and a limit of $5 billion a year on the metaverse (<a href="https://www.cnbc.com/2022/10/24/altimeter-capitals-brad-gerstner-calls-on-meta-to-slash-headcount.html" target="_blank" rel="noopener">CNBC</a>). In November Zuckerberg dismissed more than 11,000 people. He had expected the online boom of the pandemic to last. “I got this wrong, and I take responsibility for that,” he wrote (<a href="https://about.fb.com/news/2022/11/mark-zuckerberg-layoff-message-to-employees/" target="_blank" rel="noopener">Meta</a>).</p><figure class="case-figure case-figure-wide">
+<h2 id="part-6">6. What happened next</h2><p>As far as I can find, none of that was done, so what follows says nothing about whether my plan would have worked. It does show what the other path looked like.</p><p>On 3 February 2022 the shares fell by 26% in a day. About $237 billion of value went, then the largest one-day loss in stock market history (<a href="https://www.cbsnews.com/news/stock-market-down-meta-facebook-earnings" target="_blank" rel="noopener">CBS News</a>). In October an investor, Altimeter, wrote publicly to ask for fewer staff and a limit of $5 billion a year on the metaverse (<a href="https://www.cnbc.com/2022/10/24/altimeter-capitals-brad-gerstner-calls-on-meta-to-slash-headcount.html" target="_blank" rel="noopener">CNBC</a>). In November Zuckerberg dismissed more than 11,000 people. He had expected the online boom of the pandemic to last. “I got this wrong, and I take responsibility for that,” he wrote (<a href="https://about.fb.com/news/2022/11/mark-zuckerberg-layoff-message-to-employees/" target="_blank" rel="noopener">Meta</a>).</p><figure class="case-figure case-figure-wide">
 <p class="exhibit-label">Meta, 2019–2025, $ billion</p>
 <p class="case-figure-title">The bet grew every year, and after 2022 so did the profit that paid for it</p>
 <div class="case-pair">
@@ -204,8 +221,8 @@
 </div>
 <figcaption>My sums, by the same method as the first illustration, from the counts for <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680121000040/fb-20210526.htm" target="_blank" rel="noopener">2021</a>, <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680122000066/fb-20220525.htm" target="_blank" rel="noopener">2022</a>, <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680123000083/meta-20230531.htm" target="_blank" rel="noopener">2023</a>, <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680124000057/meta-20240529.htm" target="_blank" rel="noopener">2024</a>, <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680125000090/meta-20250528.htm" target="_blank" rel="noopener">2025</a> and <a href="https://www.stocktitan.net/sec-filings/META/8-k-meta-platforms-inc-reports-material-event-144686ae7cc3.html" target="_blank" rel="noopener">2026</a>. The <a href="https://www.stocktitan.net/sec-filings/META/px14a6g-meta-platforms-inc-sec-filing-2a353d9e7c1e.html" target="_blank" rel="noopener">Illinois State Treasurer</a> reached the same result for equal votes in 2024 and 2025, within a tenth of a point.</figcaption>
 </figure><p>The shareholders kept asking. Among the others, support for equal votes has never been under 82%. Support for Zuckerberg himself fell to 73% in 2023, after the bad year, and has come back only to 79%, although the profits have come back much further.</p><p>The last chapter is recent. In 2017 the company had dropped a plan for shares without votes, which would have let him sell and keep control (<a href="https://www.sec.gov/Archives/edgar/data/0001326801/000132680117000042/form8k_92217.htm" target="_blank" rel="noopener">2017 filing</a>). In October 2026 such shares were approved after all, to begin in January 2027. A committee of independent directors met 33 times and got something for it: limits on how quickly he may sell, and links to his staying in the job. It also proposed an end date for the unequal votes. According to the company’s own document, he would not support any solution that included one. The votes he controls were enough to approve the plan, and no separate vote of the ordinary shareholders was held. He now has about 61% (<a href="https://www.stocktitan.net/sec-filings/META/def-14c-meta-platforms-inc-definitive-information-statement-3a689fc9ddd7.html" target="_blank" rel="noopener">information statement</a>).</p><p>So the independent directors did ask for an end date, which was the right question. The plan went ahead without one, and they still judged it fair to the other shareholders. Both facts belong in the story.</p>
-<h2>7. The strongest case against this verdict</h2><p>The best objection is the profit. Suppose independent directors had held the metaverse budget in 2022, with the shares down by more than half. They would very probably have cut it, and might have cut the spending on computing as well. He held on, corrected his own mistake within a year, and profit later passed every earlier record. On this view, control did what it is meant to do. It protected a good leader from frightened people.</p><p>I take this seriously, and it has moved me. It is why I would leave him the job, the product and a third of the votes. But look at what the control protected. The $88 billion went into a division that has not yet made a yearly profit, while the recovery came from the older apps. And the pressure that helped to correct him in 2022 came from outside, through the share price. That works for shareholders, who can sell. It does nothing for a fourteen-year-old.</p><p>The second objection is that shared power is slow, and that outside committees are often weak. That is fair. The privacy committee did not end the company’s privacy troubles, although the privacy cases described above go back mainly to earlier years. A committee is not a cure. It is a place where a no can be spoken and heard.</p><p>The third is that trust may not matter as much as we like to think. People said that they did not trust Facebook, and went on using it. Perhaps so. But the bills came anyway, from states and courts instead of users. Low trust did not empty the apps. It changed who was making the rules.</p><p>I should also admit that I knew the later events when I wrote this. I have tried to rest the verdict on what was public in October 2021: the vote, the 2019 order, and the 14 and the 58.</p><p>Three things would change my mind: evidence that directors with real power had blocked Facebook’s best decisions and not its worst, proof that users’ trust recovers through results alone, or a founder with this much control who was reliably told when he was wrong.</p><p><strong>The lesson:</strong> we often ask leaders to be better people. It is kinder, and more practical, to ask them for better rules. A leader who can be refused, and is followed all the same, has something that no share of the votes can give.</p>
-<h2>Sources</h2>
+<h2 id="part-7">7. The strongest case against this verdict</h2><p>The best objection is the profit. Suppose independent directors had held the metaverse budget in 2022, with the shares down by more than half. They would very probably have cut it, and might have cut the spending on computing as well. He held on, corrected his own mistake within a year, and profit later passed every earlier record. On this view, control did what it is meant to do. It protected a good leader from frightened people.</p><p>I take this seriously, and it has moved me. It is why I would leave him the job, the product and a third of the votes. But look at what the control protected. The $88 billion went into a division that has not yet made a yearly profit, while the recovery came from the older apps. And the pressure that helped to correct him in 2022 came from outside, through the share price. That works for shareholders, who can sell. It does nothing for a fourteen-year-old.</p><p>The second objection is that shared power is slow, and that outside committees are often weak. That is fair. The privacy committee did not end the company’s privacy troubles, although the privacy cases described above go back mainly to earlier years. A committee is not a cure. It is a place where a no can be spoken and heard.</p><p>The third is that trust may not matter as much as we like to think. People said that they did not trust Facebook, and went on using it. Perhaps so. But the bills came anyway, from states and courts instead of users. Low trust did not empty the apps. It changed who was making the rules.</p><p>I should also admit that I knew the later events when I wrote this. I have tried to rest the verdict on what was public in October 2021: the vote, the 2019 order, and the 14 and the 58.</p><p>Three things would change my mind: evidence that directors with real power had blocked Facebook’s best decisions and not its worst, proof that users’ trust recovers through results alone, or a founder with this much control who was reliably told when he was wrong.</p><p><strong>The lesson:</strong> we often ask leaders to be better people. It is kinder, and more practical, to ask them for better rules. A leader who can be refused, and is followed all the same, has something that no share of the votes can give.</p>
+<h2 id="part-8">Sources</h2>
 <ul class="case-sources">
 <li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680121000040/fb-20210526.htm" target="_blank" rel="noopener">Facebook, results of the shareholders’ meeting, May 2021</a></li>
 <li><a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312521041428/d41415dsc13ga.htm" target="_blank" rel="noopener">Mark Zuckerberg, ownership filing for December 2020</a></li>
@@ -251,8 +268,39 @@
 </ul>
 <p class="case-sources">Background reading: Arpita Agnihotri and Saurabh Bhattacharya, “Meta: A New Direction to Leadership”, Ivey Publishing, 2022. It is my source for the outline of the events, for the Yahoo offer and for the three questions behind numbers 1, 6 and 8. The wording of the eight questions, the sums, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../sony/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/sony.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-sony">
+                            </div>
+                            <span class="case-year">2017</span>
+                            <p class="case-sector">Electronics</p>
+                            <h3 class="case-name">Sony</h3>
+                            <p class="case-q">The courage to sell fewer</p>
+                            <p class="case-after">Inspired by the Ukiyo-e series, 2017</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../huawei/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/huawei.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-huawei">
+                                <span class="case-play"><span aria-hidden="true">▶</span> Trailer</span>
+                            </div>
+                            <span class="case-year">2012</span>
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">Huawei</h3>
+                            <p class="case-q">Giving up other people's phones</p>
+                            <p class="case-after">Inspired by the Year of the Dragon stamp, 2012</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -266,6 +314,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/meta" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #f3ede4; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,31 +47,48 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#925f0e;--case-deep:#644009;--red:#925f0e;--red-light:#ceb792;--paper:#fbf9f7;--cream:#f3ede4;--rule:#e1d2bb;--rule-light:#e9dfcf;--ink:#2c1f0f;--text:#2f261d;--muted:#6a5e50;--espresso:#3c280b;--hero:#c17d12;--hero-deep:#bc7811;--on-hero:#1a1001;--on-kick:#1a1001;--letters:53">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Bakery</p>
                         <h1>Silver Bird: check the warehouse, not only the papers</h1>
                         <p class="paper-meta">Silver Bird Group Berhad, Malaysia · Decision date: February 2012</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/silver-bird.webp" width="792" height="590" alt="" style="view-transition-name:stamp-silver-bird"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Silver Bird’s directors were right to say in public that they could not vouch for the accounts. They were also late. The audit committee had a qualified chairman and two sets of auditors, but much of what reached it had started with the managers it was meant to check. One question put directly to a bank, a customer or a warehouse was worth more than another report.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The chairman</a> <a href="#q2">2. The opinions</a> <a href="#q3">3. The effects</a> <a href="#q4">4. The two bodies</a> <a href="#q5">5. The second source</a> <a href="#q6">6. The advice</a> <a href="#q7">7. The figures</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What I would have done</a></li>
+                            <li><a href="#part-6">What happened next</a></li>
+                            <li><a href="#part-7">The strongest case against this verdict</a></li>
+                            <li><a href="#part-8">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-<h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The chairman</a> <a href="#q2">2. The opinions</a> <a href="#q3">3. The effects</a> <a href="#q4">4. The two bodies</a> <a href="#q5">5. The second source</a> <a href="#q6">6. The advice</a> <a href="#q7">7. The figures</a></nav>
+
+<h2 id="part-1">1. The decision</h2>
 <p>Silver Bird baked High-5, one of Malaysia’s best-known breads. It was listed on the stock exchange, its large shareholders included the pilgrims’ fund Tabung Haji and Berjaya Corporation, and it had what a well-run company is supposed to have: independent directors, an audit committee led by a chartered accountant, outside internal auditors and a respected external audit firm.</p>
 <p>Its accounts for the year to October 2011 were due by 29 February 2012. In the last days before that date the external auditors told the board that they could not verify a large part of the sales, or some of the payments for buildings and machines. The directors had to choose. They could sign as usual, miss the deadline, or publish the accounts and say in public that they could not vouch for them.</p>
 <p>That is the decision on the surface. The one underneath had been made years before, quarter after quarter, without anybody calling it a decision: what would the audit committee accept as proof?</p>
-<h2>2. What was known then</h2>
+<h2 id="part-2">2. What was known then</h2>
 <p>These figures were in the accounts published at the end of February 2012. All are for the whole group.</p>
 <table class="table">
 <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -91,9 +108,9 @@
 <svg viewBox="0 0 500 190" role="img" aria-label="Two years added together. Reported profit 8.6 million ringgit. Cash from running the business minus 21.9 million. Money raised from new shares 62.5 million."><text x="0.0" y="24.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Profit</text><text x="0.0" y="45.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:15.5px;font-weight:500;fill:var(--muted)">reported</text><path d="M215.0 8.0h29.6v34.0h-29.6z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="253.6" y="33.0" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--ink)">+8.6</text><text x="0.0" y="90.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Cash from</text><text x="0.0" y="111.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:15.5px;font-weight:500;fill:var(--muted)">running it</text><path d="M139.6 74.0h75.4v34.0h-75.4z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="224.0" y="99.0" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--red)">−21.9</text><text x="0.0" y="156.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">New shares</text><text x="0.0" y="177.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:15.5px;font-weight:500;fill:var(--muted)">money raised</text><path d="M215.0 140.0h215.6v34.0h-215.6z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><text x="439.6" y="165.0" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--ink)">+62.5</text><path d="M215 0V184" style="stroke:var(--ink);stroke-width:1.5;fill:none"/></svg>
 <figcaption>Added up from the <a href="https://rafiziramli.com/wp-content/uploads/2016/02/Silverbird-FS-2011.pdf" target="_blank" rel="noopener">2011 accounts</a>. The 2010 half is the restated column. The auditors gave no opinion on the 2011 half.</figcaption>
 </figure>
-<h2>3. Real limits and old habits</h2>
+<h2 id="part-3">3. Real limits and old habits</h2>
 <ul><li><strong>Real: a committee is part-time.</strong> This one held five meetings in 2012. It will never know the business as well as the people who run it.</li><li><strong>Real: people can lie, and papers can be made.</strong> An invoice, a delivery note and a ledger entry are three documents, but if one office wrote them all they are one piece of evidence.</li><li><strong>Real: an audit works on samples.</strong> It gives reasonable assurance. It does not promise to find a determined deception.</li><li><strong>Real: the rules allow a committee to go outside.</strong> Silver Bird’s own terms let it take independent advice at the company’s expense and speak to the auditors with no executive in the room (<a href="https://rafiziramli.com/wp-content/uploads/2016/02/Silverbird-AR-2012.pdf" target="_blank" rel="noopener">2012 report</a>).</li><li><strong>Habit: treating “resolved” as an answer.</strong> Management reports that a point is closed, and the minutes record it. Nobody has looked.</li><li><strong>Habit: counting lines of defence.</strong> Managers, internal audit, external audit, committee, board. Five lines sound strong. They are only as many as their separate sources of information.</li><li><strong>Habit: watching profit.</strong> Profit is partly judgement. Cash is harder to argue with.</li></ul>
-<h2>4. Seven questions, answered</h2>
+<h2 id="part-4">4. Seven questions, answered</h2>
 <p>The case ends with six questions. I have reframed them as questions 1 to 6, and added one of my own.</p>
 <h3 id="q1">Question 1. Can the person in charge of oversight do everything the rules ask, and still not know what is going on?</h3>
 <p><strong>Yes. The case describes a conscientious chairman, and the public record supports that. The weakness was in the method. The chairman waited for information to arrive.</strong></p>
@@ -214,7 +231,7 @@
 <p>Next, the profit. Reported profit over two years was RM8.6 million, while running the business used RM21.9 million of cash. New shares brought in RM62.5 million. A company can do this honestly for a while when it is growing fast. This one was hardly growing.</p>
 <p>I should be fair about how hard it was. Measured against all sales, customers took 46 days to pay in 2010 and 76 days in 2011. The company’s normal terms were 30 to 90 days, so even the worse figure looks ordinary on its own. Only the change is strange.</p>
 <p>One comfort deserves a warning. The accounts said that RM55.3 million of overdue debts had been paid after the year ended. This is the test most reviewers trust: if the money came in, the sale was real. But the forensic review reported transfers between banks that had been recorded as payments by customers (<a href="https://www.thestar.com.my/business/business-news/2013/03/05/silver-bird-auditors-state-opinion-disclaimer" target="_blank" rel="noopener">The Star</a>). I do not know whether any of the RM55.3 million was of that kind. The lesson holds either way. Do not ask whether money arrived. Ask whose account it came from.</p>
-<h2>5. What I would have done</h2>
+<h2 id="part-5">5. What I would have done</h2>
 <p>In February 2012, what the directors did: publish on time, sign the honest statement, and call in outsiders. The larger remedy belongs earlier. I would give every audit committee one page each quarter with six tests on it. The limits are my own choices. The last column shows what the published 2011 figures would have said.</p>
 <table class="table">
 <thead><tr><th scope="col">Test</th><th scope="col">Ask questions when</th><th scope="col">Silver Bird, 2011</th></tr></thead>
@@ -229,7 +246,7 @@
 </table>
 <p><strong>The rule.</strong> One “yes” means a question to management. Two mean that somebody outside finance telephones the customers and visits the warehouse within a month. Three mean independent accountants, chosen and paid by the committee. Silver Bird had six.</p>
 <p>I chose these tests knowing the answer, so six out of six proves very little. An honest company that is growing fast may fail two or three. That is why the first steps are small and private: a telephone call is a cheap mistake. The first test needed no hindsight. For 2010 alone, the figures already showed profit of RM3.6 million and RM7.4 million of cash going out.</p>
-<h2>6. What happened next</h2>
+<h2 id="part-6">6. What happened next</h2>
 <p>The hole grew. The first estimate was about RM112 million. After the accounts had been reconciled it was RM297 million, mostly buildings, machines and customers’ debts that were not worth what the books said (<a href="https://theedgemalaysia.com/article/cover-story-bread-maker-hopes-fly-high-again" target="_blank" rel="noopener">The Edge</a>). In the 2012 accounts the group lost RM334.5 million, and what customers and others owed it fell from RM129.9 million to RM14.3 million (<a href="https://rafiziramli.com/wp-content/uploads/2016/02/Silverbird-AR-2012.pdf" target="_blank" rel="noopener">2012 report</a>). That one loss was about 33 times the profit reported over the three years before it.</p>
 <p>It is tempting to say that Silver Bird lost RM334.5 million in 2012. I do not think that is what the figure means. The new auditors noted that the earlier years were not corrected, so losses that probably belonged to several years were recorded in one. What the bakery really earned in 2010 and 2011 has, as far as I can find, never been published.</p>
 <p>The company changed its name to High-5 Conglomerate. The exchange rejected its rescue plan and removed it from the market in October 2014 (<a href="https://theedgemalaysia.com/article/high-5-be-delisted-bursa-upholds-rejection-its-regularisation-plan" target="_blank" rel="noopener">The Edge</a>). It stopped trading in June 2016, after its landlord obtained a court order for the Shah Alam factory, and its employees lost their jobs (<a href="https://theedgemalaysia.com/article/tale-accounting-irregularities-and-failed-high-5" target="_blank" rel="noopener">The Edge</a>).</p>
@@ -245,14 +262,14 @@
 </tbody>
 </table>
 <p>Finding out that a report was false took one audit and one forensic review. Settling who was criminally responsible for it took until 2022, more than ten years. A committee cannot wait for that kind of certainty. Its job is to act on doubt, which is a much lower standard and has to be.</p>
-<h2>7. The strongest case against this verdict</h2>
+<h2 id="part-7">7. The strongest case against this verdict</h2>
 <p>The best objection is that I ask too much of part-time directors. They are entitled to rely on professionals. Two sets of auditors looked at this company and are said to have raised no alarm until late in 2011. If trained people with access to the files missed it, a committee meeting five times a year could hardly do better. And a committee that telephones customers may insult honest managers and good clients.</p>
 <p>The second objection is that the system worked. The auditors refused to sign, the directors told the truth, and the regulators were informed within days. On this view the audit committee did its duty at the moment that counted.</p>
 <p>I accept most of the second point, and the page says so. On the first, I do not think the committee needed more skill than the auditors. It needed one thing the managers had not prepared. A confirmed bank balance does not require a forensic accountant. The cost to good customers is a short letter, which auditors send to customers every year.</p>
 <p>There is a limit to my evidence too. I read the published accounts and the press. I have not seen the committee’s minutes, and it may have asked good questions and been given false answers.</p>
 <p>Three things would change my mind: minutes showing that the committee had asked for outside confirmation and been refused, evidence that banks and customers would have confirmed the false figures, or the same six tests failing just as many honest companies.</p>
 <p><strong>The lesson:</strong> do not count how many people have checked a figure. Count how many separate places it came from.</p>
-<h2>Sources</h2>
+<h2 id="part-8">Sources</h2>
 <ul class="case-sources">
 <li><a href="https://rafiziramli.com/wp-content/uploads/2016/02/Silverbird-FS-2011.pdf" target="_blank" rel="noopener">Silver Bird Group, accounts and auditors’ report for the year to October 2011</a></li>
 <li><a href="https://rafiziramli.com/wp-content/uploads/2016/02/Silverbird-AR-2012.pdf" target="_blank" rel="noopener">Silver Bird Group, annual report 2012</a></li>
@@ -277,8 +294,38 @@
 </ul>
 <p class="case-sources">Background reading: Rima Melini Md Tamin, Nazahah Abd Rahim and Wan Nordin Wan Hussin, “Accounting Irregularities in Silver Bird Group Berhad (SBGB): A Shocker for the Audit Committee Chair”. It is my source for the portrait of the committee’s chairman and for the six questions I have reframed. The added question, the sums, the tests, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here, and figures found only in the case are left out.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../ravens-sun/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/ravens-sun.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-ravens-sun">
+                            </div>
+                            <span class="case-year">2015</span>
+                            <p class="case-sector">Trucking</p>
+                            <h3 class="case-name">Raven’s Sun</h3>
+                            <p class="case-q">Sell the day, not the kilometre</p>
+                            <p class="case-after">Inspired by the Dinosaur Provincial Park stamp, 2015</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../bts/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/bts.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-bts">
+                            </div>
+                            <span class="case-year">2021</span>
+                            <p class="case-sector">Music</p>
+                            <h3 class="case-name">BTS</h3>
+                            <p class="case-q">Fund the stage, not the star</p>
+                            <p class="case-after">Inspired by the Jultagi tightrope stamps, 2021</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -292,6 +339,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/silver-bird" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

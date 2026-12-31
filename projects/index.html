@@ -8,7 +8,7 @@
 
     <meta
         name="description"
-        content="Playable data and models by AkinoDew: an AI learning roadmap, a Transformer built from scratch, a coffee strategy simulation, a smart-retail dashboard and an economic atlas of Malaysia."
+        content="Playable data and models by AkinoDew: an AI learning roadmap, an economic atlas of Malaysia, a coffee strategy simulation, a smart-retail dashboard and a Transformer built from scratch."
     >
 
     <link rel="icon" type="image/png" href="../assets/akinodew-bubble-icon.png">
@@ -17,7 +17,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../style.css?v=19">
-    <link rel="stylesheet" href="../sections.css?v=10">
+    <link rel="stylesheet" href="../sections.css?v=16">
 </head>
 
 <body id="top">
@@ -73,13 +73,8 @@
                         <div class="project-body">
                         <h3 class="paper-title">HackerTube.AI</h3>
                         <p class="paper-meta">AI learning roadmap</p>
-                        <p>
-                            What should you watch and read to learn AI, and in what order? Five 30&#8209;day courses run
-                            from foundations and machine learning through LLMs and AI engineering to a capstone of
-                            your own, with 61 projects to build and a short list of must&#8209;have videos each day. Go deeper in a collection of over 7,800 videos from
-                            MIT, Stanford, Carnegie Mellon, the Ivy League and AI labs, including the latest on agentic AI,
-                            or choose from 204 books, papers and articles.
-                        </p>
+                        <p class="project-hook">7,800 AI videos. Which one do you watch first?</p>
+                        <p class="project-more">Five 30&#8209;day courses answer that day by day, from zero to AI agents, with 61 projects to build.</p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/hackertube.ai/" class="btn btn-dark" target="_blank" rel="noopener" data-count-key="hackertube-clicks">Roadmap</a>
@@ -90,26 +85,28 @@
                     </article>
 
                     <article class="project project-row">
-                        <a class="project-media" href="mini-transformer/">
-                            <img src="mini-transformer/attention-card.svg?v=2"
-                                alt="Real attention map: to write 2026-03-03 the model looks at 2026, March and 3rd in the messy input"
-                                width="960" height="480" loading="lazy"
-                                style="display:block;width:100%;max-width:100%;height:auto">
-                        </a>
+                        <div class="project-media">
+                            <video
+                                src="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer.mp4"
+                                poster="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer-poster.jpg"
+                                width="1920" height="1080"
+                                style="display:block;width:100%;max-width:100%;height:auto"
+                                controls playsinline preload="none"
+                                aria-label="Hexlah trailer"
+                                data-play-path="hexlah/trailer-play"
+                                data-count-key="hexlah-trailer-plays">
+                            </video>
+                        </div>
 
                         <div class="project-body">
-                        <h3 class="paper-title">Mini Transformer, Built with Claude Code</h3>
-                        <p class="paper-meta">AI/ML model · built and tested</p>
-                        <p>
-                            The architecture from <em>Attention Is All You Need</em>, built layer by layer
-                            in PyTorch with Claude Code to turn messy dates into clean data, then raced against an older LSTM.
-                            See where each one looks, why the LSTM won at this scale, and why pairing a model with plain rules gave zero silent errors.
-                        </p>
+                        <h3 class="paper-title">Hexlah</h3>
+                        <p class="paper-meta">Economic atlas of Malaysia</p>
+                        <p class="project-hook">Per person, Bintulu out&#8209;earns Kuala Lumpur three to one.</p>
+                        <p class="project-more">See why on a strategy map of Malaysia: 1,284 hexes and 41 data lenses, built on official statistics.</p>
 
                         <div class="actions">
-                            <a href="mini-transformer/" class="btn btn-dark">See where it looks</a>
-                            <a href="../research/attention-is-all-you-need.html" class="btn btn-line">Read the paper analysis</a>
-                            <span class="project-count" data-count-show="projects-mini-transformer" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
+                            <span class="project-count" data-count-show="hexlah-views,hexlah-trailer-plays,hexlah-report-views" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                         </div>
                     </article>
@@ -126,11 +123,8 @@
                         <div class="project-body">
                         <h3 class="paper-title">Coffee Strategy App</h3>
                         <p class="paper-meta">Business strategy simulation</p>
-                        <p>
-                            One coffee business, run 15 times as controlled experiments to
-                            find what really moves five-year profit. Step into the 3D café,
-                            the full dashboard and the field report from one app.
-                        </p>
+                        <p class="project-hook">I hired one extra person. It cost me $122,794 in profit.</p>
+                        <p class="project-more">I ran one simulated coffee business 15 times to find which decisions really pay.</p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/coffee-strategy-app/" class="btn btn-dark" target="_blank" rel="noopener">Open the strategy app</a>
@@ -157,12 +151,8 @@
                         <div class="project-body">
                         <h3 class="paper-title">MyRasa2: Fix, Then Scale</h3>
                         <p class="paper-meta">Smart-retail scale-up case</p>
-                        <p>
-                            Five smart-store pilots win at every step of the customer journey
-                            but barely on sales. A playable dashboard with seasonal scenarios
-                            and a TOE panel, a Databricks regression, and a field report.
-                            Hypothetical data.
-                        </p>
+                        <p class="project-hook">Queues 43% shorter. Sales only 1.5% higher.</p>
+                        <p class="project-more">Five smart stores against 16 standard ones, in a dashboard you can play month by month. Hypothetical data.</p>
 
                         <div class="actions">
                             <a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" class="btn btn-dark" target="_blank" rel="noopener">Open dashboard</a>
@@ -172,31 +162,23 @@
                     </article>
 
                     <article class="project project-row">
-                        <div class="project-media">
-                            <video
-                                src="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer.mp4"
-                                poster="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer-poster.jpg"
-                                width="1920" height="1080"
-                                style="display:block;width:100%;max-width:100%;height:auto"
-                                controls playsinline preload="none"
-                                aria-label="Hexlah trailer"
-                                data-play-path="hexlah/trailer-play"
-                                data-count-key="hexlah-trailer-plays">
-                            </video>
-                        </div>
+                        <a class="project-media" href="mini-transformer/">
+                            <img src="mini-transformer/attention-card.svg?v=2"
+                                alt="Real attention map: to write 2026-03-03 the model looks at 2026, March and 3rd in the messy input"
+                                width="960" height="480" loading="lazy"
+                                style="display:block;width:100%;max-width:100%;height:auto">
+                        </a>
 
                         <div class="project-body">
-                        <h3 class="paper-title">Hexlah</h3>
-                        <p class="paper-meta">Economic atlas of Malaysia</p>
-                        <p>
-                            Malaysia's economy as a strategy map: 1,284 hexes and 41 data
-                            lenses, built on official statistics, that show why Bintulu
-                            out-earns Kuala Lumpur.
-                        </p>
+                        <h3 class="paper-title">Mini Transformer</h3>
+                        <p class="paper-meta">AI/ML model · built with Claude Code</p>
+                        <p class="project-hook">I built the design behind GPT. An older model beat it, 99.9% to 96.4%.</p>
+                        <p class="project-more">The job: turning messy dates into clean data. Pairing either one with plain rules left zero silent errors.</p>
 
                         <div class="actions">
-                            <a href="https://dewpoint-analytics.github.io/hexlah/" class="btn btn-dark" target="_blank" rel="noopener">Open the atlas</a>
-                            <span class="project-count" data-count-show="hexlah-views,hexlah-trailer-plays,hexlah-report-views" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <a href="mini-transformer/" class="btn btn-dark">See where it looks</a>
+                            <a href="../research/attention-is-all-you-need.html" class="btn btn-line">Read the paper analysis</a>
+                            <span class="project-count" data-count-show="projects-mini-transformer" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                         </div>
                     </article>

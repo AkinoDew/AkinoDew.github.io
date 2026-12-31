@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #ede9f4; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,32 +47,48 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#5a3a9c;--case-deep:#3d276a;--red:#5a3a9c;--red-light:#b5a6d2;--paper:#f9f8fc;--cream:#ede9f4;--rule:#d1c8e3;--rule-light:#ded8eb;--ink:#20182b;--text:#28222e;--muted:#605869;--espresso:#281b3d;--hero:#5a3a9c;--hero-deep:#3d276a;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:39">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Health technology</p>
                         <h1>Neeuro: is it the headband or the game?</h1>
                         <p class="paper-meta">Neeuro, Singapore · Decision date: April 2016</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/neeuro.webp" width="792" height="590" alt="" style="view-transition-name:stamp-neeuro"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Neeuro was right to borrow its science and to start with a wellness product. But the trials behind its method compared training with waiting, and not with playing the same games without the headband. So it should sell first to partners who can help make that comparison, start with children’s attention, and promise the public much less.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Eight questions">Eight questions: <a href="#q1">1. The promise</a> <a href="#q2">2. The headband</a> <a href="#q3">3. The crowd</a> <a href="#q4">4. The ownership</a> <a href="#q5">5. The openness</a> <a href="#q6">6. The payer</a> <a href="#q7">7. The label</a> <a href="#q8">8. The proof</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Eight questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Eight questions"><span class="label">Eight questions</span> <a href="#q1">1. The promise</a> <a href="#q2">2. The headband</a> <a href="#q3">3. The crowd</a> <a href="#q4">4. The ownership</a> <a href="#q5">5. The openness</a> <a href="#q6">6. The payer</a> <a href="#q7">7. The label</a> <a href="#q8">8. The proof</a></nav>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>Neeuro makes a headband called the SenzeBand. Its sensors read electrical signals from the brain, a method known as EEG, and send them to a tablet, where the wearer plays games meant to train memory and attention. The company was founded in Singapore in 2013. The founders were engineers, not doctors, and both had seen dementia in their own families.</p>
                     <p>They did not start from nothing. Singapore’s public research agency, A*STAR, had been working on brain signals for years. It lent Neeuro its scientists, and later licensed patents to it. This is open innovation: building a product partly from ideas that somebody else discovered.</p>
                     <p>In March 2016 the headband went on sale through a crowdfunding campaign, and sold well enough to pass its goal within a week. So the decision in April 2016 is what comes next. Who should Neeuro sell to, what may it honestly claim, and what should it prove first?</p>
 
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>These facts were public by the end of April 2016, except where the table says otherwise.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -90,7 +106,7 @@
                     <p>The last two rows matter most. In the four months before this decision, a regulator had punished a brain-training company for its claims, and a careful review had cast doubt on the medical use that Neeuro would later make its best known. Neither was about Neeuro. Both were about the ground it was standing on.</p>
                     <p>One more thing was under way. A trial of the same method in 172 children with ADHD had been recruiting since 2013 and would finish recruiting that June (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6528992" target="_blank" rel="noopener">Lim and others</a>, 2019). The best evidence Neeuro could hope for was already being collected, by other people, with public money.</p>
 
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: brains change slowly.</strong> The trials ran for eight weeks or more. No start-up can hurry that.</li>
                     <li><strong>Real: the signal is faint.</strong> A dry sensor on the forehead picks up blinks and movement as well as brain activity.</li>
@@ -101,7 +117,7 @@
                     <li><strong>Habit: counting partners as progress.</strong> An agreement to explore something is not a sale, and it is not a result.</li>
                     </ul>
 
-                    <h2>4. Eight questions, answered</h2>
+                    <h2 id="part-4">4. Eight questions, answered</h2>
                     <p>The case sets no questions, so I chose these.</p>
 
                     <h3 id="q1">Question 1. When a company says it trains the brain, what exactly is it promising?</h3>
@@ -225,12 +241,12 @@
                     <p><strong>When to stop.</strong> If the SenzeBand fails beside the laboratory machine, stop selling and repair it. If two hundred children in each group show no sign of a difference, stop building the company around the headband. Offer the games and the coaching without it, and keep the headband for uses where reading the signal is the whole point, such as measuring tiredness.</p>
                     <p>This plan has two weak points. The ADHD trial needed more than three years to recruit 172 children, so four hundred is a great deal to ask. It would take several clinics, and training at home. And two hundred in each group would reliably find the headband’s effect only if it supplied about seven-tenths of the gain or more. A smaller share could be missed. I would accept that, because a headband that adds only a little is hard to justify to the family paying for it.</p>
 
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p><strong>The large trial was positive, and modest.</strong> Doctors who did not know which children had trained saw inattention fall by 3.5 points in the trained group and 1.9 in the group that waited. The authors themselves call the effect small. By my sums, if you picked one trained child and one waiting child at random, the trained child would have improved more about six times in ten. A coin gives five.</p>
                     <figure class="case-figure">
                     <p class="exhibit-label">Improvement after eight weeks, 2019 trial</p>
                     <p class="case-figure-title">More than half of the gain came without any training</p>
-                    <svg viewBox="0 0 500 200" role="img" aria-label="Doctors rated inattention. Trained children improved by 3.5 points and waiting children by 1.9 points, so training added 1.6 points."><text x="0" y="20" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Trained with the headband</text><path d="M0 32h162.9v36h-162.9z" style="fill:var(--paper);stroke:var(--ink);stroke-width:1"/><path d="M162.9 32h137.1v36h-137.1z" style="fill:var(--red);stroke:var(--red);stroke-width:1"/><text x="312" y="58" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">3.5 points</text><text x="0" y="108" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Waited</text><path d="M0 120h162.9v36h-162.9z" style="fill:var(--paper);stroke:var(--ink);stroke-width:1"/><text x="174.9" y="146" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">1.9 points</text><path d="M162.9 24V164" style="fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3"/><text x="0" y="190" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--red)">Red: the 1.6 points that training added</text></svg>
+                    <svg viewBox="0 0 500 200" role="img" aria-label="Doctors rated inattention. Trained children improved by 3.5 points and waiting children by 1.9 points, so training added 1.6 points."><text x="0" y="20" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Trained with the headband</text><path d="M0 32h162.9v36h-162.9z" style="fill:var(--paper);stroke:var(--ink);stroke-width:1"/><path d="M162.9 32h137.1v36h-137.1z" style="fill:var(--red);stroke:var(--red);stroke-width:1"/><text x="312" y="58" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">3.5 points</text><text x="0" y="108" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:17px;font-weight:600;fill:var(--ink)">Waited</text><path d="M0 120h162.9v36h-162.9z" style="fill:var(--paper);stroke:var(--ink);stroke-width:1"/><text x="174.9" y="146" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:19px;font-weight:600;fill:var(--ink)">1.9 points</text><path d="M162.9 24V164" style="fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3"/><text x="0" y="190" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--red)">Purple: the 1.6 points that training added</text></svg>
                     <figcaption>Average fall in the inattention score, as rated by doctors who did not know which children had trained. The gap could be as small as 0.3 or as large as 2.9. From <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6528992" target="_blank" rel="noopener">Lim and others</a>, 2019.</figcaption>
                     </figure>
                     <p><strong>Older people gave a mixed answer.</strong> A trial of Neeuro’s own programme, with its own headband, analysed 94 people in Singapore community centres. Those who completed it as planned were faster on one test of attention. The paper reports no overall gain for the trained group on the main set of tests, and about one person in five did not stay in the group they had been given (<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114157/" target="_blank" rel="noopener">2021</a>). People enjoyed the classes, attended four in every five, and paid 20 Singapore dollars.</p>
@@ -247,7 +263,7 @@
                     <p>The prices tell their own story. In 2016 the headband was the product, and the games came with it. Today, in one European shop, three months of the attention programme costs three times as much as the headband. The value has moved from the thing to the course, and that makes question 2 worth more now than it was then. I found no public trial that has answered it.</p>
                     <p>I also found no public figures for Neeuro’s sales or profit, so I cannot say whether any of this has paid.</p>
 
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>The first objection is that I am asking a start-up to spend its small savings on a trial that might destroy it. A family with a struggling child does not care which part of the package helped. If the whole course works better than waiting, sell the whole course. Many accepted treatments began this way.</p>
                     <p>The second objection is stronger, and it has a name. Akili, an American company, did what careful people recommend. It ran trials of a video game for ADHD and won clearance from the American regulator in 2020. It then found that prescriptions brought in very little. In 2023 it took US$523,000 from the prescription game and US$1.2 million from a version sold without one, and in 2024 it agreed to be bought for about US$34 million (<a href="https://www.medtechdive.com/news/akili-sell-34m-virtual-therapeutics-digital/717570/" target="_blank" rel="noopener">MedTech Dive</a>). Proof did not bring customers. On this view Neeuro was wise to stay out of medicine.</p>
                     <p>I take the second point seriously, and it is why I do not recommend the medical route from the first day. But Akili’s game needed no headband. It asked families to accept a game. Neeuro asks them to accept a game and buy a device, so it has one more thing to justify. As for the first objection, the family does care, because the family pays for the headband. If the games would do as well alone, that is money they could have spent on something else for the child.</p>
@@ -255,7 +271,7 @@
                     <p>Three pieces of evidence would change my mind: a trial in which the game with the headband clearly beat the game without it, a record showing that most buyers were still training after eight weeks, or sales figures showing that ordinary shoppers came back for more.</p>
                     <p><strong>The lesson:</strong> when a product joins something new to something familiar, test it with the new part switched off. If nobody can tell the difference, you have learned what you are really selling.</p>
 
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://vulcanpost.com/545611/neeuro/amp" target="_blank" rel="noopener">Vulcan Post, on the launch (sponsored article), March 2016</a></li>
                     <li><a href="https://sg.news.yahoo.com/smarten-singapore-brain-training-wearable-neeuro-goes-live-045612845.html" target="_blank" rel="noopener">e27, on the crowdfunding campaign, March 2016</a></li>
@@ -285,8 +301,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Crama, Lim, Kulzer Sacilotto and Dula, “Neeuro: Revolutionising Health Tech Through Open Innovation”, Singapore Management University, 2021. It is my source for the founders’ story, the order of the licence, the changes of market and the choice of wellness over medicine. The four promises, the three questions for partners, the plan, the sums and all four illustrations are mine. No text, tables or exhibits from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../nipo/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/nipo.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-nipo">
+                            </div>
+                            <span class="case-year">2021</span>
+                            <p class="case-sector">Materials</p>
+                            <h3 class="case-name">Nipo</h3>
+                            <p class="case-q">When to stop looking</p>
+                            <p class="case-after">Inspired by the Skyrise Greenery stamps, 2021</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../dropbox/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/dropbox.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-dropbox">
+                            </div>
+                            <span class="case-year">2020</span>
+                            <p class="case-sector">Technology</p>
+                            <h3 class="case-name">Dropbox</h3>
+                            <p class="case-q">Many users, few customers</p>
+                            <p class="case-after">Inspired by the Innovation stamps, 2020</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -300,6 +346,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/neeuro" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

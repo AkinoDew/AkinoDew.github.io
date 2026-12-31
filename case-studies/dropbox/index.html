@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #e6edf7; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,32 +47,48 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#1c5cb8;--case-deep:#133f7d;--red:#1c5cb8;--red-light:#99b6df;--paper:#f7f9fd;--cream:#e6edf7;--rule:#bfd1eb;--rule-light:#d2def1;--ink:#141f31;--text:#212631;--muted:#545e6e;--espresso:#122747;--hero:#1c5cb8;--hero-deep:#133f7d;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:48">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Technology</p>
                         <h1>Dropbox: 600 million users, 15 million customers</h1>
                         <p class="paper-meta">Dropbox, San Francisco · Decision date: November 2020</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/dropbox.webp" width="792" height="590" alt="" style="view-transition-name:stamp-dropbox"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>Dropbox should keep investing abroad, but in getting paid and being trusted there, because its users had already arrived without help. It should not choose between individuals and businesses, because one becomes the other. It should send salespeople only to companies where many people already use it, and leave the fight over cheap storage to Google and Microsoft.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The surge</a> <a href="#q2">2. The customer</a> <a href="#q3">3. The border</a> <a href="#q4">4. The bundle</a> <a href="#q5">5. The office</a> <a href="#q6">6. The money</a> <a href="#q7">7. The proof</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What happened next</a></li>
+                            <li><a href="#part-6">The strongest case against this verdict</a></li>
+                            <li><a href="#part-7">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-                    <h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The surge</a> <a href="#q2">2. The customer</a> <a href="#q3">3. The border</a> <a href="#q4">4. The bundle</a> <a href="#q5">5. The office</a> <a href="#q6">6. The money</a> <a href="#q7">7. The proof</a></nav>
+
+                    <h2 id="part-1">1. The decision</h2>
                     <p>Dropbox keeps your files in one place and opens them on any device. It began in 2007, spread by word of mouth, and by 2020 had users in most of the world. The basic version is free. A small share of people pay for more space and more features, and those people are the business.</p>
                     <p>Then the pandemic sent offices and schools home, and working online became ordinary. It looked like the moment Dropbox had been built for. Yet the names people learned that year were Zoom and Teams. In October 2020 Dropbox also told its own staff that they would mostly work from home for good, which raised a question about the offices it had opened abroad.</p>
                     <p>So the decision is this: with a limited amount of money, should Dropbox keep expanding abroad, should it turn from individuals to businesses, and how should it hold its ground against two much larger rivals?</p>
                     
-                    <h2>2. What was known then</h2>
+                    <h2 id="part-2">2. What was known then</h2>
                     <p>These facts were public by the middle of November 2020.</p>
                     <table class="table">
                     <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -90,7 +106,7 @@
                     </table>
                     <p>Two useful numbers were missing. Dropbox did not say how many customers left each year, and it did not publish recent user numbers by country. Both matter below, and I say where I had to work around them.</p>
                     
-                    <h2>3. Real limits and old habits</h2>
+                    <h2 id="part-3">3. Real limits and old habits</h2>
                     <ul>
                     <li><strong>Real: storage is the same everywhere.</strong> A file kept by Google is as safe and as easy to find as one kept by Dropbox. Most people cannot tell the difference, so few will pay extra for it.</li>
                     <li><strong>Real: the rivals do not need to profit from storage.</strong> It helps them sell something else.</li>
@@ -101,7 +117,7 @@
                     <li><strong>Habit: thinking that going abroad means opening an office.</strong> The users had crossed the border long before the company did.</li>
                     </ul>
                     
-                    <h2>4. Seven questions, answered</h2>
+                    <h2 id="part-4">4. Seven questions, answered</h2>
                     <p>The case closes with several questions about growth, rivals and remote work. I have put them in my own words as questions 2 to 6, and added the first and the last.</p>
                     
                     <h3 id="q1">Question 1. When the whole world suddenly needs what you sell, does it need it from you?</h3>
@@ -226,7 +242,7 @@
                     <p><strong>When to stop.</strong> If the three chosen countries do no better than the others, stop spending on local versions, and offer a cheaper plan instead. If visited companies buy no more than unvisited ones, close the sales trial. If people in the chosen trade leave as often as before, the “neutral place” idea is only a nice story, and Dropbox should look for another.</p>
                     <p>Six countries is a small number, and countries differ in many ways. The test can expose a bad idea. It cannot prove a good one for the whole world.</p>
                     
-                    <h2>5. What happened next</h2>
+                    <h2 id="part-5">5. What happened next</h2>
                     <p>Leaving the offices was expensive. In the last quarter of 2020 Dropbox wrote off <a href="https://sec.gov/Archives/edgar/data/1467623/000146762321000007/q42020er-exhibit991.htm" target="_blank" rel="noopener">$398.2 million</a> on leases as it moved to remote work, which turned the year into a loss of $256.3 million. More followed: $31.3 million in 2021 and $175.2 million in <a href="https://www.sec.gov/Archives/edgar/data/1467623/000146762323000006/q42022er-exhibit991.htm" target="_blank" rel="noopener">2022</a>. That is about $605 million over three years.</p>
                     <p>Growth lasted two more years and then faded.</p>
                     <figure class="case-figure">
@@ -240,7 +256,7 @@
                     <p>Profit is the brighter side. The company ran at a loss in 2019. In 2025 it kept <a href="https://www.businesswire.com/news/home/20260219141837/en" target="_blank" rel="noopener">27 cents</a> of every dollar of revenue as operating profit. Some of that came from job cuts, including a fifth of the staff in <a href="https://blog.dropbox.com/topics/company/an-update-from-drew" target="_blank" rel="noopener">October 2024</a>. It also built Dash, a tool that searches across more than 30 workplace apps, which is close to the last row of the table in question 4. In May 2026 Drew Houston, a founder, began handing over the job of chief executive to <a href="https://thenextweb.com/news/dropbox-ceo-drew-houston-steps-down-ashraf-alkarmi" target="_blank" rel="noopener">Ashraf Alkarmi</a> after 19 years.</p>
                     <p>None of this shows that one decision in 2020 caused what followed. Prices, rivals, purchases and the end of the pandemic all played a part.</p>
                     
-                    <h2>6. The strongest case against this verdict</h2>
+                    <h2 id="part-6">6. The strongest case against this verdict</h2>
                     <p>The best objection is that Dropbox more or less did what I recommend, and it stopped growing. It kept its self-service model, avoided a large sales force and looked after its profit. Five years later it had lost customers over a full year. On this view, steady was only a polite word for shrinking.</p>
                     <p>Box makes the objection sharper. It kept its sales force and stayed with businesses. Over roughly the same six years its revenue grew about 69%, to <a href="https://www.businesswire.com/news/home/20260302442342/en/Box-Reports-Fourth-Quarter-and-Fiscal-2026-Financial-Results" target="_blank" rel="noopener">$1.18 billion</a>, against about 52% at Dropbox. In its latest year Box was growing at 8%, while Dropbox was shrinking by 1%.</p>
                     <p>I take this seriously, and it has changed how I would put the verdict. As a plan for making money, it holds: Dropbox added more revenue in dollars over those years, about $860 million against $481 million, and kept 27 cents of each dollar as operating profit against 7 at Box. As a plan for growth, it is weaker than I would like. Letting people buy alone works until most of those who will do so have done it. The trial with salespeople in question 7 matters more than its fourth place suggests, and it should start early.</p>
@@ -248,7 +264,7 @@
                     <p>Three pieces of evidence would change my mind: figures by country showing that payment, language and trust make no difference once income is allowed for, a trial in which visited companies bought far more than unvisited ones, or proof that individual users had stopped bringing Dropbox to work.</p>
                     <p><strong>The lesson:</strong> being used is not the same as being chosen, and being chosen is not the same as being paid. Before looking for more users, find out why the ones you have are not customers.</p>
                     
-                    <h2>Sources</h2>
+                    <h2 id="part-7">Sources</h2>
                     <ul class="case-sources">
                     <li><a href="https://www.sec.gov/Archives/edgar/data/1467623/000146762320000011/a12311910-k.htm" target="_blank" rel="noopener">Dropbox, annual report for 2019, February 2020</a></li>
                     <li><a href="https://www.sec.gov/Archives/edgar/data/1467623/000146762319000005/a12311810-k.htm" target="_blank" rel="noopener">Dropbox, annual report for 2018, February 2019</a></li>
@@ -280,8 +296,38 @@
                     </ul>
                     <p class="case-sources">Background reading: Shaheer, Woo, Stallkamp, Li and Chen, “Dropbox: A Digital Firm’s Journey Abroad”, Ivey Publishing, 2021. It set the decision and raised the questions that I have reworded here. The figures on this page come from the public sources above. The sums, the sales rule, the order of spending, the plan and all four illustrations are mine. No text, tables or exhibits from the case are reproduced here.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../medfirstindia/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/medfirstindia.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-medfirstindia">
+                            </div>
+                            <span class="case-year">2018</span>
+                            <p class="case-sector">Medical supplies</p>
+                            <h3 class="case-name">MedfirstIndia</h3>
+                            <p class="case-q">Would the data have saved it?</p>
+                            <p class="case-after">Inspired by the Safdarjung Hospital stamps, 2018</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../webtoon/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/webtoon.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-webtoon">
+                            </div>
+                            <span class="case-year">2022</span>
+                            <p class="case-sector">Comics</p>
+                            <h3 class="case-name">WEBTOON</h3>
+                            <p class="case-q">Win the reader before the screen</p>
+                            <p class="case-after">Inspired by the Chaekado bookshelf stamps, 2022</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -295,6 +341,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/dropbox" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

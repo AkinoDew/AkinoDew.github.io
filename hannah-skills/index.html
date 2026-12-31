@@ -17,7 +17,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../style.css?v=19">
-    <link rel="stylesheet" href="../sections.css?v=10">
+    <link rel="stylesheet" href="../sections.css?v=16">
 </head>
 
 <body id="top">
@@ -46,7 +46,6 @@
 
         <div class="page-top">
             <div class="container">
-                <p class="kicker">Open source skills for Claude Code</p>
                 <h1 class="sr-only" aria-label="Hannah Skills">HannaH $kill$</h1>
                 <!-- The banner carries the name, so the heading above is for screen readers and search only -->
                 <div class="hannah-banner">
@@ -55,38 +54,48 @@
                         <img src="../assets/hannah-skills.gif" width="1500" height="480" alt="HannaH $kill$. Small skills. Deep thinking. Real work. A white kitten walks along the name after a red butterfly.">
                     </picture>
                 </div>
-                <p class="page-intro">A growing collection of AI agent skills for engineering, research, strategy, and disciplined problem-solving.</p>
+                <p class="page-intro hannah-line">A growing collection of AI agent skills for engineering, research, strategy, and disciplined problem-solving.</p>
             </div>
         </div>
 
         <div class="container page-body">
-                <div class="rules">
-                    <article>
-                        <p class="rule-num">1</p>
-                        <h3>Collect</h3>
+                <ol class="flow">
+                    <li>
+                        <svg class="flow-path" viewBox="0 0 900 48" preserveAspectRatio="none" aria-hidden="true"><path d="M150 24 C250 -8 340 56 450 24 S650 -8 750 24 S840 34 866 14"/></svg>
+                        <span class="flow-num" aria-hidden="true">1</span>
+                        <h2>Collect</h2>
                         <p>Start from an open source skill, with its author credited and its licence kept.</p>
-                    </article>
-                    <article>
-                        <p class="rule-num">2</p>
-                        <h3>Find the gaps</h3>
+                    </li>
+                    <li>
+                        <span class="flow-num" aria-hidden="true">2</span>
+                        <h2>Find the gaps</h2>
                         <p>Use it on real work and write down where it falls short.</p>
-                    </article>
-                    <article>
-                        <p class="rule-num">3</p>
-                        <h3>Close them</h3>
+                    </li>
+                    <li>
+                        <svg class="flow-fly" viewBox="0 0 40 28" aria-hidden="true"><path d="M20 15C17 6 9 0 2 1c-3 1-1 8 3 11 3 3 8 4 14 4zM20 15C23 6 31 0 38 1c3 1 1 8-3 11-3 3-8 4-14 4zM19 16c-6 0-11 2-11 6 0 5 8 6 11-4zM21 16c6 0 11 2 11 6 0 5-8 6-11-4z"/></svg>
+                        <span class="flow-num" aria-hidden="true">3</span>
+                        <h2>Close them</h2>
                         <p>Fix one gap at a time, and share the improved skill as open source.</p>
-                    </article>
-                </div>
+                    </li>
+                </ol>
 
-                <section class="section" aria-labelledby="collection">
-                    <p class="kicker" id="collection">The collection</p>
-                    <!-- When the first skill is ready, replace this box with a list like the one in research/index.html -->
-                    <div class="skills-empty">
-                        <h3>The first skill is being chosen</h3>
-                        <p>Each entry will show where the skill came from, the gaps I found, what I changed, and where to get it.</p>
-                        <p class="skills-note">This is an independent project. It is not made or endorsed by Anthropic, the company behind Claude Code.</p>
+                <!-- When the first skill is ready, fill in the card: one <dd> per line. For more skills, repeat the whole <dl> -->
+                <section class="collection" aria-labelledby="collection">
+                    <div class="collection-text">
+                        <p class="kicker">Open source skills for Claude Code</p>
+                        <h2 id="collection">The first skill is being chosen</h2>
+                        <p>Every skill gets a card like this one, so you can see what changed and why. Know a skill that falls short?</p>
+                        <a class="btn btn-dark" href="../#contact">Suggest a skill</a>
                     </div>
+                    <dl class="skill-card">
+                        <div><dt>Skill</dt><dd>Being chosen</dd></div>
+                        <div><dt>Came from</dt><dd></dd></div>
+                        <div><dt>Gaps I found</dt><dd></dd></div>
+                        <div><dt>What I changed</dt><dd></dd></div>
+                        <div><dt>Where to get it</dt><dd></dd></div>
+                    </dl>
                 </section>
+                <p class="skills-note">This is an independent project. It is not made or endorsed by Anthropic, the company behind Claude Code.</p>
         </div>
 
     </main>

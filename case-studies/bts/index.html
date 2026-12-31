@@ -14,13 +14,13 @@
 
     <link rel="stylesheet" href="../../style.css?v=19">
     <link rel="stylesheet" href="../case.css?v=4">
+    <link rel="stylesheet" href="../../sections.css?v=16">
+    <style>@view-transition { navigation: auto; } .footer { margin-top: 0; border-top: 0; background: #e4f0f1; }</style>
     <style>
         .analysis-body h3 { max-width: none; text-wrap: wrap; margin: 1.6rem 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
         .analysis-body .table + p, .analysis-body .table + h3 { margin-top: 1.1rem; }
-        .case-contents { margin: 1.1rem 0 0; font-family: var(--sans); font-size: 0.85rem; line-height: 1.9; color: var(--muted); }
         .on-phone { display: none; }
         @media (max-width: 720px) { .on-phone { display: inline; } }
-        .case-contents a { margin-right: 1.1rem; white-space: nowrap; }
     </style>
 </head>
 
@@ -47,31 +47,48 @@
 
     <main id="main">
 
-        <article class="analysis">
-            <div class="container">
-                <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All case studies</a>
-
-                <header class="analysis-head">
-                    <div>
+        <article class="analysis case-page no-film" style="--case:#0b7681;--case-deep:#085058;--red:#0b7681;--red-light:#91c1c7;--paper:#f6fafb;--cream:#e4f0f1;--rule:#bbd9dc;--rule-light:#cee4e6;--ink:#102426;--text:#1f292a;--muted:#516365;--espresso:#0c3034;--hero:#0b7681;--hero-deep:#085058;--on-hero:#fffaf0;--on-kick:#ffe8c7;--letters:43">
+            <div class="case-hero">
+                <div class="container">
+                    <div class="case-hero-text">
+                        <a class="analysis-back" href="../../case-studies/"><span aria-hidden="true">←</span> All stamps</a>
                         <p class="kicker">Case study · Music</p>
                         <h1>BTS and K-pop: fund the stage, not the star</h1>
                         <p class="paper-meta">The Korean Wave, South Korea · Decision date: November 2021</p>
                     </div>
-                </header>
+                    <div class="case-hero-stamp"><img src="../../assets/stamps/bts.webp" width="792" height="590" alt="" style="view-transition-name:stamp-bts"></div>
+                </div>
+            </div>
 
+            <div class="container">
                 <div class="analysis-verdict">
                     <p class="label">In one line</p>
                     <p>BTS were worth a great deal to their company and, counted properly, about 0.07% to their country’s economy. The government did not make them and could not have chosen them. It should have paid for what lets an unknown group appear, which means translation, fair contracts, early money and honest numbers, and left the famous to pay for their own promotion.</p>
                 </div>
 
-                <nav class="case-contents" aria-label="Seven questions">Seven questions: <a href="#q1">1. The credit</a> <a href="#q2">2. The system</a> <a href="#q3">3. The fans</a> <a href="#q4">4. The trillions</a> <a href="#q5">5. The growth</a> <a href="#q6">6. The power</a> <a href="#q7">7. The method</a></nav>
+                <div class="case-columns">
+                    <nav class="case-contents" aria-label="In this case">
+                        <p class="label">In this case</p>
+                        <ol>
+                            <li><a href="#part-1">The decision</a></li>
+                            <li><a href="#part-2">What was known then</a></li>
+                            <li><a href="#part-3">Real limits and old habits</a></li>
+                            <li><a href="#part-4">Seven questions, answered</a></li>
+                            <li><a href="#part-5">What I would have done</a></li>
+                            <li><a href="#part-6">What happened next</a></li>
+                            <li><a href="#part-7">The strongest case against this verdict</a></li>
+                            <li><a href="#part-8">Sources</a></li>
+                        </ol>
+                    </nav>
 
                 <div class="prose analysis-body">
-<h2>1. The decision</h2>
+<nav class="case-questions" aria-label="Seven questions"><span class="label">Seven questions</span> <a href="#q1">1. The credit</a> <a href="#q2">2. The system</a> <a href="#q3">3. The fans</a> <a href="#q4">4. The trillions</a> <a href="#q5">5. The growth</a> <a href="#q6">6. The power</a> <a href="#q7">7. The method</a></nav>
+
+<h2 id="part-1">1. The decision</h2>
 <p>In 2021 BTS were the most famous band in the world. Seven young men from South Korea had reached number one in America, first in Korean and then in English. Behind them stood an industry that turns teenagers into performers, a very organised crowd of fans, and a government that had been talking about culture as an export since the 1990s. Koreans call the whole thing Hallyu, the Korean Wave.</p>
 <p>Governments like a success they can stand next to. By the autumn the culture ministry had asked for more money to promote the wave, and studies were in circulation that valued one band in trillions of won. The band, meanwhile, had a known problem. Its members were approaching the age at which Korean men must join the army.</p>
 <p>So the decision is this: in November 2021, if Korea’s government wants the wave to last, what should it pay for, and what should it leave to the companies? Before answering, I need to know how much the wave was really worth, and who made it.</p>
-<h2>2. What was known then</h2>
+<h2 id="part-2">2. What was known then</h2>
 <p>These facts were public by November 2021.</p>
 <table class="table">
 <thead><tr><th scope="col">Fact</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
@@ -87,9 +104,9 @@
 </tbody>
 </table>
 <p>Two things in this table surprised me. The Korean Wave is known for its singers, but two thirds of the money came from video games. And the budget row shows a government prepared to pay over four times as much for one festival as for training the people who translate and sell the work.</p>
-<h2>3. Real limits and old habits</h2>
+<h2 id="part-3">3. Real limits and old habits</h2>
 <ul><li><strong>Real: seven people have only so many days.</strong> A song can be sold to millions at no extra cost. A concert cannot.</li><li><strong>Real: conscription.</strong> It applies to nearly all healthy men, and the law can move the date but had not removed it.</li><li><strong>Real: another country can close the door.</strong> China did so after 2016, over a missile system that had nothing to do with music.</li><li><strong>Real: taste cannot be ordered.</strong> Nobody knows which group will be loved, including the people who train them.</li><li><strong>Habit: putting a price on a band.</strong> The figures are quoted often. The way they are built is hardly ever explained.</li><li><strong>Habit: standing beside the winner.</strong> It is good for a photograph. By then the winner no longer needs help.</li><li><strong>Habit: saying “K-pop” when we mean “Korean culture”.</strong> They are different sizes, and different problems.</li></ul>
-<h2>4. Seven questions, answered</h2>
+<h2 id="part-4">4. Seven questions, answered</h2>
 <p>The case gives no list of questions at the end, but it asks several along the way. I have reframed those as questions 1, 4, 5 and 6. Questions 2, 3 and 7 are my own.</p>
 <h3 id="q1">Question 1. When a success was both helped and unforeseen, how much of it may the helper claim?</h3>
 <p><strong>The government can claim the conditions. It cannot claim the band. Those are different things, and only the first can be repeated on purpose.</strong></p>
@@ -154,7 +171,7 @@
 <figure class="case-figure">
 <p class="exhibit-label">BTS, estimate for 2014 to 2023, trillion won</p>
 <p class="case-figure-title">The headline counted the same income twice</p>
-<svg viewBox="0 0 500 266" role="img" aria-label="Two bars. As announced, 41.9 trillion won of production and 14.3 trillion won of value added are placed end to end to make 56.2. As it is, the 14.3 trillion sits inside the 41.9 trillion, leaving 27.6."><text x="0.0" y="20.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">As announced: two amounts added</text><path d="M1.0 32.0h371.3v52.0h-371.3z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><path d="M372.3 32.0h126.7v52.0h-126.7z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="186.6" y="65.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--ink)">41.9</text><text x="442.8" y="65.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--paper)">14.3</text><text x="499.0" y="106.0" text-anchor="end" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">= 56.2 trillion won</text><text x="0.0" y="150.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">As it is: one amount inside the other</text><path d="M1.0 162.0h371.3v52.0h-371.3z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><path d="M245.6 162.0h126.7v52.0h-126.7z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="123.3" y="195.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--ink)">27.6</text><text x="381.3" y="195.0" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--muted)">= 41.9</text><text x="308.9" y="195.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--paper)">14.3</text><text x="0.0" y="238.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">Red is new income in Korea. The rest is mostly</text><text x="0.0" y="259.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">the same money, counted again as it moves on.</text></svg>
+<svg viewBox="0 0 500 266" role="img" aria-label="Two bars. As announced, 41.9 trillion won of production and 14.3 trillion won of value added are placed end to end to make 56.2. As it is, the 14.3 trillion sits inside the 41.9 trillion, leaving 27.6."><text x="0.0" y="20.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">As announced: two amounts added</text><path d="M1.0 32.0h371.3v52.0h-371.3z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><path d="M372.3 32.0h126.7v52.0h-126.7z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="186.6" y="65.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--ink)">41.9</text><text x="442.8" y="65.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--paper)">14.3</text><text x="499.0" y="106.0" text-anchor="end" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">= 56.2 trillion won</text><text x="0.0" y="150.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:600;fill:var(--ink)">As it is: one amount inside the other</text><path d="M1.0 162.0h371.3v52.0h-371.3z" style="stroke:var(--ink);stroke-width:1.2;fill:var(--paper)"/><path d="M245.6 162.0h126.7v52.0h-126.7z" style="stroke:var(--red);stroke-width:1.2;fill:var(--red)"/><text x="123.3" y="195.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--ink)">27.6</text><text x="381.3" y="195.0" text-anchor="start" style="font-family:var(--serif);stroke:none;font-size:18px;font-weight:600;fill:var(--muted)">= 41.9</text><text x="308.9" y="195.0" text-anchor="middle" style="font-family:var(--serif);stroke:none;font-size:20px;font-weight:600;fill:var(--paper)">14.3</text><text x="0.0" y="238.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">Teal is new income in Korea. The rest is mostly</text><text x="0.0" y="259.0" text-anchor="start" style="font-family:var(--sans);stroke:none;font-size:16px;font-weight:500;fill:var(--muted)">the same money, counted again as it moves on.</text></svg>
 <figcaption>Bar lengths are true to the numbers, which come from the Hyundai Research Institute, as reported by <a href="https://www.soompi.com/article/1279967wpp/btss-10-year-economic-impact-korea-expected-reach-56-trillion-won" target="_blank" rel="noopener">Soompi</a>. The second bar is my reading of them.</figcaption>
 </figure>
 <p>The culture ministry did the same in 2020 for the song “Dynamite”. Its 1.7 trillion won is 1.23 trillion of production plus 0.48 trillion of value added (<a href="https://www.koreatimes.co.kr/entertainment/k-pop/20200907/bts-billboard-win-to-create-economic-effect-worth-w1700000000000-report" target="_blank" rel="noopener">The Korea Times</a>). The useful number is the second one.</p>
@@ -238,7 +255,7 @@
 </table>
 <p>Go back to the study in question 4. Much of the value it found came through tourists and consumer goods, the rows in the middle of this table. Those are the rows that do not travel. A Korean company can prosper from a group that adds very little to Korea.</p>
 <p>I do not think this is a reason to stop it. Hyundai builds cars in Alabama, and Korea is not poorer for it. But the interests of the company and of the country, which had been the same while the only product was made in Seoul, had started to come apart. In 2021 public policy still treated them as one. This is the strongest reason I know for the state to stop paying for promotion. HYBE can afford its own.</p>
-<h2>5. What I would have done</h2>
+<h2 id="part-5">5. What I would have done</h2>
 <p>Starting in November 2021, for the culture ministry, inside the budget it already had. The thresholds are my choices, and others could defend different ones.</p>
 <table class="table">
 <thead><tr><th scope="col">When</th><th scope="col">What to do</th><th scope="col">Why</th><th scope="col">How to know it works</th></tr></thead>
@@ -253,7 +270,7 @@
 </table>
 <p>I would not build a Korean rival to Netflix with public money, though it was being proposed. A platform needs viewers in many countries before it is worth anything, and the state has no advantage in finding them. I would rather help Korean makers keep more of their rights when they sell to the platforms that exist.</p>
 <p><strong>When to stop.</strong> If by the end of 2024 fewer than one in fifty of the supported acts has earned any real income abroad, close the grants and keep only the translation, the contract rules and the honest numbers. Those three are worth having even if no star ever appears.</p>
-<h2>6. What happened next</h2>
+<h2 id="part-6">6. What happened next</h2>
 <p>The dates in question 6 arrived. In June 2022 BTS said they would pause as a group, and HYBE’s shares fell by <a href="https://fortune.com/2022/06/15/hybe-shares-bts-hiatus-announcement-solo/" target="_blank" rel="noopener">25% in a day</a>. The first member joined the army in December 2022 and the last four a year later. All were back by <a href="https://www.koreaherald.com/article/10696210" target="_blank" rel="noopener">June 2025</a>, and a new album, Arirang, followed in March 2026.</p>
 <p>This gave the world an experiment nobody would have dared to design. Take away the most famous band and see what is left.</p>
 <figure class="case-figure">
@@ -273,7 +290,7 @@
 <p>The Los Angeles group exists. It is called KATSEYE, and in 2026 it reached <a href="https://en.wikipedia.org/wiki/Katseye" target="_blank" rel="noopener">number one on the American album chart</a>. One of its members is from South Korea. The method travels.</p>
 <p>The warning about trainees also came true. The number at Korean agencies fell from 1,895 in 2020 to 1,170 in 2022, a drop of 38%, and <a href="https://www.koreatimes.co.kr/entertainment/k-pop/20251201/why-teen-k-pop-trainee-numbers-are-dropping-despite-greater-investment" target="_blank" rel="noopener">about a third</a> of those who joined later chose to leave.</p>
 <p>None of this proves that my plan would have done better. It was never tried.</p>
-<h2>7. The strongest case against this verdict</h2>
+<h2 id="part-7">7. The strongest case against this verdict</h2>
 <p>The best objection comes from the chart above. If one band can bring back a whole company’s profit in six months, then stars are what matter, and “fund the stage” is advice from someone who has not looked at the accounts. On this view the state should have protected its one great asset, given BTS an exemption from service, and argued about principle later.</p>
 <p>The second objection is that I have judged a matter of standing by its money. No budget line captures what it means for a small country to be heard. A 0.07% share of the economy may be the least interesting thing about BTS, and a government is allowed to value the rest.</p>
 <p>I accept more of the first than I would like. Stars earn the profit. But the profit belongs to the company, which therefore has every reason to look after them without help. The state’s question is a different one: what would not happen unless we paid for it? BTS in 2021 did not need a ministry. A group that nobody had heard of might have. On exemption, a rule for one band would have been hard to explain to every other young man in the country, and their absence cost the country less than was feared.</p>
@@ -281,7 +298,7 @@
 <p>I should also admit that I knew how it turned out before I wrote this. One figure in question 4, and the growth sums that use it, come from a study published in 2024, though it describes 2018. The verdict would stand without them.</p>
 <p>Three things would change my mind: a study that compared visits and exports with a fair estimate of what would have happened without the band, evidence that small companies given early help do no better than those refused it, or a second case of a star whose absence shrank the country’s exports and not only the company’s profit.</p>
 <p><strong>The lesson:</strong> a star is what success looks like from the outside. The thing worth paying for is whatever would let the next one be a surprise.</p>
-<h2>Sources</h2>
+<h2 id="part-8">Sources</h2>
 <ul class="case-sources">
 <li><a href="https://www.soompi.com/article/1279967wpp/btss-10-year-economic-impact-korea-expected-reach-56-trillion-won" target="_blank" rel="noopener">Soompi, on the Hyundai Research Institute study of BTS, December 2018</a></li>
 <li><a href="https://view.asiae.co.kr/en/article/2020051911074633565" target="_blank" rel="noopener">Asia Business Daily, on the content industry in 2018, May 2020</a></li>
@@ -327,8 +344,38 @@
 </ul>
 <p class="case-sources">Background reading: Tulsi Jayakumar, “BTS, K-pop, and Hallyu: Creating Waves Softly”, Ivey Publishing, 2021. It is my source for the outline of the history and for the questions I have reframed. The added questions, the sums, the plan and all four illustrations are mine. No text, tables or figures from the case are reproduced here, and figures found only in the case are left out.</p>
                 </div>
+                </div>
 
-                <a class="analysis-back analysis-back-end" href="../../case-studies/"><span aria-hidden="true">←</span> Back to all case studies</a>
+                <section class="case-next" aria-labelledby="next-stamps">
+                    <h2 id="next-stamps">Next stamps</h2>
+                    <ul class="cases">
+                        <li>
+                        <a class="case" href="../mabe/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/mabe.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-mabe">
+                            </div>
+                            <span class="case-year">2012</span>
+                            <p class="case-sector">Appliances</p>
+                            <h3 class="case-name">Mabe</h3>
+                            <p class="case-q">Lessons that stopped at the border</p>
+                            <p class="case-after">Inspired by the Traditional Cooking stamps, 2012</p>
+                        </a>
+                    </li>
+                        <li>
+                        <a class="case" href="../hisense/">
+                            <div class="case-pic">
+                                <img src="../../assets/stamps/hisense.webp" width="792" height="590" alt="" loading="lazy" style="view-transition-name:stamp-hisense">
+                            </div>
+                            <span class="case-year">2026</span>
+                            <p class="case-sector">Televisions</p>
+                            <h3 class="case-name">Hisense</h3>
+                            <p class="case-q">Earn the price before the volume</p>
+                            <p class="case-after">Inspired by the Year of the Horse stamps, 2026</p>
+                        </a>
+                    </li>
+                    </ul>
+                    <a class="btn btn-dark" href="../../case-studies/">See all stamps</a>
+                </section>
             </div>
         </article>
 
@@ -342,6 +389,7 @@
     </footer>
     <!-- Own view counter: every open of this page counts (counter named after the page address) -->
     <script src="/count.js"></script>
+    <script>document.querySelectorAll("video[data-play-path]").forEach(function (v) { v.addEventListener("play", function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: v.getAttribute("data-play-path"), title: v.getAttribute("aria-label") + " play", event: true }); }, { once: true }); });</script>
     <!-- Visit dates and times (GoatCounter, the same counter as the homepage) -->
     <script>window.goatcounter = { path: "/case-studies/bts" };</script>
     <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
