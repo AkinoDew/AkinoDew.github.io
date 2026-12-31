@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="tdm-reservation" content="1">
+    <meta name="copyright" content="© 2026 AkinoDew. All rights reserved.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Projects | AkinoDew</title>
@@ -11,13 +13,13 @@
         content="Playable data and models by AkinoDew: an AI learning roadmap, an economic atlas of Malaysia, a coffee strategy simulation, a smart-retail dashboard and a Transformer built from scratch."
     >
 
-    <link rel="icon" type="image/png" href="../assets/akinodew-bubble-icon.png">
+    <link rel="icon" type="image/png" href="../assets/akinodew-seal-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../style.css?v=19">
-    <link rel="stylesheet" href="../sections.css?v=16">
+    <link rel="stylesheet" href="../sections.css?v=24">
 </head>
 
 <body id="top">
@@ -28,7 +30,7 @@
     <header class="masthead">
         <div class="container masthead-inner">
             <a href="../" class="brand" aria-label="AkinoDew, home">
-                <img class="brand-seal" src="../assets/akinodew-bubble-logo.png" width="276" height="276" alt="" aria-hidden="true">
+                <img class="brand-seal" src="../assets/akinodew-seal-logo.png" width="208" height="208" alt="" aria-hidden="true"><script>(function(i){try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("seal")){sessionStorage.setItem("seal","1");i.src=i.src.replace(".png",".gif")}}catch(e){}})(document.querySelector(".brand-seal"))</script>
             </a>
 
             <nav class="nav" aria-label="Main">
@@ -57,9 +59,9 @@
                     <article class="project project-row">
                         <div class="project-media" style="background:#fff;box-shadow:0 0 0 1px #dcdcdc">
                             <!-- White side bars match the logo cover; they turn dark once the logo scene ends -->
-                            <video
-                                src="hackertube/hackertube-trailer.mp4?v=4"
-                                poster="hackertube/hackertube-trailer-poster.jpg?v=4"
+                            <video data-seconds="90" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"
+                                src="hackertube/hackertube-trailer.mp4?v=5"
+                                poster="hackertube/hackertube-trailer-poster.jpg?v=5"
                                 width="1920" height="1080"
                                 style="display:block;width:100%;max-width:100%;height:auto;background:#fff"
                                 ontimeupdate="this.style.background=this.currentTime&gt;3?'#0b151d':'#fff'"
@@ -68,12 +70,13 @@
                                 data-play-path="hackertube/trailer-play"
                                 data-count-key="hackertube-trailer-plays">
                             </video>
+                            <p class="video-note">© 2026 AkinoDew. All rights reserved.</p>
                         </div>
 
                         <div class="project-body">
                         <h3 class="paper-title">HackerTube.AI</h3>
                         <p class="paper-meta">AI learning roadmap</p>
-                        <p class="project-hook">7,800 AI videos. Which one do you watch first?</p>
+                        <p class="project-hook"><span>7,800 AI videos.</span> <span>Which one to watch?</span></p>
                         <p class="project-more">Five 30&#8209;day courses answer that day by day, from zero to AI agents, with 61 projects to build.</p>
 
                         <div class="actions">
@@ -86,9 +89,9 @@
 
                     <article class="project project-row">
                         <div class="project-media">
-                            <video
-                                src="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer.mp4"
-                                poster="https://dewpoint-analytics.github.io/hexlah/media/hexlah-trailer-poster.jpg"
+                            <video data-seconds="84" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"
+                                src="hexlah/hexlah-trailer.mp4?v=2"
+                                poster="hexlah/hexlah-trailer-poster.jpg?v=2"
                                 width="1920" height="1080"
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
@@ -96,12 +99,13 @@
                                 data-play-path="hexlah/trailer-play"
                                 data-count-key="hexlah-trailer-plays">
                             </video>
+                            <p class="video-note">© 2026 AkinoDew. All rights reserved.</p>
                         </div>
 
                         <div class="project-body">
                         <h3 class="paper-title">Hexlah</h3>
                         <p class="paper-meta">Economic atlas of Malaysia</p>
-                        <p class="project-hook">Per person, Bintulu out&#8209;earns Kuala Lumpur three to one.</p>
+                        <p class="project-hook">Per person, Bintulu out&#8209;earns KL 3:1.</p>
                         <p class="project-more">See why on a strategy map of Malaysia: 1,284 hexes and 41 data lenses, built on official statistics.</p>
 
                         <div class="actions">
@@ -114,16 +118,16 @@
                     <article class="project project-row">
                         <a class="project-media" href="https://dewpoint-analytics.github.io/coffee-strategy-app/" target="_blank" rel="noopener">
                             <img
-                                src="../assets/coffee-strategy-card.jpg"
+                                src="../assets/coffee-strategy-card-tall.jpg"
                                 alt="What 15 runs taught me: pricing, staffing and expansion tested in Coffee Shop Inc., beside a latte in a green ribbed mug"
-                                width="1774" height="887" loading="lazy"
+                                width="1774" height="998" loading="lazy"
                                 style="display:block;width:100%;max-width:100%;height:auto">
                         </a>
 
                         <div class="project-body">
                         <h3 class="paper-title">Coffee Strategy App</h3>
                         <p class="paper-meta">Business strategy simulation</p>
-                        <p class="project-hook">I hired one extra person. It cost me $122,794 in profit.</p>
+                        <p class="project-hook"><span>I hired one extra person.</span> <span>It cost me $122,794 in profit.</span></p>
                         <p class="project-more">I ran one simulated coffee business 15 times to find which decisions really pay.</p>
 
                         <div class="actions">
@@ -135,9 +139,9 @@
 
                     <article class="project project-row">
                         <div class="project-media">
-                            <video
-                                src="https://dewpoint-analytics.github.io/myrasa2/media/myrasa2-trailer.mp4"
-                                poster="https://dewpoint-analytics.github.io/myrasa2/media/myrasa2-trailer-poster.jpg"
+                            <video data-seconds="55" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"
+                                src="myrasa2/myrasa2-trailer.mp4?v=2"
+                                poster="myrasa2/myrasa2-trailer-poster.jpg?v=2"
                                 width="1920" height="1080"
                                 style="display:block;width:100%;max-width:100%;height:auto"
                                 controls playsinline preload="none"
@@ -146,12 +150,13 @@
                                 data-play-path="myrasa2/trailer-play"
                                 data-count-key="myrasa2-trailer-plays">
                             </video>
+                            <p class="video-note">© 2026 AkinoDew. All rights reserved.</p>
                         </div>
 
                         <div class="project-body">
                         <h3 class="paper-title">MyRasa2: Fix, Then Scale</h3>
                         <p class="paper-meta">Smart-retail scale-up case</p>
-                        <p class="project-hook">Queues 43% shorter. Sales only 1.5% higher.</p>
+                        <p class="project-hook"><span>Queues 43% shorter.</span> <span>Sales only 1.5% higher.</span></p>
                         <p class="project-more">Five smart stores against 16 standard ones, in a dashboard you can play month by month. Hypothetical data.</p>
 
                         <div class="actions">
@@ -162,23 +167,30 @@
                     </article>
 
                     <article class="project project-row">
-                        <a class="project-media" href="mini-transformer/">
-                            <img src="mini-transformer/attention-card.svg?v=2"
-                                alt="Real attention map: to write 2026-03-03 the model looks at 2026, March and 3rd in the messy input"
-                                width="960" height="480" loading="lazy"
-                                style="display:block;width:100%;max-width:100%;height:auto">
-                        </a>
+                        <div class="project-media">
+                            <video data-seconds="30" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"
+                                src="mini-transformer/mini-transformer-trailer.mp4?v=2"
+                                poster="mini-transformer/mini-transformer-trailer-poster.jpg?v=2"
+                                width="1920" height="1080"
+                                style="display:block;width:100%;max-width:100%;height:auto"
+                                controls playsinline preload="none"
+                                aria-label="Mini Transformer trailer"
+                                data-play-path="projects/mini-transformer/trailer-play"
+                                data-count-key="mini-transformer-trailer-plays">
+                            </video>
+                            <p class="video-note">© 2026 AkinoDew. All rights reserved.</p>
+                        </div>
 
                         <div class="project-body">
                         <h3 class="paper-title">Mini Transformer</h3>
                         <p class="paper-meta">AI/ML model · built with Claude Code</p>
-                        <p class="project-hook">I built the design behind GPT. An older model beat it, 99.9% to 96.4%.</p>
+                        <p class="project-hook"><span>I built the design behind GPT.</span> <span>An older model beat it, 99.9% to 96.4%.</span></p>
                         <p class="project-more">The job: turning messy dates into clean data. Pairing either one with plain rules left zero silent errors.</p>
 
                         <div class="actions">
                             <a href="mini-transformer/" class="btn btn-dark">See where it looks</a>
                             <a href="../research/attention-is-all-you-need.html" class="btn btn-line">Read the paper analysis</a>
-                            <span class="project-count" data-count-show="projects-mini-transformer" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
+                            <span class="project-count" data-count-show="projects-mini-transformer,mini-transformer-trailer-plays" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
                         </div>
                         </div>
                     </article>
@@ -189,7 +201,7 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved.</p>
+            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
             <a href="#top">Back to top</a>
         </div>
     </footer>
@@ -203,5 +215,6 @@
     <!-- Coffee Strategy App views: adds its four counters together (read only, does not add a view) -->
     <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
     <script src="../site.js?v=1"></script>
+    <script src="/player.js?v=1"></script>
 </body>
 </html>

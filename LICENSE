@@ -1,23 +1,75 @@
 Copyright (c) 2026 AkinoDew. All rights reserved.
 
-This repository and everything in it, including but not limited to the
-website's written content, case studies, research notes, design, layout,
-graphics, HTML and CSS source code, is the property of AkinoDew and is
-protected by copyright law.
+1. WHAT THIS COVERS
 
-No licence is granted. You may not copy, reproduce, distribute, modify,
-publish, transmit, display, create derivative works from, or otherwise use
-any part of this repository, in whole or in part, for any purpose, without
-the prior written permission of the copyright holder.
+This repository, the website it publishes, and everything in them are the
+property of AkinoDew and are protected by copyright law. This includes, but is
+not limited to:
 
-You may view this repository and the website it publishes, and link to them.
-Brief quotations for the purposes of review, criticism or academic citation
-are permitted where the source is clearly credited to AkinoDew.
+  - written content, case studies, research notes and hooks
+  - images, illustrations, stamp drawings, logos, icons and animations
+  - trailers and every other video, including their pictures, scripts, music,
+    sound and narration
+  - design, layout, graphics, charts and compiled data
+  - HTML, CSS, JavaScript and any other source code
 
-Third-party materials, such as the fonts loaded from Google Fonts, remain the
-property of their respective owners and are used under their own licences.
+A missing copyright notice on a single file does not mean that the file is
+free to use.
 
-To request permission, contact AkinoDew via https://github.com/AkinoDew.
+2. NO LICENCE IS GRANTED
+
+Without the prior written permission of AkinoDew, you may not, in whole or in
+part and for any purpose, commercial or not:
+
+  - copy, reproduce, download, record, store or mirror any of it, beyond the
+    temporary copies a browser makes in order to show you the website
+  - publish, share, upload, redistribute, transmit, perform or display it
+  - sell, rent, license or otherwise make money from it
+  - modify, translate, adapt, remix or make derivative works from it
+  - remove, hide or change a copyright notice or a mark in a picture or video
+
+3. NO USE FOR ARTIFICIAL INTELLIGENCE OR DATA MINING
+
+You may not use any of it to train, fine-tune, test, evaluate, ground or
+otherwise develop any artificial intelligence or machine learning model or
+system. You may not collect, scrape or index it into a dataset or corpus for
+those purposes, or allow anybody else to do so.
+
+AkinoDew expressly reserves all rights to text and data mining, including under
+Article 4(3) of Directive (EU) 2019/790 and any similar law.
+
+4. WHAT YOU MAY DO
+
+You may view this repository and the website it publishes, watch the videos on
+the website, and link to them. Search engines may index the public pages so
+that people can find them. Brief quotations for the purposes of review,
+criticism or academic citation are permitted where the source is clearly
+credited to AkinoDew.
+
+Nothing here limits any right that the law gives you and that cannot be
+excluded, or the rights you grant GitHub and its users under GitHub's Terms of
+Service.
+
+5. THIRD-PARTY MATERIALS
+
+AkinoDew does not claim ownership of materials that belong to others. These
+remain the property of their respective owners, and are used under their own
+licences or as references. They include:
+
+  - fonts loaded from Google Fonts
+  - software, data, images and music credited to others on a page or in a
+    video, such as music credited to FreePD or to Kevin MacLeod
+    (incompetech.com, CC BY 4.0)
+  - the research papers and sources that are discussed, quoted or linked
+  - company names, product names, logos and trademarks
+  - the real postage stamps named in "Inspired by" lines. The stamp pictures on
+    the website are AkinoDew's own drawings and are not reproductions.
+
+The use of a company's name does not mean that the company endorses this work.
+
+6. PERMISSION
+
+To ask for permission, contact AkinoDew via https://github.com/AkinoDew.
 
 THIS REPOSITORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED.

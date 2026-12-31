@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="tdm-reservation" content="1">
+    <meta name="copyright" content="© 2026 AkinoDew. All rights reserved.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>AkinoDew | What Actually Moves the Numbers</title>
@@ -11,13 +13,13 @@
         content="What actually moves the numbers: case studies, AI research paper analysis and playable data by AkinoDew."
     >
 
-    <link rel="icon" type="image/png" href="assets/akinodew-bubble-icon.png">
+    <link rel="icon" type="image/png" href="assets/akinodew-seal-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css?v=19">
-    <link rel="stylesheet" href="sections.css?v=16">
+    <link rel="stylesheet" href="sections.css?v=24">
 </head>
 
 <body>
@@ -28,7 +30,7 @@
     <header class="masthead">
         <div class="container masthead-inner">
             <a href="#top" class="brand" aria-label="AkinoDew, home">
-                <img class="brand-seal" src="assets/akinodew-bubble-logo.png" width="276" height="276" alt="" aria-hidden="true">
+                <img class="brand-seal" src="assets/akinodew-seal-logo.png" width="208" height="208" alt="" aria-hidden="true"><script>(function(i){try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("seal")){sessionStorage.setItem("seal","1");i.src=i.src.replace(".png",".gif")}}catch(e){}})(document.querySelector(".brand-seal"))</script>
             </a>
 
             <nav class="nav" aria-label="Main">
@@ -381,9 +383,9 @@
                 <article class="project project-row">
                         <div class="project-media" style="background:#fff;box-shadow:0 0 0 1px #dcdcdc">
                             <!-- White side bars match the logo cover; they turn dark once the logo scene ends -->
-                            <video
-                                src="projects/hackertube/hackertube-trailer.mp4?v=4"
-                                poster="projects/hackertube/hackertube-trailer-poster.jpg?v=4"
+                            <video data-seconds="90" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"
+                                src="projects/hackertube/hackertube-trailer.mp4?v=5"
+                                poster="projects/hackertube/hackertube-trailer-poster.jpg?v=5"
                                 width="1920" height="1080"
                                 style="display:block;width:100%;max-width:100%;height:auto;background:#fff"
                                 ontimeupdate="this.style.background=this.currentTime&gt;3?'#0b151d':'#fff'"
@@ -392,12 +394,13 @@
                                 data-play-path="hackertube/trailer-play"
                                 data-count-key="hackertube-trailer-plays">
                             </video>
+                            <p class="video-note">© 2026 AkinoDew. All rights reserved.</p>
                         </div>
 
                         <div class="project-body">
                         <h3 class="paper-title">HackerTube.AI</h3>
                         <p class="paper-meta">AI learning roadmap</p>
-                        <p class="project-hook">7,800 AI videos. Which one do you watch first?</p>
+                        <p class="project-hook"><span>7,800 AI videos.</span> <span>Which one to watch?</span></p>
                         <p class="project-more">Five 30&#8209;day courses answer that day by day, from zero to AI agents, with 61 projects to build.</p>
 
                         <div class="actions">
@@ -433,9 +436,9 @@
                                     <li class="tag tag-teal">Machine translation</li>
                                     <li class="tag">Self-attention</li>
                                     <li class="tag">Deep learning</li>
+                                    <li class="paper-cta">Read the analysis</li>
                                 </ul>
                             </div>
-                            <span class="paper-cta">Read the analysis</span>
                         </a>
                     </li>
                 </ol>
@@ -469,8 +472,8 @@
                                 <h3 class="paper-title">Was BlackBerry right to keep improving what it had?</h3>
                                 <p class="paper-meta">Decision date: March 2008</p>
                                 <p class="paper-excerpt">Defending the BlackBerry was sound in 2007. By March 2008 it was not enough: Apple had promised secure office email within months, and RIM had the money to start a successor. The first public sign of one came two years later.</p>
+                                <span class="paper-cta">Read the case</span>
                             </div>
-                            <span class="paper-cta">Read the case</span>
                         </a>
                     </li>
                 </ol>
@@ -529,7 +532,7 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved.</p>
+            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
             <a href="#top">Back to top</a>
         </div>
     </footer>
@@ -543,5 +546,6 @@
     <!-- Coffee Strategy App views: adds its four counters together (read only, does not add a view) -->
     <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
     <script src="site.js?v=1"></script>
+    <script src="/player.js?v=1"></script>
 </body>
 </html>
