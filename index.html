@@ -1,552 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="tdm-reservation" content="1">
-    <meta name="copyright" content="© 2026 AkinoDew. All rights reserved.">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>AkinoDew | What Actually Moves the Numbers</title>
-
-    <meta
-        name="description"
-        content="What actually moves the numbers: case studies, AI research paper analysis and playable data by AkinoDew."
-    >
-
-    <link rel="icon" type="image/png" href="assets/akinodew-bubble-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css?v=19">
-    <link rel="stylesheet" href="sections.css?v=25">
-    <link rel="stylesheet" href="/header.css?v=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hexlah · USACiv port</title>
+  <meta name="description" content="Explore Malaysia on a 10 km radius hex grid with DOSM regional data.">
+  <meta name="theme-color" content="#131e2a">
+  <meta name="author" content="AkinoDew">
+  <meta name="copyright" content="© 2026 AkinoDew. All rights reserved.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23120d06'/%3E%3Ccircle cx='32' cy='32' r='29' fill='%23c9a45c'/%3E%3Ccircle cx='32' cy='32' r='24' fill='%232a4d8f'/%3E%3Cpath fill='%23f8f0d8' d='M32 14l4.9 11.3 12.2 1.1-9.3 8.1 2.8 12-10.6-6.4-10.6 6.4 2.8-12-9.3-8.1 12.2-1.1z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/player.css">
 </head>
-
 <body>
+  <header id="topbar">
+    <div class="brand" title="Malaysia"><span class="brand-emblem" aria-hidden="true">★</span><span class="brand-text">Malaysia</span></div>
+    <div id="yields" class="yields" aria-label="National yields"></div>
+    <div class="spacer"></div>
+    <div class="search" role="search">
+      <span class="search-ic" aria-hidden="true"></span>
+      <input id="search-input" type="search" placeholder="Search cities &amp; regions" autocomplete="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-label="Search cities &amp; regions (/ or Ctrl K)">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div id="turn" class="turn"></div>
+    <div class="tb-buttons">
+      <button id="btn-trailer" class="btn" aria-haspopup="dialog" title="Watch the trailer">▶ Trailer</button>
+      <button id="btn-share" class="btn" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this view" title="Share: copy a link or download an image"></button>
+      <button id="btn-help" class="btn btn-icon" aria-label="Keyboard and mouse help" title="Help (?)"></button>
+      <button id="btn-pedia" class="btn" aria-label="Open the Almanac" title="What every number means and where it comes from"></button>
+    </div>
+  </header>
 
-    <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="map" role="img" aria-label="Hex map of Malaysia"></canvas>
 
-    <!-- Running header -->
-    <header class="masthead">
-        <div class="container masthead-inner">
-            <a href="#top" class="brand" aria-label="AkinoDew, home">
-                <img class="brand-seal" src="assets/akinodew-bubble-logo.png" width="276" height="276" alt="" aria-hidden="true">
-            </a>
+  <div id="tooltip" class="tooltip" hidden></div>
+  <aside id="city-panel" class="panel" hidden role="region" aria-label="Details"></aside>
 
-            <nav class="nav" aria-label="Main">
-                <a href="#about">About</a>
-                <a href="projects/">Projects</a>
-                <a href="research/">AI research</a>
-                <a href="case-studies/">Case studies</a>
-                <a href="hannah-skills/" style="text-transform:none" aria-label="Hannah Skills">HannaH <span style="color:var(--red)">$kill$</span></a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </div>
-    </header>
+  <div id="lens-area">
+    <div id="lens-picker" class="panel lens-picker" hidden role="dialog" aria-label="Choose a lens"></div>
+    <div id="legend" class="panel legend" hidden role="group" aria-label="Lens legend"></div>
+    <div id="lens-dock" class="panel lens-dock" role="toolbar" aria-label="Map lenses">
+      <button id="btn-res" class="lens-btn res-toggle" aria-pressed="true" aria-label="Resources on tiles (R)" title="Show or hide resources on tiles (R)" hidden></button>
+      <div id="lens-quick" class="lens-quick"></div>
+      <button id="btn-lenses" class="lens-btn lens-more" aria-haspopup="dialog" aria-expanded="false" aria-controls="lens-picker"></button>
+    </div>
+  </div>
 
-    <main id="main">
+  <div id="minimap-wrap" class="panel"><canvas id="minimap" aria-label="Minimap: click to jump" role="img"></canvas></div>
+  <button id="btn-minimap" class="panel minimap-toggle" aria-pressed="false" aria-controls="minimap-wrap" aria-label="Show the minimap"></button>
 
-        <!-- Cover -->
-        <section id="top" class="cover">
-            <div class="container">
-                <div class="cover-grid">
-                    <div class="cover-text">
-                        <p class="kicker">Playable data · AI research paper analysis · Case studies</p>
+  <div id="search-results" class="panel search-results" role="listbox" aria-label="Search results" hidden></div>
+  <div id="share-pop" class="panel share-pop" role="dialog" aria-label="Share" hidden></div>
+  <div id="yield-report" class="panel yield-report" role="dialog" aria-label="National report" tabindex="-1" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
-                        <h1>What Actually Moves the Numbers</h1>
+  <div id="pedia" class="modal" hidden>
+    <div class="modal-card panel" role="dialog" aria-modal="true" aria-label="Almanac">
+      <button class="close icon-btn" data-close aria-label="Close the Almanac">✕</button>
+      <nav id="pedia-nav" aria-label="Almanac pages"></nav>
+      <article id="pedia-body"></article>
+    </div>
+  </div>
 
-                        <p class="standfirst">
-                            A dewdrop is easy to overlook, yet it holds the whole sky.<br>
-                            Data works the same way: the smallest details often carry the whole story. Here I
-                            take business cases apart, study AI closely, and make data playable.
-                        </p>
-                    </div>
+  <div id="help" class="modal" hidden>
+    <div class="help-card panel" role="dialog" aria-modal="true" aria-labelledby="help-title"></div>
+  </div>
 
-                    <figure class="cover-art">
-                        <svg class="orbit" viewBox="0 0 480 420" role="img" aria-label="The AkinoDew S-and-infinity mark at the centre of six fields: AI Research, Strategy, Simulation, Data Engineering, Mathematics and Geospatial">
-                        <circle cx="240" cy="210" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="229.7" cy="219.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="241.7" cy="190.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="254.8" cy="229.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="212.4" cy="205.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="266.4" cy="193.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="231.1" cy="243.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="222.9" cy="177.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="277.2" cy="223.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="201.2" cy="226" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="258.8" cy="169.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="253.9" cy="254.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="198.1" cy="185.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="289.3" cy="199.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="209.9" cy="252.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="233.1" cy="156.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="282.8" cy="246.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="182.3" cy="212.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="282.1" cy="168.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="237.1" cy="271" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="199.9" cy="161.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="303.6" cy="218.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="186.1" cy="247.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="254.8" cy="144.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="274" cy="269.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="173.3" cy="188.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="304.8" cy="180.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="211.8" cy="277.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="215" cy="140.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="306.7" cy="245.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="165.8" cy="229.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="282.2" cy="144.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="253.3" cy="288.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="176.5" cy="160.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="321.4" cy="203.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="183.7" cy="270.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="240.5" cy="126" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="297.1" cy="273.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="154.1" cy="201.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="309.7" cy="157.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="224" cy="297.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="192.4" cy="134.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="327.5" cy="234.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="158.3" cy="251.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="272.4" cy="123" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="275.3" cy="297" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="154.3" cy="169.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="331.8" cy="181.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="190.8" cy="293.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="219.6" cy="114.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="320.6" cy="267.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="140.8" cy="222.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="305.6" cy="133.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="243.5" cy="311.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="167.9" cy="136.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="343.7" cy="215.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="159.1" cy="276.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="254.8" cy="105.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="300.3" cy="297.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="135.3" cy="185.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="334.5" cy="156.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="206" cy="313.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="194.5" cy="109.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="342.2" cy="253.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="134.3" cy="247.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="293.2" cy="110.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="268.2" cy="320.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="144.1" cy="147.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="353.9" cy="191.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="168.1" cy="301.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="231.2" cy="93.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="326" cy="290.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="121.2" cy="208.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="329.2" cy="130.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="228" cy="329.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="167.4" cy="112.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="359.9" cy="232.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="135.5" cy="274.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="273.6" cy="91" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="296" cy="321.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="122.9" cy="165.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="357.1" cy="163.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="184.8" cy="324.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="203.4" cy="87.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="350.2" cy="275.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="113.6" cy="236.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="316" cy="104.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="255.1" cy="339.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="140.7" cy="124.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="372" cy="206.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="144.6" cy="302.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="247.9" cy="76.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="324.7" cy="314.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="106.4" cy="190.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="352.4" cy="134" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="208.3" cy="342.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="173.4" cy="90.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="370.8" cy="253.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="113.4" cy="266.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="295.5" cy="82.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="285.6" cy="342.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="116.3" cy="142.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="377.2" cy="175.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="161.5" cy="328.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="217.7" cy="69" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="352.2" cy="299.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="96.2" cy="219.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="339.8" cy="105.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="237.3" cy="355.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="143.3" cy="100.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="386" cy="225.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="121.3" cy="297.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="268.5" cy="64.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="317.5" cy="337" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="96.4" cy="168.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="374.5" cy="143.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="185.6" cy="350.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="184.9" cy="69" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="376.5" cy="277.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="93.4" cy="252.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="319.4" cy="78.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="270.2" cy="361" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="115.2" cy="118.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="394.3" cy="193" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="137.3" cy="327.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="236.5" cy="53.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="348.7" cy="323.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="82.6" cy="199.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="363.6" cy="110.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="215.7" cy="367.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="151.4" cy="77.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="395.6" cy="248.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="98.9" cy="287.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="292.1" cy="57.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="305.1" cy="358.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="91.2" cy="144.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="394.7" cy="157.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="160.9" cy="353.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="201.2" cy="50.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="377" cy="302" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="76.2" cy="234.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="344.4" cy="80.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="250.5" cy="376.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="119.4" cy="93.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="407.9" cy="214.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="112.9" cy="320.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="259" cy="41.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="339.9" cy="347.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="73.1" cy="176.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="386.4" cy="121.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="191.4" cy="374.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="164.6" cy="55.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="400.6" cy="273.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="78.3" cy="272" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="317.6" cy="54.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="288" cy="377.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="91" cy="118.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="412.2" cy="176.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="135.2" cy="351.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="221.8" cy="34.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="372.5" cy="327.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="62.4" cy="212.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="369.5" cy="87.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="227.2" cy="388.3" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="128.7" cy="69.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="417.6" cy="238.5" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="89.3" cy="309.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="284.2" cy="34.6" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="326.1" cy="369.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="68.1" cy="150.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="407.6" cy="137.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="165" cy="377" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="182.3" cy="35.7" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="400.7" cy="299.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="60.3" cy="252.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="344.2" cy="56.9" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="266.7" cy="393.8" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="95.8" cy="92.2" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="426.5" cy="199.4" r="1.1" fill="#b97446" opacity=".4"/>
-                        <circle cx="109.3" cy="344.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <g transform="rotate(0 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="9s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(36 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="11s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(72 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="13s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(108 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="15s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(144 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="17s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <defs><radialGradient id="spark"><stop offset="0" stop-color="#fff6ea"/><stop offset=".35" stop-color="#ffc58f" stop-opacity=".9"/><stop offset="1" stop-color="#e07a3c" stop-opacity="0"/></radialGradient></defs>
-                        <image href="assets/s-infinity.png" x="198" y="168" width="84" height="84"/>
-                        <g class="orbit-core">
-                            <path id="orbit-inf" d="M239.90 210.00 C242.84 207.39 245.87 203.91 248.99 201.92 C252.10 199.94 255.46 198.34 258.58 198.09 C261.69 197.83 265.56 198.68 267.66 200.41 C269.77 202.14 271.11 205.71 271.20 208.49 C271.28 211.26 270.10 214.85 268.17 217.07 C266.23 219.29 262.53 221.56 259.59 221.81 C256.64 222.06 253.78 220.55 250.50 218.58 C247.22 216.61 243.26 212.61 239.90 210.00 C236.53 207.39 233.50 204.92 230.31 202.93 C227.11 200.95 223.75 198.42 220.72 198.09 C217.69 197.75 214.10 199.10 212.13 200.91 C210.17 202.73 208.82 206.21 208.90 208.99 C208.99 211.77 210.59 215.30 212.64 217.57 C214.69 219.84 218.11 222.62 221.22 222.62 C224.33 222.62 228.20 219.68 231.32 217.57 C234.43 215.47 236.95 212.61 239.90 210.00 Z" fill="none" stroke="none"/>
-                            <circle r="5" fill="url(#spark)"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit-inf"/></animateMotion></circle>
-                            <circle r="3.6" fill="url(#spark)"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite"><mpath href="#orbit-inf"/></animateMotion></circle>
-                        </g>
-                        <circle cx="240" cy="66" r="14" fill="#b4683e33"/><circle cx="240" cy="66" r="5" fill="#b4683e"/><text x="240" y="94" class="orbit-label" text-anchor="middle">AI Research</text>
-                        <circle cx="376.8" cy="138" r="14" fill="#b4683e33"/><circle cx="376.8" cy="138" r="5" fill="#b4683e"/><text x="376.8" y="166" class="orbit-label" text-anchor="middle">Strategy</text>
-                        <circle cx="376.8" cy="282" r="14" fill="#b4683e33"/><circle cx="376.8" cy="282" r="5" fill="#b4683e"/><text x="376.8" y="310" class="orbit-label" text-anchor="middle">Simulation</text>
-                        <circle cx="240" cy="354" r="14" fill="#b4683e33"/><circle cx="240" cy="354" r="5" fill="#b4683e"/><text x="240" y="382" class="orbit-label" text-anchor="middle">Data Engineering</text>
-                        <circle cx="103.2" cy="282" r="14" fill="#b4683e33"/><circle cx="103.2" cy="282" r="5" fill="#b4683e"/><text x="103.2" y="310" class="orbit-label" text-anchor="middle">Mathematics</text>
-                        <circle cx="103.2" cy="138" r="14" fill="#b4683e33"/><circle cx="103.2" cy="138" r="5" fill="#b4683e"/><text x="103.2" y="166" class="orbit-label" text-anchor="middle">Geospatial</text>
-                        </svg>
-                    </figure>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Hook lines: every claim here comes from the page it links to -->
-        <section class="container">
-            <div class="brief">
-                <h2 class="brief-title">You know the stories. Here are the numbers.</h2>
-
-                <div class="brief-cols">
-                    <div>
-                        <p class="hook">BlackBerry’s sales had just jumped 98%. That was the moment to start again.</p>
-                        <p class="hook-more"><a href="case-studies/blackberry/">See what it did instead <span aria-hidden="true">→</span></a></p>
-                    </div>
-                    <div>
-                        <p class="hook">I rebuilt the AI design behind GPT. On a small job, an older model beat it.</p>
-                        <p class="hook-more"><a href="projects/mini-transformer/">See the race <span aria-hidden="true">→</span></a></p>
-                    </div>
-                </div>
-
-                <dl class="brief-stats">
-                    <div><dt>46%</dt><dd>fewer TVs sold, and Sony’s TV business went from loss to profit. <a href="case-studies/sony/">How&nbsp;<span aria-hidden="true">→</span></a></dd></div>
-                    <div><dt>58%</dt><dd>of Meta’s votes in 2021, held by a man who owned about 14% of it. <a href="case-studies/meta/">Who could say no?&nbsp;<span aria-hidden="true">→</span></a></dd></div>
-                    <div><dt>0.07%</dt><dd>of South Korea’s economy. That is BTS, once you stop counting the same money twice. <a href="case-studies/bts/">The sums&nbsp;<span aria-hidden="true">→</span></a></dd></div>
-                </dl>
-            </div>
-        </section>
-
-        <!-- About -->
-        <section id="about" class="section">
-            <div class="container">
-                <div class="section-top">
-                    <p class="kicker">About · The question behind the work</p>
-                    <h2>Every result has a cause. The work is finding it.</h2>
-                </div>
-
-                <div class="with-aside">
-                    <aside class="aside">
-                        <p class="label">Guiding principle</p>
-                        <p class="epigraph">
-                            “Not everything that can be counted counts, and not everything
-                            that counts can be counted.”
-                        </p>
-                        <p>William Bruce Cameron, 1963</p>
-                    </aside>
-
-                    <div class="prose">
-                        <p class="dropcap">
-                            Every organization's results are the sum of its decisions, yet
-                            most are remembered only by their outcomes. H&amp;M's stumble in
-                            China, Ford's arithmetic on the Pinto, BlackBerry's lost decade,
-                            LEGO's return from the brink: each is usually told as a story of
-                            winners and losers. I read them as evidence, and ask a harder
-                            question: which decisions actually moved the result, and why?
-                        </p>
-                        <p>
-                            I come to that question through the evidence itself. The numbers
-                            show what happened. The decisions behind them, and the judgement,
-                            incentives and organizational behaviour that bent them, explain
-                            why. Most analysis stops at the first part; I prefer to work on the
-                            second. With enough cases studied, papers read and projects built,
-                            the patterns begin to repeat, and that is what the work ahead
-                            builds on: sharper questions, testable answers, and data you can
-                            explore rather than just read.
-                        </p>
-                        <p>
-                            This site is the working record of that inquiry over the coming
-                            months, as AI reshapes how decisions are made. It holds four
-                            bodies of work.
-                        </p>
-
-                        <ul class="pillars">
-                            <li>
-                                <a href="case-studies/">Case studies.</a> Real business decisions taken
-                                apart in depth: the facts and pressures at the time, the options
-                                on the table, what was chosen and why, and what the numbers show
-                                happened next. Each ends with the lesson that carries over to
-                                other companies.
-                            </li>
-                            <li>
-                                <a href="research/">AI research papers.</a> Landmark papers read
-                                closely and critically: what was demonstrated, what was only
-                                claimed, and which research gaps remain open.
-                            </li>
-                            <li>
-                                <a href="projects/">Projects.</a> Built in the spirit of the field's
-                                great minds: studying their work, rebuilding it to understand
-                                it, then extending it into something of my own. Hexlah began
-                                this way, from Andrej Karpathy's USACiv renderer. The newest test
-                                the gaps a paper leaves open, as the Mini Transformer does.
-                            </li>
-                            <li>
-                                <a href="hannah-skills/" aria-label="Hannah Skills">HannaH $kill$.</a> Open source skills for Claude Code,
-                                collected one at a time. I look for what each one is missing,
-                                close the gaps one by one, and share the result as open source.
-                            </li>
-                        </ul>
-
-                        <p>
-                            The aim is understanding. The record of it grows with every case,
-                            paper and build.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Featured project (all of them are in projects/index.html) -->
-        <section id="projects" class="section showcase">
-            <div class="container">
-                <div class="section-top">
-                    <p class="kicker">Projects</p>
-                    <h2>Change the inputs, watch the consequences</h2>
-                </div>
-
-                <article class="project project-row">
-                        <div class="project-media" style="background:#fff;box-shadow:0 0 0 1px #dcdcdc">
-                            <!-- White side bars match the logo cover; they turn dark once the logo scene ends -->
-                            <video data-seconds="90" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback oncontextmenu="return false"
-                                src="projects/hackertube/hackertube-trailer.mp4?v=5"
-                                poster="projects/hackertube/hackertube-trailer-poster.jpg?v=5"
-                                width="1920" height="1080"
-                                style="display:block;width:100%;max-width:100%;height:auto;background:#fff"
-                                ontimeupdate="this.style.background=this.currentTime&gt;3?'#0b151d':'#fff'"
-                                controls playsinline preload="none"
-                                aria-label="HackerTube.AI trailer"
-                                data-play-path="hackertube/trailer-play"
-                                data-count-key="hackertube-trailer-plays">
-                            </video>
-                            <p class="video-note">© 2026 AkinoDew. All rights reserved.</p>
-                        </div>
-
-                        <div class="project-body">
-                        <h3 class="paper-title">HackerTube.AI</h3>
-                        <p class="paper-meta">AI learning roadmap</p>
-                        <p class="project-hook"><span>7,800 AI videos.</span> <span>Which one to watch?</span></p>
-                        <p class="project-more">Five 30&#8209;day courses answer that day by day, from zero to AI agents, with 61 projects to build.</p>
-
-                        <div class="actions">
-                            <a href="https://dewpoint-analytics.github.io/hackertube.ai/" class="btn btn-dark" target="_blank" rel="noopener" data-count-key="hackertube-clicks">Roadmap</a>
-                            <a href="https://dewpoint-analytics.github.io/hackertube.ai/#walkthrough" class="btn btn-line" target="_blank" rel="noopener">Walkthrough</a>
-                            <span class="project-count" data-count-show="hackertube-views,hackertube-trailer-plays" hidden><span class="pc-icon" aria-hidden="true">👣</span><b class="pc-num"></b></span>
-                        </div>
-                        </div>
-                    </article>
-
-                <p class="see-all"><a href="projects/">See all projects <span aria-hidden="true">→</span></a></p>
-            </div>
-        </section>
-
-        <!-- Featured paper (all of them are in research/index.html) -->
-        <section id="research" class="section showcase">
-            <div class="container">
-                <div class="section-top">
-                    <p class="kicker">AI research papers</p>
-                    <h2>Where the paper ends, the work begins</h2>
-                </div>
-
-                <ol class="papers">
-                    <li>
-                        <a class="paper" href="research/attention-is-all-you-need.html">
-                            <img class="paper-cover" src="research/covers/attention-is-all-you-need.jpg" alt="" loading="lazy" width="150" height="194">
-                            <div class="paper-body">
-                                <h3 class="paper-title">Attention Is All You Need</h3>
-                                <p class="paper-meta">Ashish Vaswani, Noam Shazeer, Niki Parmar, +5 authors · Jun 2017</p>
-                                <p class="paper-excerpt">Introduces the Transformer, a translation model built only on attention, with no recurrence or convolution. It beat every earlier English-German result by over 2 BLEU and set a new single-model best for English-French, at a fraction of the training cost.</p>
-                                <ul class="paper-tags">
-                                    <li class="tag tag-red tag-link" role="link" tabindex="0" data-href="projects/mini-transformer/" title="See the Mini Transformer I built with Claude Code from this paper">Transformers: see my build <span aria-hidden="true">→</span></li>
-                                    <li class="tag tag-teal">Machine translation</li>
-                                    <li class="tag">Self-attention</li>
-                                    <li class="tag">Deep learning</li>
-                                    <li class="paper-cta">Read the analysis</li>
-                                </ul>
-                            </div>
-                        </a>
-                    </li>
-                </ol>
-
-                <p class="see-all"><a href="research/">See all paper analyses <span aria-hidden="true">→</span></a></p>
-            </div>
-        </section>
-
-        <!-- Featured case study (all of them are in case-studies/index.html) -->
-        <section id="case-studies" class="section showcase">
-            <div class="container">
-                <div class="section-top">
-                    <p class="kicker">Case studies</p>
-                    <h2>Test decisions against the facts available at the time</h2>
-                </div>
-
-                <ol class="papers">
-                    <li>
-                        <a class="paper is-full has-stamp" href="case-studies/blackberry/">
-                            <span class="case">
-                                <span class="case-pic">
-                                    <img src="assets/stamps/blackberry.webp" width="792" height="590" alt="" loading="lazy">
-                                </span>
-                                <span class="case-year">2008</span>
-                                <span class="case-sector">Technology</span>
-                                <span class="case-name">BlackBerry</span>
-                                <span class="case-q">The rebuild that started late</span>
-                                <span class="case-after">Inspired by the Founding of Québec stamp, 2008</span>
-                            </span>
-                            <div class="paper-body">
-                                <h3 class="paper-title">Was BlackBerry right to keep improving what it had?</h3>
-                                <p class="paper-meta">Decision date: March 2008</p>
-                                <p class="paper-excerpt">Defending the BlackBerry was sound in 2007. By March 2008 it was not enough: Apple had promised secure office email within months, and RIM had the money to start a successor. The first public sign of one came two years later.</p>
-                                <span class="paper-cta">Read the case</span>
-                            </div>
-                        </a>
-                    </li>
-                </ol>
-
-                <p class="see-all"><a href="case-studies/">See all case studies <span aria-hidden="true">→</span></a></p>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="section">
-            <div class="container">
-                <div class="nudge">
-                    <div class="nudge-art">
-                        <img src="assets/penguin.gif" width="220" height="434" alt="AkinoDew's pink penguin mascot tossing and catching a glowing atom" loading="lazy">
-                    </div>
-
-                    <div class="nudge-body">
-                        <p class="kicker">Contact</p>
-                        <h2>Psst, want to build something together?</h2>
-                        <p class="nudge-line">Drop your email and a line about your idea. I'll get back to you.</p>
-
-                        <form class="nudge-form" id="contact-form" data-count-key="contact-messages" action="https://api.web3forms.com/submit" method="POST">
-                            <!-- Web3Forms access key: it is safe to publish and keeps the inbox address private. -->
-                            <input type="hidden" name="access_key" value="61f8965f-36b8-45b8-9cfa-9c44f19f15cc">
-                            <input type="hidden" name="subject" value="New collaboration nudge from the AkinoDew website">
-                            <input type="hidden" name="from_name" value="AkinoDew website">
-                            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-                            <label class="sr-only" for="nudge-email">Your email</label>
-                            <input id="nudge-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
-                            <label class="sr-only" for="nudge-note">Your idea, in a line</label>
-                            <input id="nudge-note" type="text" name="message" placeholder="Your idea, in a line" maxlength="280" required>
-                            <button type="submit" class="btn btn-dark">Send</button>
-                        </form>
-                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Website total (own counter): every open, play and scan across the homepage and every project, below Contact -->
-    <section class="site-stats" aria-label="AkinoDew website view counts">
-        <div class="container">
-            <div class="site-stats-row">
-                <p class="project-stats" id="site-stats" hidden></p>
-                <button type="button" class="star-btn" id="star-btn" data-count-key="star-clicks">
-                    <span class="star-icon" aria-hidden="true">☆</span>
-                    <span class="star-text">Found this helpful? Leave a star</span>
-                    <span class="star-count" id="star-count" hidden></span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
-            <a href="#top">Back to top</a>
-        </div>
-    </footer>
-
-
-    <!-- Visit counts (GoatCounter, the same counter as the project pages) -->
-    <script>window.goatcounter = { path: "/akinodew" };</script>
-    <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-    <!-- Own view counter: counts this page and every trailer play, and fills each card's total -->
-    <script src="count.js" data-key="home"></script>
-    <!-- Coffee Strategy App views: adds its four counters together (read only, does not add a view) -->
-    <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
-    <script src="site.js?v=1"></script>
-    <script src="/player.js?v=1"></script>
+  <div id="loading">Surveying the land…</div>
+  <div id="trailer" class="trailer" role="dialog" aria-modal="true" aria-label="Hexlah trailer" hidden>
+    <div class="trailer-box">
+      <button class="trailer-close" aria-label="Close trailer">×</button>
+      <video id="trailer-video" data-count-key="hexlah-trailer-plays" src="media/hexlah-trailer.mp4?v=2" poster="media/hexlah-trailer-poster.jpg?v=2" data-seconds="84.00" aria-label="Hexlah trailer" controls controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback playsinline preload="none"></video>
+      <p class="video-note">© 2026 AkinoDew. All rights reserved. Not to be copied, shared, sold or used to train AI.</p>
+      <button class="trailer-go">Explore the atlas →</button>
+    </div>
+  </div>
+  <div id="copyright" class="copyright">© 2026 AkinoDew · All rights reserved · Renderer © Andrej Karpathy (MIT)</div>
+  <script type="module" src="js/main.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/trailer.js"></script>
+  <!-- GoatCounter: privacy-friendly visit counts, no cookies. Dashboard: https://shabcoffee.goatcounter.com -->
+  <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- Own view counter: every open of the atlas and every trailer play -->
+  <script src="https://akinodew.github.io/count.js" data-key="hexlah-views"></script>
 </body>
 </html>
