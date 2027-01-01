@@ -45,25 +45,28 @@
         el.title = label + " website views: every open, trailer play and report scan";
         el.hidden = false;
     }
-    // Star: every tap is sent to GoatCounter as the event "akinodew/star"
+    // Star: one total for everyone, kept on the same shared counter as the views ("star-clicks"; count.js adds 1 to it on every tap)
     (function () {
         var btn = document.getElementById("star-btn"), countEl = document.getElementById("star-count");
         if (!btn) return;
-        var KEY = "akinodew-star-count", stars = 0, timer;
+        var stars = null, timer, sync;
         var text = btn.querySelector(".star-text"), icon = btn.querySelector(".star-icon");
-        var show = function () { if (stars > 0) { countEl.textContent = stars.toLocaleString("en"); countEl.hidden = false; } };
-        // GoatCounter's public count can lag by a few hours: never show less than this browser last showed
-        var seen = 0;
-        try { seen = parseInt(localStorage.getItem(KEY), 10) || 0; } catch (e) {}
-        stars = seen; show();
-        get("akinodew/star").then(function (r) {
-            var server = r && r.count ? parseInt(r.count, 10) || 0 : 0;
-            stars = Math.max(stars, server); show();
-        });
+        var show = function () { countEl.hidden = !stars; if (stars) countEl.textContent = stars.toLocaleString("en"); };
+        var load = function () {
+            return fetch("https://abacus.akinodew.workers.dev/get/akinodew?keys=star-clicks", { cache: "no-store" })
+                .then(function (r) { return r.ok ? r.json() : null; })
+                .then(function (j) {
+                    var n = j && j.values ? Number(j.values["star-clicks"]) || 0 : null;
+                    if (n !== null) { stars = Math.max(stars || 0, n); show(); }
+                }).catch(function () {});
+        };
+        // Older versions kept a separate number in each browser, so browsers disagreed
+        try { localStorage.removeItem("akinodew-star-count"); } catch (e) {}
+        load();
         btn.addEventListener("click", function () {
             if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/akinodew/star", title: "AkinoDew star", event: true });
-            stars += 1; show();
-            try { localStorage.setItem(KEY, String(stars)); } catch (e) {}
+            if (stars !== null) { stars += 1; show(); } // shown at once; the shared total is read again below
+            clearTimeout(sync); sync = setTimeout(load, 1500);
             icon.textContent = "★";
             text.textContent = "Thanks for the star!";
             btn.classList.remove("pop"); void btn.offsetWidth; btn.classList.add("pop");

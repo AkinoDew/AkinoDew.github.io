@@ -10,3 +10,4 @@
 .masthead a:focus-visible { outline: 2px solid #ffd27a; outline-offset: 3px; }
 @media (max-width: 720px) { .masthead-inner::before { top: -6px; } }
 @media (prefers-reduced-motion: reduce) { .masthead-inner::before { background-image: url("/assets/header-sky-still.svg"); } }
+.masthead .container { max-width: 1280px; } /* as wide as the homepage */
