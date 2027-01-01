@@ -1,0 +1,51 @@
+HackerTube.AI (public site)
+Copyright (c) 2026 AkinoDew. All rights reserved.
+
+Everything in this repository and in the website published from it is the
+work of AkinoDew and is All Rights Reserved, except the third-party parts
+listed below. This includes the website and its code, the curation
+and selection of videos and courses, the roadmaps, study plans, reading guide
+and playlists, the banner and roadmap graphics, and the README text.
+
+The MIT License that this project carried before 22 December 2026 is
+withdrawn. From that date no new licence is granted.
+
+No part of this work may be copied, reproduced, modified, distributed,
+published, re-hosted, shared, embedded, framed, hotlinked or used, in whole or
+in part, commercially or otherwise, without prior written permission from
+AkinoDew. It also covers submitting any of it as someone else's work.
+
+NO AI OR MACHINE-LEARNING USE. No part of this work may ever be used, in whole
+or in part, to train, fine-tune, evaluate, benchmark or ground any artificial
+intelligence or machine-learning model or system, or be collected, scraped,
+indexed or stored in any dataset or corpus for that purpose, by any person or
+organisation. This applies whether the work is reached through this
+repository, a fork, the live website or any copy, and AkinoDew does not give
+this permission by default or by silence.
+
+You may view the live website and link to its pages. That is the only use
+allowed without written permission.
+
+No licence is granted by this repository being public. GitHub's Terms of
+Service allow other GitHub users only to view this repository and to fork it
+on GitHub; a fork carries no right to copy, use or publish anything in it.
+
+-------------------------------------------------------------------------------
+Third-party parts keep their own licences
+-------------------------------------------------------------------------------
+
+1. Hacker News data: HackerTube (https://hackertube.org) by Andrej Karpathy,
+   licensed under the Open Data Commons Attribution License (ODC-By 1.0,
+   https://opendatacommons.org/licenses/by/1-0/). The data derived from it
+   stays under ODC-By 1.0 with this attribution.
+
+2. Hacker News comments belong to their authors. Videos and courses belong to
+   their creators and universities and play through YouTube's embed. They are
+   linked, not included.
+
+-------------------------------------------------------------------------------
+Permissions
+-------------------------------------------------------------------------------
+
+To ask for written permission, open an issue on this repository or contact
+AkinoDew. Nothing is permitted until AkinoDew has replied in writing.
