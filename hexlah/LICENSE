@@ -1,0 +1,69 @@
+Hexlah
+Copyright (c) 2026 AkinoDew. All rights reserved.
+
+Everything in this repository and in the website published from it is the
+work of AkinoDew and is All Rights Reserved, except the third-party parts
+listed below. This includes the name "Hexlah"(TM), the Hexlah logo and the
+tagline "Malaysia as a strategy game" (trademarks of AkinoDew), the data
+pipeline and build scripts, the district, port, education, transport and
+tourism layers, the changes to the original renderer, the website and its
+data files, the trailer video, its poster, captions and editing, the README
+banner and the README text.
+
+No part of this work may be copied, reproduced, modified, distributed,
+published, re-hosted, shared, embedded, framed, hotlinked or used, in whole or
+in part, commercially or otherwise, without prior written permission from
+AkinoDew. This covers the source code, scripts and notebooks, the data, the
+text, the images and video, and the design. It also covers submitting any of
+it as someone else's work.
+
+NO AI OR MACHINE-LEARNING USE. No part of this work may ever be used, in whole
+or in part, to train, fine-tune, evaluate, benchmark or ground any artificial
+intelligence or machine-learning model or system, or be collected, scraped,
+indexed or stored in any dataset or corpus for that purpose, by any person or
+organisation. This applies whether the work is reached through this
+repository, a fork, the live website or any copy, and AkinoDew does not give
+this permission by default or by silence.
+
+You may view the live website and link to its pages. That is the only use
+allowed without written permission.
+
+No licence is granted by this repository being public. GitHub's Terms of
+Service allow other GitHub users only to view this repository and to fork it
+on GitHub; a fork carries no right to copy, use or publish anything in it.
+
+-------------------------------------------------------------------------------
+Third-party parts keep their own licences
+-------------------------------------------------------------------------------
+
+1. Hexlah's map is drawn with Andrej Karpathy's original USACiv renderer code
+   and procedural art, licensed under the MIT License (full text in
+   LICENSE-USACiv.txt). Those parts remain under the MIT License.
+
+2. Data from other sources remains under its own terms: DOSM datasets
+   (CC BY 4.0), geoBoundaries / OpenStreetMap boundaries (ODbL 1.0), Natural
+   Earth (public domain), Mapzen Terrarium elevation tiles, Ministry of
+   Transport, MOHE, MOH, BNM, ABM, MIDA, MDEC and LADA statistics, and
+   data.gov.my datasets (see each source's terms).
+
+3. The trailer's music, "Epic Blockbuster 2" from FreePD.com, is dedicated to
+   the public domain under CC0 1.0. The trailer's visuals, captions and editing
+   are All Rights Reserved.
+
+4. Photographs. Wikimedia Commons and Unsplash photographs keep the licence
+   stated in each photo credit. Seven photographs in the project README
+   (kl-skyline.jpg, petronas-aerial.jpg, rafflesia-sarawak.jpg,
+   langkawi-skybridge.jpg, market.jpg, kuih.jpg and nasi-lemak.jpg) are not
+   AkinoDew's work and their photographers are not yet known. They remain the
+   property of their owners, and AkinoDew claims no rights in them.
+
+   If you took one of these photos, please share your name for full credit
+   or we can take them down. Open an issue or contact AkinoDew, and we will
+   add your credit or remove the photo, as you prefer.
+
+-------------------------------------------------------------------------------
+Permissions
+-------------------------------------------------------------------------------
+
+To ask for written permission, open an issue on this repository or contact
+AkinoDew. Nothing is permitted until AkinoDew has replied in writing.
