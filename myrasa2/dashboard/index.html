@@ -1121,8 +1121,12 @@
         new Promise((_, no) => setTimeout(no, 6000)),
       ]);
       // Every page open is counted by two free services at once, so one being down does not hide the number
-      const abacus = timed("https://abacus.akinodew.workers.dev/hit/akinodew/myrasa2-views", j => j.value);
-      const capi = timed("https://api.counterapi.dev/v1/dewpoint-analytics/myrasa2-dashboard-views/up", j => j.count);
+      // A browser switched off with #toggle-goatcounter reads the number without adding to it
+      let skip = false;
+      try { skip = location.hash === "#toggle-goatcounter" || localStorage.getItem("skipgc") === "t"; } catch (e) {}
+      const abacus = skip ? timed("https://abacus.akinodew.workers.dev/get/akinodew?keys=myrasa2-views", j => j.values["myrasa2-views"])
+                          : timed("https://abacus.akinodew.workers.dev/hit/akinodew/myrasa2-views", j => j.value);
+      const capi = skip ? Promise.reject() : timed("https://api.counterapi.dev/v1/dewpoint-analytics/myrasa2-dashboard-views/up", j => j.count);
       abacus.then(show).catch(() => capi.then(show).catch(() => get("/myrasa2/dashboard").then(t => { if (t && t.count) show(t.count); })));
       capi.catch(() => {});
       get("/myrasa2/report-scan").then(r => {

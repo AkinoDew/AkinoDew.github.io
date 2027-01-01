@@ -65,7 +65,7 @@
         load();
         btn.addEventListener("click", function () {
             if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/akinodew/star", title: "AkinoDew star", event: true });
-            if (stars !== null) { stars += 1; show(); } // shown at once; the shared total is read again below
+            if (stars !== null && !(window.akinoCount && window.akinoCount.skipped && window.akinoCount.skipped())) { stars += 1; show(); } // shown at once; the shared total is read again below
             clearTimeout(sync); sync = setTimeout(load, 1500);
             icon.textContent = "★";
             text.textContent = "Thanks for the star!";

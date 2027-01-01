@@ -23,8 +23,15 @@
   };
   var clean = function (k) { return String(k || '').toLowerCase().replace(/\.html?$/, '').replace(/[^a-z0-9._-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64); };
 
+  // A browser switched off with https://akinodew.github.io/#toggle-goatcounter (GoatCounter's own switch) is not counted here
+  // either. Totals still show. The setting stays in that browser; nothing about the visitor is stored.
+  var skipped = function () {
+    try { return location.hash === '#toggle-goatcounter' || localStorage.getItem('skipgc') === 't'; } catch (e) { return false; }
+  };
+
   var api = window.akinoCount = window.akinoCount || {
-    hit: function (key) { key = clean(key); return key ? timed(API + 'hit/' + NS + '/' + key).then(function (j) { return j ? j.value : null; }) : Promise.resolve(null); },
+    skipped: skipped,
+    hit: function (key) { key = clean(key); return key && !skipped() ? timed(API + 'hit/' + NS + '/' + key).then(function (j) { return j ? j.value : null; }) : Promise.resolve(null); },
     // Resolves to { key: value } for the keys asked for; a counter nobody has opened yet reads 0
     get: function (keys) {
       keys = keys.map(clean).filter(Boolean);
