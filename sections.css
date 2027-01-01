@@ -231,7 +231,9 @@ a.case:hover::before { background: #fff3dc; }
 .case-page .case-columns .analysis-body { margin-top: 1.75rem; }
 .case-page .analysis-body .case-figure { display: block; }
 .case-page .analysis-body .case-figure svg { max-width: 34rem; margin: 1rem auto 0; }
+/* Explanations have straight edges on both sides; phones keep a ragged right edge, where justifying would open wide gaps */
 .case-page .analysis-body > p, .case-page .analysis-body > ul > li { text-align: left; }
+@media (min-width: 721px) { .case-page .analysis-body > p:not(.case-sources), .case-page .analysis-body > ul:not(.case-sources) > li, .case-page .analysis-body > ol > li, .case-page .analysis-body figcaption, .case-page .analysis-verdict p:not(.label) { text-align: justify; text-justify: inter-word; text-wrap: wrap; hyphens: none; -webkit-hyphens: none; } }
 .case-next { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--ink); }
 .case-next h2 { margin: 0; font: 400 clamp(1.6rem, 3vw, 2.1rem)/1.2 var(--serif); color: var(--ink); }
 .case-next .cases { margin: 1.25rem 0 1.5rem; }
