@@ -3,8 +3,8 @@
     var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     var stage = document.querySelector(".hs-stage");
     if (!stage) return;
-    var tabs = [].slice.call(document.querySelectorAll(".hs-tabs [role=tab]"));
-    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+    var cards = [].slice.call(document.querySelectorAll(".hs-card"));
+    var panels = cards.map(function (c) { return document.getElementById(c.getAttribute("data-panel")); });
     var seen = false, now = 0;
     var clip = function (i) { return panels[i].querySelector(".hs-loop video"); };
     var play = function () {
@@ -15,22 +15,32 @@
         });
     };
     var back = function (p) { var s = p.querySelector(".hs-screen"), v = s.querySelector("video:not([muted])"); if (v && s.classList.contains("is-watching")) { v.pause(); s.classList.remove("is-watching"); } };
-    var choose = function (i, focus) {
+    // the chosen project goes up on the big screen, and the one that was there takes its place in the row
+    var choose = function (i) {
+        var was = now, out = cards[was], into = cards[i], mark = document.createComment("");
+        if (i === was) return;
         now = i;
-        tabs.forEach(function (t, n) {
-            t.setAttribute("aria-selected", n === i); t.tabIndex = n === i ? 0 : -1;
-            if (n !== i) back(panels[n]);
-            panels[n].hidden = n !== i;
-        });
-        if (focus) tabs[i].focus();
+        into.replaceWith(mark); out.replaceWith(into); mark.replaceWith(out);
+        into.hidden = true; out.hidden = false;
+        back(panels[was]); panels[was].hidden = true; panels[i].hidden = false;
+        var h = panels[i].querySelector(".paper-title");
+        h.tabIndex = -1; h.focus({ preventScroll: true });
+        var top = stage.getBoundingClientRect().top;
+        if (top < 0 || top > innerHeight * 0.5) stage.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
         play();
     };
-    tabs.forEach(function (t, i) {
-        t.addEventListener("click", function () { choose(i); });
-        t.addEventListener("keydown", function (e) {
-            var n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
-            if (n !== undefined) { e.preventDefault(); choose((n + tabs.length) % tabs.length, true); }
-        });
+    cards.forEach(function (card, i) {
+        card.addEventListener("click", function () { preview(false); choose(i); });
+        // pointing at a card plays its silent clip in the card
+        var v, preview = function (on) {
+            var own = card.getAttribute("data-clip");
+            if (still || !(own || clip(i))) return;
+            if (on && !v) { v = own ? document.createElement("video") : clip(i).cloneNode(); if (own) { v.src = own; v.loop = v.playsInline = v.disablePictureInPicture = true; v.tabIndex = -1; } v.muted = true; v.removeAttribute("poster"); v.preload = "auto"; v.addEventListener("playing", function () { card.classList.add("is-moving"); }); card.querySelector(".hs-thumb").appendChild(v); }
+            if (!v) return;
+            if (on) { var q = v.play(); if (q) q.catch(function () {}); } else { v.pause(); card.classList.remove("is-moving"); }
+        };
+        card.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") preview(true); });
+        card.addEventListener("pointerleave", function () { preview(false); });
     });
     panels.forEach(function (p, i) {
         var loop = p.querySelector(".hs-loop"); if (!loop) return;
@@ -51,4 +61,8 @@
         var on = wall.classList.toggle("is-paused");
         pause.setAttribute("aria-pressed", on); pause.textContent = on ? "Let the stamps move" : "Pause the stamps";
     });
+
+    // the red lines read the paper's title once, when it comes into view
+    var title = document.querySelector(".hs-title");
+    if (title && !still) { var eye = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { title.classList.add("is-reading"); eye.disconnect(); } }, { threshold: 0.6 }); eye.observe(title); }
 })();

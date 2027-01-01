@@ -21,7 +21,8 @@
     <link rel="stylesheet" href="style.css?v=19">
     <link rel="stylesheet" href="sections.css?v=25">
     <link rel="stylesheet" href="/header.css?v=2">
-    <link rel="stylesheet" href="home.css?v=1">
+    <link rel="stylesheet" href="home.css?v=3">
+    <link rel="stylesheet" href="guide.css?v=1">
 </head>
 
 <body class="home">
@@ -46,26 +47,18 @@
         </div>
     </header>
 
-    <main id="main">
+    <main id="main"><div class="akd">
 
-        <!-- Cover -->
-        <section id="top" class="cover">
-            <div class="container">
-                <div class="cover-grid">
-                    <div class="cover-text">
-                        <p class="kicker">Playable data · AI research paper analysis · Case studies</p>
-
-                        <h1>What Actually Moves the Numbers</h1>
-
-                        <p class="standfirst">
-                            A dewdrop is easy to overlook, yet it holds the whole sky.<br>
-                            Data works the same way: the smallest details often carry the whole story. Here I
-                            take business cases apart, study AI closely, and make data playable.
-                        </p>
-                    </div>
-
-                    <figure class="cover-art">
-                        <svg class="orbit" viewBox="0 0 480 420" role="img" aria-label="The AkinoDew S-and-infinity mark at the centre of six fields: AI Research, Strategy, Simulation, Data Engineering, Mathematics and Geospatial">
+        <!-- Opening: the sky at dawn, and the dewdrop that holds it upside down -->
+        <section id="top" class="dawn">
+            <div class="container dawn-grid">
+                <div>
+                    <h1>What Actually Moves the Numbers</h1>
+                    <p class="dawn-lead">A dewdrop is easy to overlook, yet it holds the whole sky.</p>
+                    <p>Data works the same way: the smallest details often carry the whole story. Here I take business cases apart, study AI closely, and make data playable.</p>
+                    <p class="dawn-what">Playable data, AI research paper analysis, case studies</p>
+                </div>
+                <figure class="dewdrop"><svg class="orbit" viewBox="0 0 480 420" role="img" aria-label="The AkinoDew S-and-infinity mark at the centre of six fields: AI Research, Strategy, Simulation, Data Engineering, Mathematics and Geospatial">
                         <circle cx="240" cy="210" r="1.1" fill="#b97446" opacity=".4"/>
                         <circle cx="229.7" cy="219.5" r="1.1" fill="#b97446" opacity=".4"/>
                         <circle cx="241.7" cy="190.3" r="1.1" fill="#b97446" opacity=".4"/>
@@ -246,17 +239,17 @@
                         <circle cx="95.8" cy="92.2" r="1.1" fill="#b97446" opacity=".4"/>
                         <circle cx="426.5" cy="199.4" r="1.1" fill="#b97446" opacity=".4"/>
                         <circle cx="109.3" cy="344.1" r="1.1" fill="#b97446" opacity=".4"/>
-                        <g transform="rotate(0 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="9s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(36 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="11s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(72 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="13s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(108 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="15s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
-                        <g transform="rotate(144 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="17s" repeatCount="indefinite" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
+                        <g transform="rotate(0 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="9s" repeatCount="1" fill="freeze" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
+                        <g transform="rotate(36 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="11s" repeatCount="1" fill="freeze" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
+                        <g transform="rotate(72 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="13s" repeatCount="1" fill="freeze" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
+                        <g transform="rotate(108 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#398880" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="15s" repeatCount="1" fill="freeze" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
+                        <g transform="rotate(144 240 210)"><ellipse cx="240" cy="210" rx="176" ry="70" fill="none" stroke="#c07b45" opacity=".42"/><circle r="4" fill="#bb653c"><animateMotion dur="17s" repeatCount="1" fill="freeze" path="M64 210a176 70 0 1 0 352 0a176 70 0 1 0 -352 0"/></circle></g>
                         <defs><radialGradient id="spark"><stop offset="0" stop-color="#fff6ea"/><stop offset=".35" stop-color="#ffc58f" stop-opacity=".9"/><stop offset="1" stop-color="#e07a3c" stop-opacity="0"/></radialGradient></defs>
                         <image href="assets/s-infinity.png" x="198" y="168" width="84" height="84"/>
                         <g class="orbit-core">
                             <path id="orbit-inf" d="M239.90 210.00 C242.84 207.39 245.87 203.91 248.99 201.92 C252.10 199.94 255.46 198.34 258.58 198.09 C261.69 197.83 265.56 198.68 267.66 200.41 C269.77 202.14 271.11 205.71 271.20 208.49 C271.28 211.26 270.10 214.85 268.17 217.07 C266.23 219.29 262.53 221.56 259.59 221.81 C256.64 222.06 253.78 220.55 250.50 218.58 C247.22 216.61 243.26 212.61 239.90 210.00 C236.53 207.39 233.50 204.92 230.31 202.93 C227.11 200.95 223.75 198.42 220.72 198.09 C217.69 197.75 214.10 199.10 212.13 200.91 C210.17 202.73 208.82 206.21 208.90 208.99 C208.99 211.77 210.59 215.30 212.64 217.57 C214.69 219.84 218.11 222.62 221.22 222.62 C224.33 222.62 228.20 219.68 231.32 217.57 C234.43 215.47 236.95 212.61 239.90 210.00 Z" fill="none" stroke="none"/>
-                            <circle r="5" fill="url(#spark)"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit-inf"/></animateMotion></circle>
-                            <circle r="3.6" fill="url(#spark)"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite"><mpath href="#orbit-inf"/></animateMotion></circle>
+                            <circle r="5" fill="url(#spark)"><animateMotion dur="4s" repeatCount="3" fill="freeze"><mpath href="#orbit-inf"/></animateMotion></circle>
+                            <circle r="3.6" fill="url(#spark)"><animateMotion dur="4s" begin="-2s" repeatCount="3" fill="freeze"><mpath href="#orbit-inf"/></animateMotion></circle>
                         </g>
                         <circle cx="240" cy="66" r="14" fill="#b4683e33"/><circle cx="240" cy="66" r="5" fill="#b4683e"/><text x="240" y="94" class="orbit-label" text-anchor="middle">AI Research</text>
                         <circle cx="376.8" cy="138" r="14" fill="#b4683e33"/><circle cx="376.8" cy="138" r="5" fill="#b4683e"/><text x="376.8" y="166" class="orbit-label" text-anchor="middle">Strategy</text>
@@ -264,44 +257,29 @@
                         <circle cx="240" cy="354" r="14" fill="#b4683e33"/><circle cx="240" cy="354" r="5" fill="#b4683e"/><text x="240" y="382" class="orbit-label" text-anchor="middle">Data Engineering</text>
                         <circle cx="103.2" cy="282" r="14" fill="#b4683e33"/><circle cx="103.2" cy="282" r="5" fill="#b4683e"/><text x="103.2" y="310" class="orbit-label" text-anchor="middle">Mathematics</text>
                         <circle cx="103.2" cy="138" r="14" fill="#b4683e33"/><circle cx="103.2" cy="138" r="5" fill="#b4683e"/><text x="103.2" y="166" class="orbit-label" text-anchor="middle">Geospatial</text>
-                        </svg>
-                    </figure>
-                </div>
-
+                        </svg></figure>
             </div>
         </section>
 
         <!-- Hook lines: every claim here comes from the page it links to -->
-        <section class="container">
-            <div class="brief">
-                <h2 class="brief-title">You know the stories. Here are the numbers.</h2>
-
-                <div class="brief-cols">
-                    <div>
-                        <p class="hook">BlackBerry’s sales had just jumped 98%. That was the moment to start again.</p>
-                        <p class="hook-more"><a href="case-studies/blackberry/">See what it did instead <span aria-hidden="true">→</span></a></p>
-                    </div>
-                    <div>
-                        <p class="hook">I rebuilt the AI design behind GPT. On a small job, an older model beat it.</p>
-                        <p class="hook-more"><a href="projects/mini-transformer/">See the race <span aria-hidden="true">→</span></a></p>
-                    </div>
-                </div>
-
-                <dl class="brief-stats">
-                    <div><dt>46%</dt><dd>fewer TVs sold, and Sony’s TV business went from loss to profit. <a href="case-studies/sony/">How&nbsp;<span aria-hidden="true">→</span></a></dd></div>
-                    <div><dt>58%</dt><dd>of Meta’s votes in 2021, held by a man who owned about 14% of it. <a href="case-studies/meta/">Who could say no?&nbsp;<span aria-hidden="true">→</span></a></dd></div>
-                    <div><dt>0.07%</dt><dd>of South Korea’s economy. That is BTS, once you stop counting the same money twice. <a href="case-studies/bts/">The sums&nbsp;<span aria-hidden="true">→</span></a></dd></div>
-                </dl>
+        <section class="stories">
+            <div class="container stories-grid">
+                <h2>You know the stories. Here are the numbers.</h2>
+                <ul>
+                    <li><p>BlackBerry’s sales had just jumped 98%. That was the moment to start again.</p> <a href="case-studies/blackberry/">See what it did instead</a></li>
+                    <li><p>I rebuilt the AI design behind GPT. On a small job, an older model beat it.</p> <a href="projects/mini-transformer/">See the race</a></li>
+                    <li><p>46% fewer TVs sold, and Sony’s TV business went from loss to profit.</p> <a href="case-studies/sony/">How</a></li>
+                    <li><p>58% of Meta’s votes in 2021, held by a man who owned about 14% of it.</p> <a href="case-studies/meta/">Who could say no?</a></li>
+                    <li><p>0.07% of South Korea’s economy. That is BTS, once you stop counting the same money twice.</p> <a href="case-studies/bts/">The sums</a></li>
+                </ul>
             </div>
         </section>
 
         <!-- About -->
-        <section id="about" class="section about2">
+        <section id="about" class="section about2 letter">
             <div class="container">
-                <div class="about2-top">
-                    <p class="kicker">About · The question behind the work</p>
-                    <h2>Every result has a cause. The work is finding it.</h2>
-                </div>
+                <h2>Every result has a cause. The work is finding it.</h2>
+                <p class="letter-sub">About: the question behind the work</p>
                 <div class="about2-grid">
                     <div class="about2-text">
                         <p class="dropcap">
@@ -329,24 +307,9 @@
                         </p>
 
                         </div>
-                    <figure class="about2-quote">
-                        <blockquote>“Not everything that can be counted counts, and not everything that counts can be counted.”</blockquote>
-                        <figcaption>William Bruce Cameron, 1963<span>Guiding principle</span></figcaption>
-                    </figure>
+                    <figure class="quote-stamp"><div><blockquote>“Not everything that can be counted counts, and not everything that counts can be counted.”</blockquote>
+                        <figcaption>William Bruce Cameron, 1963<span>Guiding principle</span></figcaption></div></figure>
                 </div>
-                <ul class="about2-pillars"><li class="p-projects"><h3><a href="projects/">Projects</a></h3><p>Built in the spirit of the field's
-                                great minds: studying their work, rebuilding it to understand
-                                it, then extending it into something of my own. Hexlah began
-                                this way, from Andrej Karpathy's USACiv renderer. The newest test
-                                the gaps a paper leaves open, as the Mini Transformer does.</p><span class="go" aria-hidden="true">See 5 projects →</span></li><li class="p-research"><h3><a href="research/">AI research papers</a></h3><p>Landmark papers read
-                                closely and critically: what was demonstrated, what was only
-                                claimed, and which research gaps remain open.</p><span class="go" aria-hidden="true">Read the analysis →</span></li><li class="p-cases"><h3><a href="case-studies/">Case studies</a></h3><p>Real business decisions taken
-                                apart in depth: the facts and pressures at the time, the options
-                                on the table, what was chosen and why, and what the numbers show
-                                happened next. Each ends with the lesson that carries over to
-                                other companies.</p><span class="go" aria-hidden="true">See 26 cases →</span></li><li class="p-skills"><h3><a href="hannah-skills/" aria-label="Hannah Skills">HannaH $kill$</a></h3><p>Open source skills for Claude Code,
-                                collected one at a time. I look for what each one is missing,
-                                close the gaps one by one, and share the result as open source.</p><span class="go" aria-hidden="true">See the skills page →</span></li></ul>
                 <p class="about2-end">The aim is understanding. The record of it grows with every case,
                             paper and build.</p>
             </div>
@@ -355,13 +318,8 @@
         <!-- Project showcase -->
         <section id="projects" class="hs hs-projects">
             <div class="container">
-                <div class="hs-top">
-                    <div><p class="kicker">Projects</p>
-                    <h2>Change the inputs, watch the consequences</h2></div>
-                    <a class="hs-all" href="projects/">See all projects <span aria-hidden="true">→</span></a>
-                </div>
                 <div class="hs-stage">
-                    <div class="hs-panel" role="tabpanel" id="hs-hackertube" aria-labelledby="hs-tab-hackertube">
+                    <div class="hs-panel" id="hs-hackertube">
                         <div class="hs-screen"><video data-seconds="90" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback
                                 src="projects/hackertube/hackertube-trailer.mp4?v=5"
                                 poster="projects/hackertube/hackertube-trailer-poster.jpg?v=5"
@@ -390,7 +348,7 @@
                         </div>
                         </div>
                     </div>
-                    <div class="hs-panel" role="tabpanel" id="hs-hexlah" aria-labelledby="hs-tab-hexlah" hidden>
+                    <div class="hs-panel" id="hs-hexlah" hidden>
                         <div class="hs-screen"><video data-seconds="84" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback
                                 src="projects/hexlah/hexlah-trailer.mp4?v=2"
                                 poster="projects/hexlah/hexlah-trailer-poster.jpg?v=2"
@@ -417,7 +375,7 @@
                         </div>
                         </div>
                     </div>
-                    <div class="hs-panel" role="tabpanel" id="hs-coffee" aria-labelledby="hs-tab-coffee" hidden>
+                    <div class="hs-panel" id="hs-coffee" hidden>
                         <div class="hs-screen"><a class="hs-pic hs-pic-coffee" href="https://dewpoint-analytics.github.io/coffee-strategy-app/" target="_blank" rel="noopener"><img src="assets/coffee-strategy-card-tall.jpg" alt="What 15 runs taught me: pricing, staffing and expansion tested in Coffee Shop Inc., beside a latte in a green ribbed mug" width="1774" height="998" loading="lazy" ></a></div>
                         <div class="hs-text">
                         <h3 class="paper-title">Coffee Strategy App</h3>
@@ -431,7 +389,7 @@
                         </div>
                         </div>
                     </div>
-                    <div class="hs-panel" role="tabpanel" id="hs-myrasa2" aria-labelledby="hs-tab-myrasa2" hidden>
+                    <div class="hs-panel" id="hs-myrasa2" hidden>
                         <div class="hs-screen"><video data-seconds="55" controlslist="nodownload noremoteplayback" disablepictureinpicture disableremoteplayback
                                 src="projects/myrasa2/myrasa2-trailer.mp4?v=2"
                                 poster="projects/myrasa2/myrasa2-trailer-poster.jpg?v=2"
@@ -459,11 +417,11 @@
                         </div>
                         </div>
                     </div>
-                    <div class="hs-panel" role="tabpanel" id="hs-mini-transformer" aria-labelledby="hs-tab-mini-transformer" hidden>
+                    <div class="hs-panel" id="hs-mini-transformer" hidden>
                         <div class="hs-screen"><a class="hs-pic hs-pic-mini-transformer" href="projects/mini-transformer/"><img src="projects/mini-transformer/attention-card.svg?v=2" alt="Real attention map: to write 2026-03-03 the model looks at 2026, March and 3rd in the messy input" width="960" height="480" loading="lazy" ></a></div>
                         <div class="hs-text">
                         <h3 class="paper-title">Mini Transformer</h3>
-                        <p class="paper-meta">AI/ML model · built with Claude Code</p>
+                        <p class="paper-meta">AI/ML model, built with Claude Code</p>
                         <p class="project-hook"><span>I built the design behind GPT.</span> <span>An older model beat it, 99.9% to 96.4%.</span></p>
                         <p class="project-more">The job: turning messy dates into clean data. Pairing either one with plain rules left zero silent errors.</p>
 
@@ -475,12 +433,39 @@
                         </div>
                     </div>
                 </div>
-                <div class="hs-tabs" role="tablist" aria-label="Choose a project">
-                    <button type="button" role="tab" id="hs-tab-hackertube" aria-controls="hs-hackertube" aria-selected="true"><img src="assets/home/hackertube-still.jpg" alt="" width="320" height="180" loading="lazy"><span>HackerTube.AI</span></button>
-                    <button type="button" role="tab" id="hs-tab-hexlah" aria-controls="hs-hexlah" aria-selected="false" tabindex="-1"><img src="assets/home/hexlah-still.jpg" alt="" width="320" height="180" loading="lazy"><span>Hexlah</span></button>
-                    <button type="button" role="tab" id="hs-tab-coffee" aria-controls="hs-coffee" aria-selected="false" tabindex="-1"><img src="assets/coffee-strategy-card-tall.jpg" alt="" width="320" height="180" loading="lazy"><span>Coffee Strategy App</span></button>
-                    <button type="button" role="tab" id="hs-tab-myrasa2" aria-controls="hs-myrasa2" aria-selected="false" tabindex="-1"><img src="assets/home/myrasa2-still.jpg" alt="" width="320" height="180" loading="lazy"><span>MyRasa2</span></button>
-                    <button type="button" role="tab" id="hs-tab-mini-transformer" aria-controls="hs-mini-transformer" aria-selected="false" tabindex="-1"><img src="projects/mini-transformer/mini-transformer-trailer-poster.jpg" alt="" width="320" height="180" loading="lazy"><span>Mini Transformer</span></button>
+                <div class="hs-next"><h2 id="hs-next">Five projects. Pick what plays next.</h2> <a class="hs-all" href="projects/">See all projects</a>
+                <p>I study the work of the field’s great minds, rebuild it to understand it, then extend it into something of my own.</p></div>
+                <div class="hs-cards" role="group" aria-labelledby="hs-next">
+                    <button type="button" class="hs-card hs-card-hackertube" data-panel="hs-hackertube" hidden>
+                        <span class="hs-thumb"><img src="assets/home/hackertube-still.jpg" alt="" width="640" height="360" loading="lazy"></span>
+                        <span class="hs-card-text"><span class="hs-card-name">HackerTube.AI</span><span class="hs-card-meta">AI learning roadmap</span>
+                        <span class="hs-card-hook">7,800 AI videos.</span>
+                        <span class="hs-card-go">Which one to watch?</span></span>
+                    </button>
+                    <button type="button" class="hs-card hs-card-hexlah" data-panel="hs-hexlah">
+                        <span class="hs-thumb"><img src="assets/home/hexlah-still.jpg" alt="" width="640" height="360" loading="lazy"></span>
+                        <span class="hs-card-text"><span class="hs-card-name">Hexlah</span><span class="hs-card-meta">Economic atlas of Malaysia</span>
+                        <span class="hs-card-hook">Per person, Bintulu out&#8209;earns KL 3:1.</span>
+                        <span class="hs-card-go">See why</span></span>
+                    </button>
+                    <button type="button" class="hs-card hs-card-coffee" data-panel="hs-coffee">
+                        <span class="hs-thumb"><img src="assets/coffee-strategy-card-tall.jpg" alt="" width="640" height="360" loading="lazy"></span>
+                        <span class="hs-card-text"><span class="hs-card-name">Coffee Strategy App</span><span class="hs-card-meta">Business strategy simulation</span>
+                        <span class="hs-card-hook">I hired one extra person.</span>
+                        <span class="hs-card-go">See what it cost me</span></span>
+                    </button>
+                    <button type="button" class="hs-card hs-card-myrasa2" data-panel="hs-myrasa2">
+                        <span class="hs-thumb"><img src="assets/home/myrasa2-still.jpg" alt="" width="640" height="360" loading="lazy"></span>
+                        <span class="hs-card-text"><span class="hs-card-name">MyRasa2</span><span class="hs-card-meta">Smart retail, hypothetical data</span>
+                        <span class="hs-card-hook">Queues 43% shorter.</span>
+                        <span class="hs-card-go">See what sales did</span></span>
+                    </button>
+                    <button type="button" class="hs-card hs-card-mini-transformer" data-panel="hs-mini-transformer" data-clip="assets/home/mini-transformer-loop.mp4">
+                        <span class="hs-thumb"><img src="assets/home/mini-transformer-still.jpg" alt="" width="640" height="360" loading="lazy"></span>
+                        <span class="hs-card-text"><span class="hs-card-name">Mini Transformer</span><span class="hs-card-meta">AI/ML model</span>
+                        <span class="hs-card-hook">I built the design behind GPT.</span>
+                        <span class="hs-card-go">See what beat it</span></span>
+                    </button>
                 </div>
                 <p class="hs-note">© 2026 AkinoDew. All rights reserved.</p>
             </div>
@@ -489,17 +474,12 @@
         <!-- Paper showcase -->
         <section id="research" class="hs hs-research">
             <div class="container">
-                <div class="hs-top">
-                    <div><p class="kicker">AI research papers</p>
-                    <h2>Where the paper ends, the work begins</h2></div>
-                    <a class="hs-all" href="research/">See all paper analyses <span aria-hidden="true">→</span></a>
-                </div>
-                <h3 class="hs-title"><a href="research/attention-is-all-you-need.html" aria-label="Attention Is All You Need">
-                    <svg viewBox="-6 0 1172 352" aria-hidden="true"><g class="att att-0"><path d="M209 222 C209 127 490 127 490 222" stroke-width="7"/><path d="M209 222 C209 94 619 94 619 222" stroke-width="4"/><path d="M209 222 C209 50 795 50 795 222" stroke-width="3"/><path d="M209 222 C209 -11 1038 -11 1038 222" stroke-width="2.5"/><circle cx="209" cy="222" r="8"/></g><g class="att att-1"><path d="M490 222 C490 127 209 127 209 222" stroke-width="4"/><path d="M490 222 C490 165 619 165 619 222" stroke-width="2.5"/><path d="M490 222 C490 121 795 121 795 222" stroke-width="7"/><path d="M490 222 C490 60 1038 60 1038 222" stroke-width="4"/><circle cx="490" cy="222" r="8"/></g><g class="att att-2"><path d="M619 222 C619 94 209 94 209 222" stroke-width="2.5"/><path d="M619 222 C619 165 490 165 490 222" stroke-width="7"/><path d="M619 222 C619 154 795 154 795 222" stroke-width="3"/><path d="M619 222 C619 92 1038 92 1038 222" stroke-width="2.5"/><circle cx="619" cy="222" r="8"/></g><g class="att att-3"><path d="M795 222 C795 50 209 50 209 222" stroke-width="4"/><path d="M795 222 C795 121 490 121 490 222" stroke-width="3"/><path d="M795 222 C795 154 619 154 619 222" stroke-width="2.5"/><path d="M795 222 C795 137 1038 137 1038 222" stroke-width="4"/><circle cx="795" cy="222" r="8"/></g><g class="att att-4"><path d="M1038 222 C1038 -11 209 -11 209 222" stroke-width="2.5"/><path d="M1038 222 C1038 60 490 60 490 222" stroke-width="7"/><path d="M1038 222 C1038 92 619 92 619 222" stroke-width="4"/><path d="M1038 222 C1038 137 795 137 795 222" stroke-width="3"/><circle cx="1038" cy="222" r="8"/></g><text class="att-word att-w0" x="0" y="322" textLength="418" lengthAdjust="spacingAndGlyphs">Attention</text><text class="att-word att-w1" x="455" y="322" textLength="70" lengthAdjust="spacingAndGlyphs">Is</text><text class="att-word att-w2" x="563" y="322" textLength="112" lengthAdjust="spacingAndGlyphs">All</text><text class="att-word att-w3" x="712" y="322" textLength="166" lengthAdjust="spacingAndGlyphs">You</text><text class="att-word att-w4" x="915" y="322" textLength="245" lengthAdjust="spacingAndGlyphs">Need</text></svg></a></h3>
+                <h2 class="hs-title"><a href="research/attention-is-all-you-need.html" aria-label="Attention Is All You Need">
+                    <svg viewBox="-6 0 1172 352" aria-hidden="true"><g class="att att-0"><path d="M209 222 C209 127 490 127 490 222" stroke-width="7"/><path d="M209 222 C209 94 619 94 619 222" stroke-width="4"/><path d="M209 222 C209 50 795 50 795 222" stroke-width="3"/><path d="M209 222 C209 -11 1038 -11 1038 222" stroke-width="2.5"/><circle cx="209" cy="222" r="8"/></g><g class="att att-1"><path d="M490 222 C490 127 209 127 209 222" stroke-width="4"/><path d="M490 222 C490 165 619 165 619 222" stroke-width="2.5"/><path d="M490 222 C490 121 795 121 795 222" stroke-width="7"/><path d="M490 222 C490 60 1038 60 1038 222" stroke-width="4"/><circle cx="490" cy="222" r="8"/></g><g class="att att-2"><path d="M619 222 C619 94 209 94 209 222" stroke-width="2.5"/><path d="M619 222 C619 165 490 165 490 222" stroke-width="7"/><path d="M619 222 C619 154 795 154 795 222" stroke-width="3"/><path d="M619 222 C619 92 1038 92 1038 222" stroke-width="2.5"/><circle cx="619" cy="222" r="8"/></g><g class="att att-3"><path d="M795 222 C795 50 209 50 209 222" stroke-width="4"/><path d="M795 222 C795 121 490 121 490 222" stroke-width="3"/><path d="M795 222 C795 154 619 154 619 222" stroke-width="2.5"/><path d="M795 222 C795 137 1038 137 1038 222" stroke-width="4"/><circle cx="795" cy="222" r="8"/></g><g class="att att-4"><path d="M1038 222 C1038 -11 209 -11 209 222" stroke-width="2.5"/><path d="M1038 222 C1038 60 490 60 490 222" stroke-width="7"/><path d="M1038 222 C1038 92 619 92 619 222" stroke-width="4"/><path d="M1038 222 C1038 137 795 137 795 222" stroke-width="3"/><circle cx="1038" cy="222" r="8"/></g><text class="att-word att-w0" x="209" y="316" text-anchor="middle">Attention</text><text class="att-word att-w1" x="485" y="316" text-anchor="middle">Is</text><text class="att-word att-w2" x="621" y="316" text-anchor="middle">All</text><text class="att-word att-w3" x="802" y="316" text-anchor="middle">You</text><text class="att-word att-w4" x="1038" y="316" text-anchor="middle">Need</text></svg></a></h2>
                 <div class="hs-paper">
-                    <a class="hs-page" href="research/attention-is-all-you-need.html" tabindex="-1" aria-hidden="true"><img src="research/covers/attention-is-all-you-need.jpg" alt="" loading="lazy"></a>
                     <div>
-                        <p class="hs-meta">Ashish Vaswani, Noam Shazeer, Niki Parmar, +5 authors · Jun 2017</p>
+                        <p class="hs-why">Landmark papers, read closely and critically: what was demonstrated, what was only claimed, and which research gaps remain open.</p>
+                        <p class="hs-meta">Ashish Vaswani, Noam Shazeer, Niki Parmar, and 5 others, June 2017</p>
                         <p class="hs-lead">Introduces the Transformer, a translation model built only on attention, with no recurrence or convolution. It beat every earlier English-German result by over 2 BLEU and set a new single-model best for English-French, at a fraction of the training cost.</p>
                         <p class="actions"><a class="btn hs-go" href="research/attention-is-all-you-need.html">Read the analysis</a> <a class="btn hs-alt" href="projects/mini-transformer/">See the one I built</a></p>
                     </div>
@@ -509,18 +489,11 @@
 
         <!-- Case showcase -->
         <section id="case-studies" class="hs hs-cases">
-            <div class="container">
-                <div class="hs-top">
-                    <div><p class="kicker">Case studies</p>
-                    <h2>Test decisions against the facts available at the time</h2></div>
-                    <a class="hs-all" href="case-studies/">See all 26 case studies <span aria-hidden="true">→</span></a>
-                </div>
-            </div>
             <div class="hs-wall">
             <div class="hs-row hs-left"><ul><li><a class="hs-stamp" href="case-studies/huawei/"><img src="assets/stamps/huawei.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2012</b><span class="hs-name">Huawei</span><span class="hs-q">Giving up other people's phones</span></a></li><li><a class="hs-stamp" href="case-studies/ryanair/"><img src="assets/stamps/ryanair.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">1986</b><span class="hs-name">Ryanair</span><span class="hs-q">A cheap fare before cheap costs</span></a></li><li><a class="hs-stamp" href="case-studies/flip-factory/"><img src="assets/stamps/flip-factory.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2014</b><span class="hs-name">Flip Factory</span><span class="hs-q">Full classes, thin profit</span></a></li><li><a class="hs-stamp" href="case-studies/myrasa/"><img src="assets/stamps/myrasa.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2026</b><span class="hs-name">MyRasa SmartMart</span><span class="hs-q">Machines to count, people to help</span></a></li><li><a class="hs-stamp" href="case-studies/nano-ganesh/"><img src="assets/stamps/nano-ganesh.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2023</b><span class="hs-name">Nano Ganesh</span><span class="hs-q">A small price, a big doubt</span></a></li><li><a class="hs-stamp" href="case-studies/boat/"><img src="assets/stamps/boat.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2022</b><span class="hs-name">boAt</span><span class="hs-q">Rented growth and earned growth</span></a></li><li><a class="hs-stamp" href="case-studies/nipo/"><img src="assets/stamps/nipo.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">Nipo</span><span class="hs-q">When to stop looking</span></a></li><li><a class="hs-stamp" href="case-studies/medfirstindia/"><img src="assets/stamps/medfirstindia.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2018</b><span class="hs-name">MedfirstIndia</span><span class="hs-q">Would the data have saved it?</span></a></li><li><a class="hs-stamp" href="case-studies/silver-bird/"><img src="assets/stamps/silver-bird.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2012</b><span class="hs-name">Silver Bird</span><span class="hs-q">Check the warehouse, not the papers</span></a></li><li><a class="hs-stamp" href="case-studies/bts/"><img src="assets/stamps/bts.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">BTS</span><span class="hs-q">Fund the stage, not the star</span></a></li><li><a class="hs-stamp" href="case-studies/hisense/"><img src="assets/stamps/hisense.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2026</b><span class="hs-name">Hisense</span><span class="hs-q">Earn the price before the volume</span></a></li><li><a class="hs-stamp" href="case-studies/avalanche/"><img src="assets/stamps/avalanche.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2011</b><span class="hs-name">Avalanche</span><span class="hs-q">How much to make before it snows</span></a></li><li><a class="hs-stamp" href="case-studies/meta/"><img src="assets/stamps/meta.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">Meta</span><span class="hs-q">Who is allowed to say no?</span></a></li></ul><ul aria-hidden="true"><li><a class="hs-stamp" href="case-studies/huawei/" tabindex=-1><img src="assets/stamps/huawei.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2012</b><span class="hs-name">Huawei</span><span class="hs-q">Giving up other people's phones</span></a></li><li><a class="hs-stamp" href="case-studies/ryanair/" tabindex=-1><img src="assets/stamps/ryanair.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">1986</b><span class="hs-name">Ryanair</span><span class="hs-q">A cheap fare before cheap costs</span></a></li><li><a class="hs-stamp" href="case-studies/flip-factory/" tabindex=-1><img src="assets/stamps/flip-factory.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2014</b><span class="hs-name">Flip Factory</span><span class="hs-q">Full classes, thin profit</span></a></li><li><a class="hs-stamp" href="case-studies/myrasa/" tabindex=-1><img src="assets/stamps/myrasa.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2026</b><span class="hs-name">MyRasa SmartMart</span><span class="hs-q">Machines to count, people to help</span></a></li><li><a class="hs-stamp" href="case-studies/nano-ganesh/" tabindex=-1><img src="assets/stamps/nano-ganesh.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2023</b><span class="hs-name">Nano Ganesh</span><span class="hs-q">A small price, a big doubt</span></a></li><li><a class="hs-stamp" href="case-studies/boat/" tabindex=-1><img src="assets/stamps/boat.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2022</b><span class="hs-name">boAt</span><span class="hs-q">Rented growth and earned growth</span></a></li><li><a class="hs-stamp" href="case-studies/nipo/" tabindex=-1><img src="assets/stamps/nipo.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">Nipo</span><span class="hs-q">When to stop looking</span></a></li><li><a class="hs-stamp" href="case-studies/medfirstindia/" tabindex=-1><img src="assets/stamps/medfirstindia.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2018</b><span class="hs-name">MedfirstIndia</span><span class="hs-q">Would the data have saved it?</span></a></li><li><a class="hs-stamp" href="case-studies/silver-bird/" tabindex=-1><img src="assets/stamps/silver-bird.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2012</b><span class="hs-name">Silver Bird</span><span class="hs-q">Check the warehouse, not the papers</span></a></li><li><a class="hs-stamp" href="case-studies/bts/" tabindex=-1><img src="assets/stamps/bts.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">BTS</span><span class="hs-q">Fund the stage, not the star</span></a></li><li><a class="hs-stamp" href="case-studies/hisense/" tabindex=-1><img src="assets/stamps/hisense.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2026</b><span class="hs-name">Hisense</span><span class="hs-q">Earn the price before the volume</span></a></li><li><a class="hs-stamp" href="case-studies/avalanche/" tabindex=-1><img src="assets/stamps/avalanche.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2011</b><span class="hs-name">Avalanche</span><span class="hs-q">How much to make before it snows</span></a></li><li><a class="hs-stamp" href="case-studies/meta/" tabindex=-1><img src="assets/stamps/meta.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">Meta</span><span class="hs-q">Who is allowed to say no?</span></a></li></ul></div>
+            <div class="container hs-mid"><div class="hs-mid-text"><h2>26 decisions, each stamped with its year</h2><p>Real business decisions taken apart: the facts and pressures at the time, the options on the table, what was chosen and why.</p></div><div><a class="btn hs-go" href="case-studies/">Open the case studies</a> <button type="button" class="hs-pause" aria-pressed="false">Pause the stamps</button></div></div>
             <div class="hs-row hs-right"><ul><li><a class="hs-stamp" href="case-studies/blackberry/"><img src="assets/stamps/blackberry.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2008</b><span class="hs-name">BlackBerry</span><span class="hs-q">The rebuild that started late</span></a></li><li><a class="hs-stamp" href="case-studies/zisco/"><img src="assets/stamps/zisco.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2007</b><span class="hs-name">ZISCo</span><span class="hs-q">A strong plan built on one product</span></a></li><li><a class="hs-stamp" href="case-studies/decathlon/"><img src="assets/stamps/decathlon.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2013</b><span class="hs-name">Decathlon</span><span class="hs-q">Only its own brands on the shelf</span></a></li><li><a class="hs-stamp" href="case-studies/storrowed/"><img src="assets/stamps/storrowed.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2024</b><span class="hs-name">Storrowed</span><span class="hs-q">Count first, then ask the AI</span></a></li><li><a class="hs-stamp" href="case-studies/trussell-trust/"><img src="assets/stamps/trussell-trust.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2016</b><span class="hs-name">Trussell Trust</span><span class="hs-q">What a quiet map hides</span></a></li><li><a class="hs-stamp" href="case-studies/neeuro/"><img src="assets/stamps/neeuro.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2016</b><span class="hs-name">Neeuro</span><span class="hs-q">Is it the headband or the game?</span></a></li><li><a class="hs-stamp" href="case-studies/dropbox/"><img src="assets/stamps/dropbox.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2020</b><span class="hs-name">Dropbox</span><span class="hs-q">Many users, few customers</span></a></li><li><a class="hs-stamp" href="case-studies/webtoon/"><img src="assets/stamps/webtoon.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2022</b><span class="hs-name">WEBTOON</span><span class="hs-q">Win the reader before the screen</span></a></li><li><a class="hs-stamp" href="case-studies/ravens-sun/"><img src="assets/stamps/ravens-sun.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2015</b><span class="hs-name">Raven’s Sun</span><span class="hs-q">Sell the day, not the kilometre</span></a></li><li><a class="hs-stamp" href="case-studies/mabe/"><img src="assets/stamps/mabe.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2012</b><span class="hs-name">Mabe</span><span class="hs-q">Lessons that stopped at the border</span></a></li><li><a class="hs-stamp" href="case-studies/caesars/"><img src="assets/stamps/caesars.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2014</b><span class="hs-name">Caesars</span><span class="hs-q">Let the workers hold the pen</span></a></li><li><a class="hs-stamp" href="case-studies/hm/"><img src="assets/stamps/hm.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">H&amp;M</span><span class="hs-q">One answer in every language</span></a></li><li><a class="hs-stamp" href="case-studies/sony/"><img src="assets/stamps/sony.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2017</b><span class="hs-name">Sony</span><span class="hs-q">The courage to sell fewer</span></a></li></ul><ul aria-hidden="true"><li><a class="hs-stamp" href="case-studies/blackberry/" tabindex=-1><img src="assets/stamps/blackberry.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2008</b><span class="hs-name">BlackBerry</span><span class="hs-q">The rebuild that started late</span></a></li><li><a class="hs-stamp" href="case-studies/zisco/" tabindex=-1><img src="assets/stamps/zisco.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2007</b><span class="hs-name">ZISCo</span><span class="hs-q">A strong plan built on one product</span></a></li><li><a class="hs-stamp" href="case-studies/decathlon/" tabindex=-1><img src="assets/stamps/decathlon.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2013</b><span class="hs-name">Decathlon</span><span class="hs-q">Only its own brands on the shelf</span></a></li><li><a class="hs-stamp" href="case-studies/storrowed/" tabindex=-1><img src="assets/stamps/storrowed.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2024</b><span class="hs-name">Storrowed</span><span class="hs-q">Count first, then ask the AI</span></a></li><li><a class="hs-stamp" href="case-studies/trussell-trust/" tabindex=-1><img src="assets/stamps/trussell-trust.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2016</b><span class="hs-name">Trussell Trust</span><span class="hs-q">What a quiet map hides</span></a></li><li><a class="hs-stamp" href="case-studies/neeuro/" tabindex=-1><img src="assets/stamps/neeuro.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2016</b><span class="hs-name">Neeuro</span><span class="hs-q">Is it the headband or the game?</span></a></li><li><a class="hs-stamp" href="case-studies/dropbox/" tabindex=-1><img src="assets/stamps/dropbox.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2020</b><span class="hs-name">Dropbox</span><span class="hs-q">Many users, few customers</span></a></li><li><a class="hs-stamp" href="case-studies/webtoon/" tabindex=-1><img src="assets/stamps/webtoon.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2022</b><span class="hs-name">WEBTOON</span><span class="hs-q">Win the reader before the screen</span></a></li><li><a class="hs-stamp" href="case-studies/ravens-sun/" tabindex=-1><img src="assets/stamps/ravens-sun.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2015</b><span class="hs-name">Raven’s Sun</span><span class="hs-q">Sell the day, not the kilometre</span></a></li><li><a class="hs-stamp" href="case-studies/mabe/" tabindex=-1><img src="assets/stamps/mabe.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2012</b><span class="hs-name">Mabe</span><span class="hs-q">Lessons that stopped at the border</span></a></li><li><a class="hs-stamp" href="case-studies/caesars/" tabindex=-1><img src="assets/stamps/caesars.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2014</b><span class="hs-name">Caesars</span><span class="hs-q">Let the workers hold the pen</span></a></li><li><a class="hs-stamp" href="case-studies/hm/" tabindex=-1><img src="assets/stamps/hm.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2021</b><span class="hs-name">H&amp;M</span><span class="hs-q">One answer in every language</span></a></li><li><a class="hs-stamp" href="case-studies/sony/" tabindex=-1><img src="assets/stamps/sony.webp" width="792" height="590" alt="" loading=lazy><b class="hs-year">2017</b><span class="hs-name">Sony</span><span class="hs-q">The courage to sell fewer</span></a></li></ul></div>
             </div>
-            <div class="container"><button type="button" class="hs-pause" aria-pressed="false">Pause the stamps</button></div>
         </section>
 
         <section class="hs hs-hannah">
@@ -530,7 +503,7 @@
                     <img src="assets/hannah-skills.gif" width="1500" height="480" loading="lazy" alt="HannaH $kill$. Small skills. Deep thinking. Real work. A white kitten walks along the name after a red butterfly.">
                 </picture></a>
                 <div><p>A growing collection of AI agent skills for engineering, research, strategy, and disciplined problem-solving.</p>
-                <a class="hs-all" href="hannah-skills/" aria-label="See Hannah Skills">See HannaH $kill$ <span aria-hidden="true">→</span></a></div>
+                <a class="hs-all" href="hannah-skills/" aria-label="See Hannah Skills">See HannaH $kill$</a></div>
             </div>
         </section>
 
@@ -543,7 +516,6 @@
                     </div>
 
                     <div class="nudge-body">
-                        <p class="kicker">Contact</p>
                         <h2>Psst, want to build something together?</h2>
                         <p class="nudge-line">Drop your email and a line about your idea. I'll get back to you.</p>
 
@@ -566,7 +538,7 @@
             </div>
         </section>
 
-    </main>
+    </div></main>
 
     <!-- Website total (own counter): every open, play and scan across the homepage and every project, below Contact -->
     <section class="site-stats" aria-label="AkinoDew website view counts">
@@ -584,7 +556,7 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>AkinoDew · What Actually Moves the Numbers · © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
+            <p>What Actually Moves the Numbers. © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
             <a href="#top">Back to top</a>
         </div>
     </footer>
@@ -599,6 +571,6 @@
     <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
     <script src="site.js?v=1"></script>
     <script src="/player.js?v=1"></script>
-    <script src="home.js?v=1"></script>
+    <script src="home.js?v=3"></script>
 </body>
 </html>
