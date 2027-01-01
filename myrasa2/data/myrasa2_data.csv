@@ -1,0 +1,1009 @@
+record_id,month,month_name,scenario,signal,outlet_id,outlet_name,region,store_type,segment,app_sessions,promo_redemption_pct,footfall,conversion_pct,avg_basket_rm,self_checkout_pct,avg_wait_min,repeat_rate_pct,nps,complaints,system_uptime_pct,staff_trained_pct,competitor_pressure,sales_rm
+R0001,2026-01,January,Normal,Grey,OUT01,Cheras,Central,SmartStore,Young families,1621,19.7,3367,68.3,155.29,36.0,3.3,56.5,44,0,100.0,88.9,57,357114.36
+R0002,2026-01,January,Normal,Grey,OUT01,Cheras,Central,SmartStore,Working professionals,1906,28.4,3028,76.2,106.37,41.2,3.3,58.2,51,4,100.0,88.9,57,245431.33
+R0003,2026-01,January,Normal,Grey,OUT01,Cheras,Central,SmartStore,University students,1574,31.3,2104,74.8,47.51,52.3,3.2,58.8,45,1,100.0,88.9,57,74770.86
+R0004,2026-01,January,Normal,Grey,OUT01,Cheras,Central,SmartStore,Older shoppers,609,14.1,2177,73.8,85.85,22.1,3.7,53.1,46,3,100.0,88.9,57,137928.84
+R0005,2026-02,February,Festive,Green,OUT01,Cheras,Central,SmartStore,Young families,1708,28.4,3855,82.2,184.34,34.1,4.5,66.1,46,2,97.9,81.7,29,584138.44
+R0006,2026-02,February,Festive,Green,OUT01,Cheras,Central,SmartStore,Working professionals,2833,35.9,3809,77.7,129.21,41.2,3.9,65.3,46,2,97.9,81.7,29,382409.01
+R0007,2026-02,February,Festive,Green,OUT01,Cheras,Central,SmartStore,University students,1941,45.1,3023,73.9,52.61,47.2,4.5,60.5,51,1,97.9,81.7,29,117530.58
+R0008,2026-02,February,Festive,Green,OUT01,Cheras,Central,SmartStore,Older shoppers,661,16.4,2324,72.5,100.59,22.4,4.6,59.3,49,5,97.9,81.7,29,169484.09
+R0009,2026-03,March,Festive,Green,OUT01,Cheras,Central,SmartStore,Young families,1759,31.9,3629,72.3,178.89,37.3,4.3,64.2,47,4,98.3,86.0,53,469365.68
+R0010,2026-03,March,Festive,Green,OUT01,Cheras,Central,SmartStore,Working professionals,3037,35.6,4115,72.3,119.05,39.0,4.9,59.3,36,7,98.3,86.0,53,354191.01
+R0011,2026-03,March,Festive,Green,OUT01,Cheras,Central,SmartStore,University students,2013,40.6,3033,71.3,56.59,58.4,3.6,57.1,52,4,98.3,86.0,53,122377.52
+R0012,2026-03,March,Festive,Green,OUT01,Cheras,Central,SmartStore,Older shoppers,613,17.0,2552,73.1,102.34,24.5,5.0,55.8,47,5,98.3,86.0,53,190916.5
+R0013,2026-04,April,Normal,Grey,OUT01,Cheras,Central,SmartStore,Young families,1565,26.6,3108,71.5,146.59,37.8,3.0,60.2,36,2,98.0,97.7,50,325755.23
+R0014,2026-04,April,Normal,Grey,OUT01,Cheras,Central,SmartStore,Working professionals,1819,30.8,2620,69.8,98.04,44.7,2.8,55.1,49,2,98.0,97.7,50,179291.63
+R0015,2026-04,April,Normal,Grey,OUT01,Cheras,Central,SmartStore,University students,1843,33.3,2043,72.5,42.34,50.2,3.1,63.0,41,0,98.0,97.7,50,62712.95
+R0016,2026-04,April,Normal,Grey,OUT01,Cheras,Central,SmartStore,Older shoppers,509,12.8,2120,68.3,84.89,25.6,3.4,56.5,43,2,98.0,97.7,50,122917.32
+R0017,2026-05,May,Normal,Grey,OUT01,Cheras,Central,SmartStore,Young families,1790,29.0,3295,71.5,145.73,31.3,3.5,67.7,47,7,98.9,88.4,24,343328.95
+R0018,2026-05,May,Normal,Grey,OUT01,Cheras,Central,SmartStore,Working professionals,2018,28.5,2982,73.0,108.72,43.5,3.1,65.0,38,0,98.9,88.4,24,236668.22
+R0019,2026-05,May,Normal,Grey,OUT01,Cheras,Central,SmartStore,University students,1639,33.1,1938,64.2,44.52,44.9,3.1,60.0,46,0,98.9,88.4,24,55391.61
+R0020,2026-05,May,Normal,Grey,OUT01,Cheras,Central,SmartStore,Older shoppers,549,13.8,1906,68.1,86.82,22.3,3.7,60.0,45,2,98.9,88.4,24,112691.14
+R0021,2026-06,June,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,Young families,1444,24.1,2400,68.7,120.9,30.7,2.5,65.8,38,2,99.0,89.8,43,199339.92
+R0022,2026-06,June,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,Working professionals,1790,24.5,2524,65.3,93.3,46.3,2.9,54.2,45,3,99.0,89.8,43,153774.45
+R0023,2026-06,June,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,University students,1320,32.9,1732,70.5,44.82,47.6,2.5,57.3,50,1,99.0,89.8,43,54727.91
+R0024,2026-06,June,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,Older shoppers,459,13.8,1493,68.0,80.25,23.8,3.4,61.4,42,1,99.0,89.8,43,81473.01
+R0025,2026-07,July,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,Young families,1701,20.8,3176,72.3,149.94,41.0,3.0,60.0,44,1,98.1,85.8,75,344299.43
+R0026,2026-07,July,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,Working professionals,1828,28.7,2773,73.5,101.95,45.7,3.1,52.3,43,0,98.1,85.8,75,207789.9
+R0027,2026-07,July,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,University students,1401,37.5,1674,70.0,46.91,40.6,3.0,57.5,44,2,98.1,85.8,75,54969.14
+R0028,2026-07,July,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,Older shoppers,536,13.1,1917,72.1,86.86,22.5,2.9,54.5,41,1,98.1,85.8,75,120054.16
+R0029,2026-08,August,Normal,Grey,OUT01,Cheras,Central,SmartStore,Young families,1467,18.4,3161,71.5,141.84,34.4,3.7,58.1,44,5,98.0,94.4,50,320574.71
+R0030,2026-08,August,Normal,Grey,OUT01,Cheras,Central,SmartStore,Working professionals,2115,34.6,2821,69.6,95.24,41.5,3.1,57.9,53,3,98.0,94.4,50,186995.74
+R0031,2026-08,August,Normal,Grey,OUT01,Cheras,Central,SmartStore,University students,1561,32.3,2127,79.7,49.66,45.9,3.5,61.0,45,1,98.0,94.4,50,84184.58
+R0032,2026-08,August,Normal,Grey,OUT01,Cheras,Central,SmartStore,Older shoppers,524,12.8,2123,71.9,74.24,24.3,3.2,58.9,42,0,98.0,94.4,50,113322.68
+R0033,2026-09,September,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,Young families,1026,18.8,2409,66.5,131.6,38.7,2.7,63.0,38,6,97.4,91.4,48,210821.23
+R0034,2026-09,September,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,Working professionals,1488,27.6,2474,69.0,89.39,34.2,2.3,58.0,40,0,97.4,91.4,48,152594.09
+R0035,2026-09,September,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,University students,1382,34.3,1748,64.0,41.22,51.8,2.3,58.7,46,1,97.4,91.4,48,46113.64
+R0036,2026-09,September,School holiday (start),Red,OUT01,Cheras,Central,SmartStore,Older shoppers,475,13.6,1583,62.4,77.6,20.3,2.8,57.5,43,2,97.4,91.4,48,76652.66
+R0037,2026-10,October,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,Young families,1696,23.0,2719,66.2,148.74,34.0,3.0,66.4,44,0,98.9,100.0,32,267728.73
+R0038,2026-10,October,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,Working professionals,1940,25.9,2792,69.8,103.52,53.1,3.1,61.2,48,0,98.9,100.0,32,201741.43
+R0039,2026-10,October,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,University students,1389,35.1,1892,71.0,47.18,55.3,3.1,54.1,46,2,98.9,100.0,32,63377.84
+R0040,2026-10,October,School holiday (recovery),Amber,OUT01,Cheras,Central,SmartStore,Older shoppers,683,12.9,1931,65.4,78.0,25.9,3.2,62.4,51,3,98.9,100.0,32,98504.17
+R0041,2026-11,November,Festive,Green,OUT01,Cheras,Central,SmartStore,Young families,2413,26.3,4329,75.1,176.61,35.7,4.4,59.2,50,5,97.4,93.3,56,574173.06
+R0042,2026-11,November,Festive,Green,OUT01,Cheras,Central,SmartStore,Working professionals,2716,34.8,4268,76.1,122.17,39.2,4.5,60.0,52,7,97.4,93.3,56,396801.81
+R0043,2026-11,November,Festive,Green,OUT01,Cheras,Central,SmartStore,University students,2105,45.3,2674,72.8,54.37,52.5,4.3,56.9,49,0,97.4,93.3,56,105840.56
+R0044,2026-11,November,Festive,Green,OUT01,Cheras,Central,SmartStore,Older shoppers,628,16.2,2422,79.3,96.14,19.0,4.3,57.2,45,3,97.4,93.3,56,184650.91
+R0045,2026-12,December,Festive,Green,OUT01,Cheras,Central,SmartStore,Young families,1782,27.8,3327,75.1,179.61,39.9,4.8,62.4,45,7,99.0,84.7,61,448769.41
+R0046,2026-12,December,Festive,Green,OUT01,Cheras,Central,SmartStore,Working professionals,2412,38.2,4063,72.7,111.64,43.1,4.6,54.1,47,5,99.0,84.7,61,329762.34
+R0047,2026-12,December,Festive,Green,OUT01,Cheras,Central,SmartStore,University students,2299,39.7,2712,76.3,55.24,56.6,4.1,57.0,44,3,99.0,84.7,61,114305.7
+R0048,2026-12,December,Festive,Green,OUT01,Cheras,Central,SmartStore,Older shoppers,800,20.6,2447,74.3,89.65,20.7,4.9,55.7,53,1,99.0,84.7,61,162994.55
+R0049,2026-01,January,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Young families,1286,23.4,2605,66.8,138.15,38.5,3.1,63.8,47,3,98.8,88.9,56,240400.34
+R0050,2026-01,January,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1947,30.8,2800,73.5,107.18,50.8,3.4,55.1,49,3,98.8,88.9,56,220576.44
+R0051,2026-01,January,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,University students,1542,37.8,2009,70.0,43.98,48.2,3.2,56.9,48,0,98.8,88.9,56,61849.07
+R0052,2026-01,January,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,523,15.1,1860,70.7,80.22,22.3,3.5,57.6,45,4,98.8,88.9,56,105490.9
+R0053,2026-02,February,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Young families,1475,27.7,3512,74.7,179.7,42.3,3.3,60.4,52,1,98.4,95.6,66,471436.48
+R0054,2026-02,February,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,2345,39.1,3787,78.1,119.0,50.0,4.4,56.7,47,5,98.4,95.6,66,351959.99
+R0055,2026-02,February,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,University students,1498,40.9,2053,72.0,52.88,61.5,5.1,53.5,38,2,98.4,95.6,66,78165.1
+R0056,2026-02,February,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,510,17.5,2035,72.7,100.0,23.6,5.0,54.4,49,0,98.4,95.6,66,147944.5
+R0057,2026-03,March,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Young families,2073,34.9,3673,74.5,196.17,39.7,4.2,64.7,41,2,97.4,88.2,69,536796.65
+R0058,2026-03,March,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1916,34.0,3131,73.5,120.67,45.1,4.0,53.6,56,2,97.4,88.2,69,277696.06
+R0059,2026-03,March,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,University students,1357,37.3,2299,72.8,46.88,42.6,3.5,59.2,47,3,97.4,88.2,69,78461.74
+R0060,2026-03,March,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,664,14.3,2432,77.1,95.69,24.1,5.0,52.9,45,2,97.4,88.2,69,179425.64
+R0061,2026-04,April,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Young families,1569,22.4,2968,67.9,167.63,34.2,3.5,54.7,45,2,99.0,93.5,74,337820.05
+R0062,2026-04,April,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1648,34.3,2522,71.6,95.41,42.7,3.4,54.0,50,1,99.0,93.5,74,172286.8
+R0063,2026-04,April,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,University students,1404,35.9,1731,70.6,46.92,45.3,3.4,59.0,52,2,99.0,93.5,74,57340.28
+R0064,2026-04,April,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,581,10.1,1799,69.0,92.17,23.6,3.4,50.2,49,0,99.0,93.5,74,114411.54
+R0065,2026-05,May,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Young families,1291,24.0,3125,73.1,153.8,34.5,3.1,64.2,40,2,98.7,84.4,55,351336.87
+R0066,2026-05,May,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1335,26.3,2705,64.8,103.43,49.0,3.1,61.1,35,1,98.7,84.4,55,181296.24
+R0067,2026-05,May,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,University students,1425,35.2,1911,68.8,48.4,52.2,3.8,54.3,50,0,98.7,84.4,55,63634.77
+R0068,2026-05,May,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,510,10.8,1715,70.7,76.12,23.3,3.9,57.7,48,1,98.7,84.4,55,92295.88
+R0069,2026-06,June,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,Young families,1166,24.4,2413,67.0,145.6,45.9,2.7,62.4,40,2,99.2,93.0,60,235392.98
+R0070,2026-06,June,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1130,30.3,1978,68.2,91.17,44.4,2.9,62.0,43,2,99.2,93.0,60,122987.97
+R0071,2026-06,June,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,University students,1005,35.2,1372,64.8,45.86,40.8,3.0,54.4,47,5,99.2,93.0,60,40772.11
+R0072,2026-06,June,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,463,14.4,1398,66.7,79.86,23.2,3.1,50.1,40,1,99.2,93.0,60,74466.73
+R0073,2026-07,July,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,Young families,1367,19.0,2489,66.1,141.73,41.4,2.9,68.6,47,3,98.6,98.4,42,233178.31
+R0074,2026-07,July,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1589,31.2,2361,68.0,93.9,43.0,3.3,59.9,46,4,98.6,98.4,42,150754.57
+R0075,2026-07,July,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,University students,1121,33.2,1506,74.7,48.57,54.2,3.0,60.9,50,2,98.6,98.4,42,54640.38
+R0076,2026-07,July,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,457,10.8,1735,70.4,85.12,22.2,3.0,60.5,44,2,98.6,98.4,42,103968.97
+R0077,2026-08,August,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Young families,1447,22.7,2394,74.8,150.93,37.1,3.9,59.9,44,4,99.4,89.5,59,270272.16
+R0078,2026-08,August,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1941,26.8,3189,71.0,110.44,47.2,3.5,58.5,51,3,99.4,89.5,59,250057.14
+R0079,2026-08,August,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,University students,1151,33.4,1542,71.0,50.44,49.3,2.5,62.6,43,0,99.4,89.5,59,55222.72
+R0080,2026-08,August,Normal,Grey,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,635,11.8,2041,72.0,86.84,23.1,3.6,59.5,41,0,99.4,89.5,59,127613.12
+R0081,2026-09,September,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,Young families,927,25.1,1996,63.0,137.1,32.1,2.8,59.1,39,0,98.6,90.3,55,172400.51
+R0082,2026-09,September,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1518,35.1,2323,66.6,90.6,47.9,2.1,58.4,42,1,98.6,90.3,55,140168.89
+R0083,2026-09,September,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,University students,868,27.4,1177,61.3,44.02,45.9,3.1,54.9,29,3,98.6,90.3,55,31760.47
+R0084,2026-09,September,School holiday (start),Red,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,457,14.1,1535,65.3,67.38,24.2,3.2,55.1,48,0,98.6,90.3,55,67538.68
+R0085,2026-10,October,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,Young families,1622,22.8,2718,67.9,155.13,37.0,3.0,59.2,42,1,99.1,85.6,44,286295.83
+R0086,2026-10,October,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,1304,27.1,2120,66.6,93.38,43.9,2.6,61.6,49,0,99.1,85.6,44,131845.09
+R0087,2026-10,October,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,University students,1116,30.0,1565,69.0,43.59,43.7,2.8,60.1,49,1,99.1,85.6,44,47070.66
+R0088,2026-10,October,School holiday (recovery),Amber,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,460,14.2,1588,69.5,81.42,19.5,2.9,54.1,47,0,99.1,85.6,44,89860.0
+R0089,2026-11,November,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Young families,1738,25.2,3468,70.1,154.38,39.5,3.9,58.2,48,5,98.4,97.4,57,375308.28
+R0090,2026-11,November,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,2036,41.5,3202,74.8,125.7,51.4,3.7,59.0,49,3,98.4,97.4,57,301063.57
+R0091,2026-11,November,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,University students,1456,43.8,2326,75.2,53.49,52.0,5.6,55.9,47,6,98.4,97.4,57,93562.14
+R0092,2026-11,November,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,693,16.5,2404,78.2,91.87,20.9,4.8,60.5,39,6,98.4,97.4,57,172708.99
+R0093,2026-12,December,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Young families,2052,30.8,3468,78.5,177.73,33.6,4.1,59.4,48,6,99.0,87.7,66,483848.6
+R0094,2026-12,December,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Working professionals,2279,37.6,3472,80.4,126.12,42.4,4.4,54.7,48,6,99.0,87.7,66,352062.47
+R0095,2026-12,December,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,University students,1879,39.7,2199,74.1,50.73,44.3,4.1,58.0,47,0,99.0,87.7,66,82662.46
+R0096,2026-12,December,Festive,Green,OUT02,Petaling Jaya,Central,SmartStore,Older shoppers,631,14.1,2308,77.6,95.94,19.2,4.1,57.4,47,1,99.0,87.7,66,171829.31
+R0097,2026-01,January,Normal,Grey,OUT03,Kepong,Central,Standard,Young families,1163,19.8,3239,61.7,147.06,13.6,5.3,54.5,24,7,96.2,56.7,49,293893.97
+R0098,2026-01,January,Normal,Grey,OUT03,Kepong,Central,Standard,Working professionals,1392,22.7,2860,70.8,87.03,13.4,6.7,48.5,21,10,96.2,56.7,49,176225.31
+R0099,2026-01,January,Normal,Grey,OUT03,Kepong,Central,Standard,University students,1167,24.1,2154,66.9,48.99,16.4,4.9,49.4,28,4,96.2,56.7,49,70595.86
+R0100,2026-01,January,Normal,Grey,OUT03,Kepong,Central,Standard,Older shoppers,352,10.0,2039,71.0,83.02,8.4,7.6,47.9,19,4,96.2,56.7,49,120187.22
+R0101,2026-02,February,Festive,Green,OUT03,Kepong,Central,Standard,Young families,1447,19.5,4014,72.3,157.8,13.3,8.4,48.0,20,14,96.7,58.0,99,457954.85
+R0102,2026-02,February,Festive,Green,OUT03,Kepong,Central,Standard,Working professionals,2039,23.6,4196,65.1,105.49,15.4,8.5,44.2,29,7,96.7,58.0,99,288156.06
+R0103,2026-02,February,Festive,Green,OUT03,Kepong,Central,Standard,University students,1418,30.8,2837,71.2,47.2,15.1,7.3,42.3,27,11,96.7,58.0,99,95341.36
+R0104,2026-02,February,Festive,Green,OUT03,Kepong,Central,Standard,Older shoppers,560,12.1,2775,72.6,91.78,7.7,9.1,38.2,26,13,96.7,58.0,99,184904.58
+R0105,2026-03,March,Festive,Green,OUT03,Kepong,Central,Standard,Young families,1175,17.9,3864,70.4,171.21,12.4,6.4,49.9,23,5,96.2,61.6,83,465735.03
+R0106,2026-03,March,Festive,Green,OUT03,Kepong,Central,Standard,Working professionals,1627,30.0,4322,70.1,110.97,15.9,7.9,43.1,31,17,96.2,61.6,83,336208.25
+R0107,2026-03,March,Festive,Green,OUT03,Kepong,Central,Standard,University students,1283,26.7,2828,74.6,51.31,14.6,6.7,47.7,35,3,96.2,61.6,83,108248.09
+R0108,2026-03,March,Festive,Green,OUT03,Kepong,Central,Standard,Older shoppers,525,10.4,2675,72.4,83.03,7.4,7.4,47.2,30,4,96.2,61.6,83,160804.2
+R0109,2026-04,April,Normal,Grey,OUT03,Kepong,Central,Standard,Young families,1088,15.9,2928,66.5,154.32,12.1,5.5,54.9,24,9,94.8,65.5,50,300479.56
+R0110,2026-04,April,Normal,Grey,OUT03,Kepong,Central,Standard,Working professionals,1520,22.4,3122,64.0,88.77,15.9,4.5,47.8,23,4,94.8,65.5,50,177369.56
+R0111,2026-04,April,Normal,Grey,OUT03,Kepong,Central,Standard,University students,892,24.3,1988,71.5,41.35,18.1,5.6,48.8,18,4,94.8,65.5,50,58775.72
+R0112,2026-04,April,Normal,Grey,OUT03,Kepong,Central,Standard,Older shoppers,396,8.1,2007,65.5,75.82,8.6,6.2,49.2,23,6,94.8,65.5,50,99671.83
+R0113,2026-05,May,Normal,Grey,OUT03,Kepong,Central,Standard,Young families,1137,17.4,3328,68.6,144.23,10.9,6.0,55.6,31,3,95.8,62.3,46,329278.24
+R0114,2026-05,May,Normal,Grey,OUT03,Kepong,Central,Standard,Working professionals,1538,20.7,3607,69.3,95.97,13.6,5.6,50.6,26,5,95.8,62.3,46,239891.51
+R0115,2026-05,May,Normal,Grey,OUT03,Kepong,Central,Standard,University students,1105,31.9,2300,68.2,46.06,16.1,5.5,50.2,22,4,95.8,62.3,46,72249.72
+R0116,2026-05,May,Normal,Grey,OUT03,Kepong,Central,Standard,Older shoppers,399,9.9,1946,71.2,83.0,6.3,7.3,55.3,22,6,95.8,62.3,46,115000.82
+R0117,2026-06,June,School holiday (start),Red,OUT03,Kepong,Central,Standard,Young families,869,19.2,2611,56.7,135.04,10.9,5.4,55.7,20,4,95.9,57.1,37,199918.21
+R0118,2026-06,June,School holiday (start),Red,OUT03,Kepong,Central,Standard,Working professionals,1057,24.0,2683,64.9,97.45,13.3,4.1,53.9,23,1,95.9,57.1,37,169686.47
+R0119,2026-06,June,School holiday (start),Red,OUT03,Kepong,Central,Standard,University students,725,21.4,1502,66.2,48.5,16.2,5.0,51.1,16,2,95.9,57.1,37,48224.71
+R0120,2026-06,June,School holiday (start),Red,OUT03,Kepong,Central,Standard,Older shoppers,348,9.7,1716,62.5,72.84,7.9,5.2,51.8,14,2,95.9,57.1,37,78120.9
+R0121,2026-07,July,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,Young families,896,18.3,2895,60.3,132.93,11.9,5.5,56.6,26,10,95.5,57.7,55,232053.91
+R0122,2026-07,July,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,Working professionals,1096,24.2,2697,61.2,100.68,14.8,4.4,49.4,23,3,95.5,57.7,55,166178.78
+R0123,2026-07,July,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,University students,980,26.3,1982,67.3,46.04,15.9,5.6,50.3,24,4,95.5,57.7,55,61412.11
+R0124,2026-07,July,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,Older shoppers,409,10.0,1918,66.5,87.87,6.8,6.1,55.9,20,4,95.5,57.7,55,112075.55
+R0125,2026-08,August,Normal,Grey,OUT03,Kepong,Central,Standard,Young families,988,19.7,3118,75.4,148.43,10.6,5.2,53.3,27,5,96.3,70.7,54,348954.77
+R0126,2026-08,August,Normal,Grey,OUT03,Kepong,Central,Standard,Working professionals,1303,25.4,3288,65.8,98.86,13.3,5.3,51.8,29,5,96.3,70.7,54,213884.01
+R0127,2026-08,August,Normal,Grey,OUT03,Kepong,Central,Standard,University students,1038,27.4,1951,67.2,41.72,16.1,5.6,51.7,24,2,96.3,70.7,54,54697.92
+R0128,2026-08,August,Normal,Grey,OUT03,Kepong,Central,Standard,Older shoppers,454,10.4,1964,63.3,80.08,7.1,5.9,52.0,21,3,96.3,70.7,54,99556.42
+R0129,2026-09,September,School holiday (start),Red,OUT03,Kepong,Central,Standard,Young families,906,17.5,2336,61.9,131.98,11.5,5.0,53.2,22,4,95.9,64.8,52,190840.97
+R0130,2026-09,September,School holiday (start),Red,OUT03,Kepong,Central,Standard,Working professionals,1168,19.2,2854,61.0,87.47,14.4,4.7,50.6,18,5,95.9,64.8,52,152280.02
+R0131,2026-09,September,School holiday (start),Red,OUT03,Kepong,Central,Standard,University students,1150,23.7,1957,63.9,42.6,13.9,4.1,47.8,22,2,95.9,64.8,52,53272.28
+R0132,2026-09,September,School holiday (start),Red,OUT03,Kepong,Central,Standard,Older shoppers,330,8.3,1829,61.2,67.45,7.9,5.5,48.5,19,6,95.9,64.8,52,75500.02
+R0133,2026-10,October,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,Young families,1104,19.4,3010,59.7,134.03,11.6,5.2,53.6,24,3,96.3,66.2,68,240847.89
+R0134,2026-10,October,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,Working professionals,1575,21.3,3028,68.4,92.85,10.0,4.6,43.1,31,6,96.3,66.2,68,192306.46
+R0135,2026-10,October,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,University students,1006,29.1,2071,61.8,44.82,17.4,6.0,50.4,33,2,96.3,66.2,68,57364.13
+R0136,2026-10,October,School holiday (recovery),Amber,OUT03,Kepong,Central,Standard,Older shoppers,338,11.8,1847,63.6,64.74,6.9,6.1,48.1,28,2,96.3,66.2,68,76049.56
+R0137,2026-11,November,Festive,Green,OUT03,Kepong,Central,Standard,Young families,1563,25.3,4286,71.2,175.26,13.9,7.4,54.5,27,10,97.1,65.6,71,534829.02
+R0138,2026-11,November,Festive,Green,OUT03,Kepong,Central,Standard,Working professionals,1266,28.9,3425,76.3,113.24,15.8,6.9,47.5,26,8,97.1,65.6,71,295927.26
+R0139,2026-11,November,Festive,Green,OUT03,Kepong,Central,Standard,University students,1613,34.8,2956,69.3,52.54,14.5,8.7,49.2,25,12,97.1,65.6,71,107628.61
+R0140,2026-11,November,Festive,Green,OUT03,Kepong,Central,Standard,Older shoppers,568,12.2,3025,71.0,89.4,7.8,7.4,51.6,26,13,97.1,65.6,71,192008.85
+R0141,2026-12,December,Festive,Green,OUT03,Kepong,Central,Standard,Young families,1241,21.1,3611,73.0,161.99,10.1,7.2,52.7,24,11,96.0,55.8,73,427010.5
+R0142,2026-12,December,Festive,Green,OUT03,Kepong,Central,Standard,Working professionals,1899,26.3,4689,67.2,102.41,16.0,8.6,48.8,14,17,96.0,55.8,73,322694.73
+R0143,2026-12,December,Festive,Green,OUT03,Kepong,Central,Standard,University students,1492,32.6,3120,70.8,53.42,17.4,9.2,51.8,16,12,96.0,55.8,73,118002.64
+R0144,2026-12,December,Festive,Green,OUT03,Kepong,Central,Standard,Older shoppers,470,13.3,2560,74.2,99.04,9.1,8.0,49.3,22,7,96.0,55.8,73,188128.46
+R0145,2026-01,January,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Young families,1177,19.2,2970,64.8,138.89,10.5,5.4,56.4,22,8,94.5,56.0,39,267302.14
+R0146,2026-01,January,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Working professionals,1490,22.7,3444,65.6,96.24,14.3,5.5,54.5,29,6,94.5,56.0,39,217431.57
+R0147,2026-01,January,Normal,Grey,OUT04,Subang Jaya,Central,Standard,University students,1243,27.5,2180,74.0,44.67,12.2,5.3,53.0,28,2,94.5,56.0,39,72061.64
+R0148,2026-01,January,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Older shoppers,507,10.1,2249,69.0,84.35,7.0,5.8,54.4,23,7,94.5,56.0,39,130895.17
+R0149,2026-02,February,Festive,Green,OUT04,Subang Jaya,Central,Standard,Young families,1490,25.1,4502,74.0,170.38,11.0,8.4,57.1,25,8,96.4,61.5,43,567617.56
+R0150,2026-02,February,Festive,Green,OUT04,Subang Jaya,Central,Standard,Working professionals,1657,27.2,3639,67.4,116.23,15.3,7.9,53.7,25,11,96.4,61.5,43,285075.69
+R0151,2026-02,February,Festive,Green,OUT04,Subang Jaya,Central,Standard,University students,1429,31.4,2711,67.2,52.76,14.9,6.0,46.5,33,11,96.4,61.5,43,96117.75
+R0152,2026-02,February,Festive,Green,OUT04,Subang Jaya,Central,Standard,Older shoppers,616,11.4,3080,73.9,102.75,7.3,8.3,49.3,30,19,96.4,61.5,43,233871.33
+R0153,2026-03,March,Festive,Green,OUT04,Subang Jaya,Central,Standard,Young families,1332,24.4,3882,72.7,183.2,10.4,6.8,46.6,21,13,96.8,60.2,82,517029.6
+R0154,2026-03,March,Festive,Green,OUT04,Subang Jaya,Central,Standard,Working professionals,1704,25.4,3861,76.0,121.96,13.2,7.5,45.8,27,14,96.8,60.2,82,357874.55
+R0155,2026-03,March,Festive,Green,OUT04,Subang Jaya,Central,Standard,University students,1363,38.0,2729,71.8,50.01,14.1,8.7,44.7,26,8,96.8,60.2,82,97990.69
+R0156,2026-03,March,Festive,Green,OUT04,Subang Jaya,Central,Standard,Older shoppers,447,10.6,2408,71.6,96.95,6.5,7.7,44.9,27,2,96.8,60.2,82,167154.21
+R0157,2026-04,April,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Young families,1065,14.8,2896,69.3,142.92,11.8,6.5,52.6,28,6,95.5,66.7,72,286830.15
+R0158,2026-04,April,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Working professionals,1398,25.6,3317,62.8,87.71,12.9,5.6,49.8,27,5,95.5,66.7,72,182706.6
+R0159,2026-04,April,Normal,Grey,OUT04,Subang Jaya,Central,Standard,University students,1148,25.8,2195,68.6,44.52,16.2,4.0,47.3,31,4,95.5,66.7,72,67036.88
+R0160,2026-04,April,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Older shoppers,323,10.1,2031,70.8,74.79,7.3,7.0,46.0,20,8,95.5,66.7,72,107544.13
+R0161,2026-05,May,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Young families,1036,19.8,3599,71.8,137.58,12.1,5.1,57.3,30,4,95.7,58.8,52,355518.0
+R0162,2026-05,May,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Working professionals,1356,23.2,2913,63.6,95.65,16.0,4.9,52.3,30,8,95.7,58.8,52,177207.69
+R0163,2026-05,May,Normal,Grey,OUT04,Subang Jaya,Central,Standard,University students,1034,33.0,2128,70.6,46.56,15.2,5.5,51.8,23,3,95.7,58.8,52,69950.25
+R0164,2026-05,May,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Older shoppers,399,9.3,2085,70.9,81.85,7.3,6.2,49.3,30,8,95.7,58.8,52,120995.99
+R0165,2026-06,June,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,Young families,710,18.5,2510,60.8,126.55,11.5,5.6,48.8,16,3,95.5,62.5,67,193125.42
+R0166,2026-06,June,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,Working professionals,831,23.2,2245,59.5,91.49,15.5,5.2,49.9,15,3,95.5,62.5,67,122210.05
+R0167,2026-06,June,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,University students,619,27.4,1356,69.5,39.13,17.1,5.2,48.0,22,2,95.5,62.5,67,36876.89
+R0168,2026-06,June,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,Older shoppers,266,9.3,1543,66.0,76.16,7.7,4.9,46.7,23,1,95.5,62.5,67,77559.82
+R0169,2026-07,July,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,Young families,806,15.4,2529,70.1,140.14,11.5,5.1,55.1,23,6,97.1,70.9,58,248444.26
+R0170,2026-07,July,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,Working professionals,783,19.5,2307,64.2,86.21,11.7,5.4,48.2,22,6,97.1,70.9,58,127685.11
+R0171,2026-07,July,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,University students,993,25.9,1878,66.3,42.61,15.1,4.9,47.9,24,2,97.1,70.9,58,53054.31
+R0172,2026-07,July,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,Older shoppers,306,9.5,1680,68.1,74.99,6.2,6.4,49.7,28,7,97.1,70.9,58,85794.56
+R0173,2026-08,August,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Young families,904,16.8,2762,70.5,138.72,11.7,4.9,53.0,32,5,97.6,72.3,77,270116.97
+R0174,2026-08,August,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Working professionals,1370,20.8,3261,65.9,79.38,11.9,6.4,50.8,31,9,97.6,72.3,77,170587.54
+R0175,2026-08,August,Normal,Grey,OUT04,Subang Jaya,Central,Standard,University students,1005,26.6,1958,61.2,39.25,14.0,5.9,51.6,22,3,97.6,72.3,77,47033.12
+R0176,2026-08,August,Normal,Grey,OUT04,Subang Jaya,Central,Standard,Older shoppers,371,9.8,1748,71.8,76.73,8.7,6.1,46.6,24,7,97.6,72.3,77,96301.06
+R0177,2026-09,September,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,Young families,857,20.5,2394,59.9,129.82,11.6,5.5,56.0,26,5,95.9,72.4,53,186162.66
+R0178,2026-09,September,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,Working professionals,924,21.9,2499,62.4,93.95,15.4,5.7,49.2,11,3,95.9,72.4,53,146503.38
+R0179,2026-09,September,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,University students,723,28.9,1520,62.2,41.69,17.1,4.5,51.3,13,2,95.9,72.4,53,39415.39
+R0180,2026-09,September,School holiday (start),Red,OUT04,Subang Jaya,Central,Standard,Older shoppers,259,10.2,1468,62.8,73.66,7.7,4.5,50.1,24,2,95.9,72.4,53,67907.45
+R0181,2026-10,October,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,Young families,841,18.4,2526,65.8,151.28,11.3,4.8,53.2,27,3,96.4,65.7,54,251443.7
+R0182,2026-10,October,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,Working professionals,1047,21.4,2504,63.6,91.73,13.8,4.7,48.5,24,5,96.4,65.7,54,146084.06
+R0183,2026-10,October,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,University students,954,22.0,1841,67.1,49.09,14.3,5.8,52.1,29,1,96.4,65.7,54,60641.42
+R0184,2026-10,October,School holiday (recovery),Amber,OUT04,Subang Jaya,Central,Standard,Older shoppers,306,9.4,1555,62.6,82.48,6.9,5.2,49.0,28,4,96.4,65.7,54,80288.51
+R0185,2026-11,November,Festive,Green,OUT04,Subang Jaya,Central,Standard,Young families,1661,20.2,4481,68.8,184.74,10.7,9.1,52.6,25,13,95.5,70.0,56,569540.12
+R0186,2026-11,November,Festive,Green,OUT04,Subang Jaya,Central,Standard,Working professionals,1757,31.5,3923,74.3,112.99,12.5,6.9,54.0,29,6,95.5,70.0,56,329342.01
+R0187,2026-11,November,Festive,Green,OUT04,Subang Jaya,Central,Standard,University students,1337,34.0,2645,74.1,54.84,16.0,8.0,48.1,25,3,95.5,70.0,56,107483.38
+R0188,2026-11,November,Festive,Green,OUT04,Subang Jaya,Central,Standard,Older shoppers,575,12.1,2497,68.8,101.57,8.0,8.8,57.5,21,9,95.5,70.0,56,174490.76
+R0189,2026-12,December,Festive,Green,OUT04,Subang Jaya,Central,Standard,Young families,1752,23.7,4745,71.3,156.14,10.6,7.5,55.6,23,18,95.9,62.6,56,528250.51
+R0190,2026-12,December,Festive,Green,OUT04,Subang Jaya,Central,Standard,Working professionals,1784,28.2,3716,69.4,104.11,15.9,8.1,51.8,17,11,95.9,62.6,56,268489.7
+R0191,2026-12,December,Festive,Green,OUT04,Subang Jaya,Central,Standard,University students,1468,34.9,2737,73.2,49.96,13.3,7.0,46.5,22,4,95.9,62.6,56,100094.06
+R0192,2026-12,December,Festive,Green,OUT04,Subang Jaya,Central,Standard,Older shoppers,495,13.6,2624,68.7,93.74,8.0,7.2,48.9,24,5,95.9,62.6,56,168983.97
+R0193,2026-01,January,Normal,Grey,OUT05,Shah Alam,Central,Standard,Young families,836,15.6,2282,67.8,151.13,10.2,6.2,58.0,33,5,96.3,67.4,48,233827.73
+R0194,2026-01,January,Normal,Grey,OUT05,Shah Alam,Central,Standard,Working professionals,905,25.9,2167,65.5,94.64,15.3,4.8,48.3,31,4,96.3,67.4,48,134330.6
+R0195,2026-01,January,Normal,Grey,OUT05,Shah Alam,Central,Standard,University students,733,27.0,1377,71.0,42.7,16.0,5.7,48.9,20,4,96.3,67.4,48,41746.51
+R0196,2026-01,January,Normal,Grey,OUT05,Shah Alam,Central,Standard,Older shoppers,287,9.6,1633,67.0,81.64,6.7,7.2,51.3,18,4,96.3,67.4,48,89323.14
+R0197,2026-02,February,Festive,Green,OUT05,Shah Alam,Central,Standard,Young families,997,24.7,3213,71.1,169.28,11.0,6.1,48.7,25,9,96.0,61.0,55,386710.51
+R0198,2026-02,February,Festive,Green,OUT05,Shah Alam,Central,Standard,Working professionals,1118,29.9,2713,71.5,113.97,13.7,8.0,51.1,24,5,96.0,61.0,55,221078.44
+R0199,2026-02,February,Festive,Green,OUT05,Shah Alam,Central,Standard,University students,1192,31.0,2458,73.6,54.64,16.7,6.8,51.6,26,3,96.0,61.0,55,98848.57
+R0200,2026-02,February,Festive,Green,OUT05,Shah Alam,Central,Standard,Older shoppers,365,13.3,1866,75.4,98.78,6.0,8.1,52.2,25,6,96.0,61.0,55,138979.9
+R0201,2026-03,March,Festive,Green,OUT05,Shah Alam,Central,Standard,Young families,1092,26.3,2898,73.5,160.02,9.5,7.3,55.0,20,9,95.7,63.2,62,340847.4
+R0202,2026-03,March,Festive,Green,OUT05,Shah Alam,Central,Standard,Working professionals,1008,21.8,2317,70.3,108.57,12.9,7.7,49.5,21,6,95.7,63.2,62,176844.35
+R0203,2026-03,March,Festive,Green,OUT05,Shah Alam,Central,Standard,University students,932,31.7,1729,67.8,51.24,15.6,7.1,46.6,25,2,95.7,63.2,62,60066.7
+R0204,2026-03,March,Festive,Green,OUT05,Shah Alam,Central,Standard,Older shoppers,304,11.7,1866,71.9,96.81,7.2,7.9,46.3,17,9,95.7,63.2,62,129885.52
+R0205,2026-04,April,Normal,Grey,OUT05,Shah Alam,Central,Standard,Young families,559,14.4,2047,69.9,159.54,12.0,5.6,57.1,23,6,95.4,68.5,37,228278.29
+R0206,2026-04,April,Normal,Grey,OUT05,Shah Alam,Central,Standard,Working professionals,1023,23.7,2253,70.9,89.42,18.5,5.8,57.4,27,10,95.4,68.5,37,142837.45
+R0207,2026-04,April,Normal,Grey,OUT05,Shah Alam,Central,Standard,University students,740,28.7,1522,68.2,43.99,17.3,5.4,51.4,25,2,95.4,68.5,37,45661.8
+R0208,2026-04,April,Normal,Grey,OUT05,Shah Alam,Central,Standard,Older shoppers,302,10.7,1604,72.0,75.94,7.4,5.6,53.0,19,4,95.4,68.5,37,87701.59
+R0209,2026-05,May,Normal,Grey,OUT05,Shah Alam,Central,Standard,Young families,740,14.2,1993,67.2,154.53,12.0,4.9,51.8,29,6,94.5,70.6,66,206961.41
+R0210,2026-05,May,Normal,Grey,OUT05,Shah Alam,Central,Standard,Working professionals,953,21.9,2408,68.7,95.51,14.1,4.9,48.9,30,2,94.5,70.6,66,158001.81
+R0211,2026-05,May,Normal,Grey,OUT05,Shah Alam,Central,Standard,University students,665,26.5,1488,69.6,44.34,17.7,6.0,52.4,22,4,94.5,70.6,66,45920.63
+R0212,2026-05,May,Normal,Grey,OUT05,Shah Alam,Central,Standard,Older shoppers,276,9.9,1440,70.9,81.71,7.0,6.4,50.0,18,0,94.5,70.6,66,83422.64
+R0213,2026-06,June,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,Young families,808,17.7,1997,64.2,122.81,9.6,4.7,58.9,22,4,95.8,55.9,44,157451.51
+R0214,2026-06,June,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,Working professionals,706,21.0,1659,63.7,89.25,14.2,5.0,55.7,24,3,95.8,55.9,44,94317.88
+R0215,2026-06,June,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,University students,676,27.6,1281,58.9,43.7,15.2,4.7,49.6,24,2,95.8,55.9,44,32972.04
+R0216,2026-06,June,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,Older shoppers,274,10.6,1313,67.5,76.77,6.3,5.5,53.6,21,2,95.8,55.9,44,68039.33
+R0217,2026-07,July,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,Young families,744,18.6,2138,62.4,146.09,13.7,5.4,58.7,17,5,94.5,65.8,57,194900.42
+R0218,2026-07,July,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,Working professionals,763,25.6,2120,65.0,105.93,13.8,5.0,52.1,32,3,94.5,65.8,57,145971.54
+R0219,2026-07,July,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,University students,555,24.6,1185,69.8,45.71,15.5,5.7,48.5,13,2,94.5,65.8,57,37808.11
+R0220,2026-07,July,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,Older shoppers,298,9.8,1403,65.3,79.13,6.7,5.3,54.7,22,7,94.5,65.8,57,72495.66
+R0221,2026-08,August,Normal,Grey,OUT05,Shah Alam,Central,Standard,Young families,759,17.5,2318,64.3,131.46,13.3,5.5,47.9,30,5,95.0,63.1,71,195937.71
+R0222,2026-08,August,Normal,Grey,OUT05,Shah Alam,Central,Standard,Working professionals,957,22.5,2405,69.7,96.98,14.1,6.7,47.6,23,4,95.0,63.1,71,162566.12
+R0223,2026-08,August,Normal,Grey,OUT05,Shah Alam,Central,Standard,University students,742,21.1,1383,63.3,45.37,16.4,5.9,44.2,31,1,95.0,63.1,71,39718.67
+R0224,2026-08,August,Normal,Grey,OUT05,Shah Alam,Central,Standard,Older shoppers,263,8.9,1433,68.2,76.96,7.6,6.2,48.3,18,3,95.0,63.1,71,75213.47
+R0225,2026-09,September,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,Young families,601,17.9,1956,61.2,127.8,11.2,4.3,54.2,19,2,95.9,55.0,39,152985.8
+R0226,2026-09,September,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,Working professionals,816,22.2,1749,64.8,86.66,14.0,5.0,52.6,17,2,95.9,55.0,39,98216.28
+R0227,2026-09,September,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,University students,679,25.8,1226,64.0,41.51,16.7,5.2,55.8,21,2,95.9,55.0,39,32570.41
+R0228,2026-09,September,School holiday (start),Red,OUT05,Shah Alam,Central,Standard,Older shoppers,205,9.4,1113,65.0,86.16,6.9,5.3,56.2,17,1,95.9,55.0,39,62332.45
+R0229,2026-10,October,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,Young families,991,17.5,2505,65.0,126.58,12.4,4.9,51.3,23,8,95.4,56.5,63,206103.88
+R0230,2026-10,October,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,Working professionals,965,24.6,1974,68.0,93.83,15.3,5.3,50.0,27,3,95.4,56.5,63,125949.89
+R0231,2026-10,October,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,University students,718,21.2,1424,68.8,41.2,14.2,5.6,49.8,15,1,95.4,56.5,63,40364.13
+R0232,2026-10,October,School holiday (recovery),Amber,OUT05,Shah Alam,Central,Standard,Older shoppers,286,9.4,1564,62.8,76.07,7.2,6.9,52.7,18,3,95.4,56.5,63,74715.35
+R0233,2026-11,November,Festive,Green,OUT05,Shah Alam,Central,Standard,Young families,1132,16.6,2945,71.2,163.41,11.1,7.8,48.9,24,7,94.7,60.0,75,342644.62
+R0234,2026-11,November,Festive,Green,OUT05,Shah Alam,Central,Standard,Working professionals,1335,31.6,2784,71.9,113.33,16.6,7.3,46.8,23,9,94.7,60.0,75,226852.21
+R0235,2026-11,November,Festive,Green,OUT05,Shah Alam,Central,Standard,University students,1096,28.1,2197,72.9,54.94,15.4,7.3,46.8,25,5,94.7,60.0,75,87992.62
+R0236,2026-11,November,Festive,Green,OUT05,Shah Alam,Central,Standard,Older shoppers,358,10.1,1843,73.8,90.2,6.2,8.0,44.1,22,5,94.7,60.0,75,122684.09
+R0237,2026-12,December,Festive,Green,OUT05,Shah Alam,Central,Standard,Young families,1115,19.8,3350,73.0,176.88,11.4,6.8,48.6,26,6,94.6,60.1,70,432560.04
+R0238,2026-12,December,Festive,Green,OUT05,Shah Alam,Central,Standard,Working professionals,1384,26.1,3249,69.9,112.48,13.0,7.2,44.7,18,8,94.6,60.1,70,255447.82
+R0239,2026-12,December,Festive,Green,OUT05,Shah Alam,Central,Standard,University students,885,29.2,2076,67.7,52.36,13.1,9.4,45.1,14,6,94.6,60.1,70,73589.47
+R0240,2026-12,December,Festive,Green,OUT05,Shah Alam,Central,Standard,Older shoppers,320,13.2,1868,72.7,96.64,7.4,8.1,47.8,26,3,94.6,60.1,70,131240.6
+R0241,2026-01,January,Normal,Grey,OUT06,Klang,Central,Standard,Young families,1283,20.7,3640,69.1,146.82,12.8,5.9,53.7,22,8,95.2,66.1,59,369287.54
+R0242,2026-01,January,Normal,Grey,OUT06,Klang,Central,Standard,Working professionals,1102,20.8,3151,74.5,94.62,13.8,5.6,51.8,21,10,95.2,66.1,59,222119.98
+R0243,2026-01,January,Normal,Grey,OUT06,Klang,Central,Standard,University students,1020,26.9,1951,68.6,45.63,18.3,5.2,48.7,28,1,95.2,66.1,59,61070.55
+R0244,2026-01,January,Normal,Grey,OUT06,Klang,Central,Standard,Older shoppers,373,10.3,2185,67.0,73.43,6.6,5.8,52.4,20,5,95.2,66.1,59,107497.85
+R0245,2026-02,February,Festive,Green,OUT06,Klang,Central,Standard,Young families,1565,21.8,3913,72.8,180.29,11.7,9.3,52.9,25,13,96.8,61.4,57,513585.63
+R0246,2026-02,February,Festive,Green,OUT06,Klang,Central,Standard,Working professionals,1936,32.4,4475,72.8,116.72,16.9,7.7,52.1,25,12,96.8,61.4,57,380250.42
+R0247,2026-02,February,Festive,Green,OUT06,Klang,Central,Standard,University students,1417,34.7,2983,68.2,48.19,14.2,6.8,49.2,29,11,96.8,61.4,57,98038.03
+R0248,2026-02,February,Festive,Green,OUT06,Klang,Central,Standard,Older shoppers,525,12.2,2892,67.9,88.95,7.1,8.2,49.8,29,5,96.8,61.4,57,174668.27
+R0249,2026-03,March,Festive,Green,OUT06,Klang,Central,Standard,Young families,1494,22.9,4554,71.8,173.61,12.6,7.1,52.3,23,10,95.7,67.2,74,567665.12
+R0250,2026-03,March,Festive,Green,OUT06,Klang,Central,Standard,Working professionals,1375,25.8,3578,71.4,111.04,14.2,8.6,40.7,21,14,95.7,67.2,74,283673.0
+R0251,2026-03,March,Festive,Green,OUT06,Klang,Central,Standard,University students,1599,30.0,3156,74.6,53.35,15.0,8.3,42.9,22,5,95.7,67.2,74,125605.96
+R0252,2026-03,March,Festive,Green,OUT06,Klang,Central,Standard,Older shoppers,506,12.6,2490,73.7,99.03,7.5,8.1,45.3,31,7,95.7,67.2,74,181732.92
+R0253,2026-04,April,Normal,Grey,OUT06,Klang,Central,Standard,Young families,1042,19.3,3182,71.1,153.48,10.6,5.2,53.0,27,1,95.5,65.9,45,347233.46
+R0254,2026-04,April,Normal,Grey,OUT06,Klang,Central,Standard,Working professionals,1461,23.3,3616,67.2,93.78,13.0,6.2,51.3,19,4,95.5,65.9,45,227880.9
+R0255,2026-04,April,Normal,Grey,OUT06,Klang,Central,Standard,University students,913,26.3,2204,77.4,45.77,15.0,6.4,56.4,22,2,95.5,65.9,45,78078.86
+R0256,2026-04,April,Normal,Grey,OUT06,Klang,Central,Standard,Older shoppers,501,10.9,2297,65.7,76.71,6.8,6.4,52.6,18,10,95.5,65.9,45,115765.29
+R0257,2026-05,May,Normal,Grey,OUT06,Klang,Central,Standard,Young families,1258,18.1,3209,69.1,147.93,9.0,5.2,52.4,36,6,96.1,59.8,42,328022.79
+R0258,2026-05,May,Normal,Grey,OUT06,Klang,Central,Standard,Working professionals,1604,18.8,3565,69.6,89.28,16.2,5.1,46.8,28,5,96.1,59.8,42,221525.11
+R0259,2026-05,May,Normal,Grey,OUT06,Klang,Central,Standard,University students,1167,27.5,2232,70.4,48.03,15.1,5.6,51.6,25,8,96.1,59.8,42,75470.88
+R0260,2026-05,May,Normal,Grey,OUT06,Klang,Central,Standard,Older shoppers,442,11.1,2107,69.1,81.91,8.6,5.7,53.7,21,3,96.1,59.8,42,119255.8
+R0261,2026-06,June,School holiday (start),Red,OUT06,Klang,Central,Standard,Young families,913,18.4,2616,61.1,125.01,10.5,4.9,54.1,19,2,96.2,63.4,63,199812.98
+R0262,2026-06,June,School holiday (start),Red,OUT06,Klang,Central,Standard,Working professionals,1318,25.9,2710,58.6,83.25,15.8,3.9,47.9,24,5,96.2,63.4,63,132206.0
+R0263,2026-06,June,School holiday (start),Red,OUT06,Klang,Central,Standard,University students,737,27.1,1628,64.1,44.28,15.3,4.2,53.5,24,1,96.2,63.4,63,46208.31
+R0264,2026-06,June,School holiday (start),Red,OUT06,Klang,Central,Standard,Older shoppers,355,9.4,1706,62.3,69.37,8.2,3.9,47.8,30,2,96.2,63.4,63,73729.07
+R0265,2026-07,July,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,Young families,916,21.0,2802,69.3,141.28,11.9,5.2,56.4,23,6,96.3,61.9,36,274335.53
+R0266,2026-07,July,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,Working professionals,1386,22.4,3092,59.7,93.95,14.5,5.3,52.7,27,5,96.3,61.9,36,173424.56
+R0267,2026-07,July,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,University students,1087,21.5,2026,63.5,42.49,17.2,5.6,57.4,19,3,96.3,61.9,36,54663.81
+R0268,2026-07,July,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,Older shoppers,435,9.8,2032,64.7,77.74,7.0,4.7,51.6,23,0,96.3,61.9,36,102205.09
+R0269,2026-08,August,Normal,Grey,OUT06,Klang,Central,Standard,Young families,1094,16.6,3484,67.5,135.01,11.5,4.8,55.4,24,4,95.3,53.1,60,317503.02
+R0270,2026-08,August,Normal,Grey,OUT06,Klang,Central,Standard,Working professionals,1375,24.2,3186,62.1,100.52,15.0,5.5,45.4,22,9,95.3,53.1,60,198879.42
+R0271,2026-08,August,Normal,Grey,OUT06,Klang,Central,Standard,University students,1247,21.8,2315,66.1,46.95,15.0,5.4,53.3,25,5,95.3,53.1,60,71843.59
+R0272,2026-08,August,Normal,Grey,OUT06,Klang,Central,Standard,Older shoppers,385,11.4,2147,65.2,73.92,7.2,5.9,49.1,29,4,95.3,53.1,60,103476.47
+R0273,2026-09,September,School holiday (start),Red,OUT06,Klang,Central,Standard,Young families,1024,20.1,2575,61.0,143.29,11.8,4.9,57.3,15,6,95.9,68.4,46,225072.77
+R0274,2026-09,September,School holiday (start),Red,OUT06,Klang,Central,Standard,Working professionals,1233,21.5,2598,59.1,90.17,14.9,5.7,53.4,13,5,95.9,68.4,46,138448.64
+R0275,2026-09,September,School holiday (start),Red,OUT06,Klang,Central,Standard,University students,745,25.5,1590,64.3,41.45,17.8,4.8,48.0,22,3,95.9,68.4,46,42377.24
+R0276,2026-09,September,School holiday (start),Red,OUT06,Klang,Central,Standard,Older shoppers,300,10.9,1659,63.8,75.29,7.2,5.8,52.7,19,3,95.9,68.4,46,79690.1
+R0277,2026-10,October,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,Young families,1035,18.4,2847,67.3,142.82,10.8,5.7,52.3,24,6,95.4,73.9,66,273647.55
+R0278,2026-10,October,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,Working professionals,1296,21.4,3435,63.6,88.08,13.0,5.5,43.0,24,7,95.4,73.9,66,192424.85
+R0279,2026-10,October,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,University students,1056,24.1,1845,63.5,45.24,15.2,5.2,48.6,27,5,95.4,73.9,66,53002.05
+R0280,2026-10,October,School holiday (recovery),Amber,OUT06,Klang,Central,Standard,Older shoppers,312,9.7,1838,66.8,76.96,7.3,6.5,48.9,18,3,95.4,73.9,66,94490.26
+R0281,2026-11,November,Festive,Green,OUT06,Klang,Central,Standard,Young families,1449,18.3,4031,72.9,159.74,12.2,8.4,49.4,24,7,94.8,65.3,69,469411.8
+R0282,2026-11,November,Festive,Green,OUT06,Klang,Central,Standard,Working professionals,1731,26.2,4243,75.7,113.02,13.2,8.3,48.7,29,6,94.8,65.3,69,363014.7
+R0283,2026-11,November,Festive,Green,OUT06,Klang,Central,Standard,University students,1574,31.9,3007,74.4,49.1,16.6,7.0,49.1,25,5,94.8,65.3,69,109846.91
+R0284,2026-11,November,Festive,Green,OUT06,Klang,Central,Standard,Older shoppers,574,11.3,2876,76.8,96.16,7.5,9.2,41.7,18,12,94.8,65.3,69,212395.13
+R0285,2026-12,December,Festive,Green,OUT06,Klang,Central,Standard,Young families,1920,24.2,4612,74.6,167.41,11.8,8.5,53.1,25,13,97.2,66.8,61,575982.81
+R0286,2026-12,December,Festive,Green,OUT06,Klang,Central,Standard,Working professionals,1950,33.7,4415,69.0,120.82,12.8,7.2,48.0,25,17,97.2,66.8,61,368060.01
+R0287,2026-12,December,Festive,Green,OUT06,Klang,Central,Standard,University students,1136,32.8,2247,69.2,61.8,16.5,6.7,51.1,36,3,97.2,66.8,61,96094.3
+R0288,2026-12,December,Festive,Green,OUT06,Klang,Central,Standard,Older shoppers,528,10.9,2660,67.0,85.54,6.6,7.3,41.2,24,9,97.2,66.8,61,152449.39
+R0289,2026-01,January,Normal,Grey,OUT07,Puchong,Central,Standard,Young families,1064,18.1,3330,69.2,141.1,11.6,5.6,54.1,22,9,96.1,61.1,44,325145.2
+R0290,2026-01,January,Normal,Grey,OUT07,Puchong,Central,Standard,Working professionals,1215,23.4,2453,66.8,98.18,14.6,5.8,53.7,21,5,96.1,61.1,44,160878.14
+R0291,2026-01,January,Normal,Grey,OUT07,Puchong,Central,Standard,University students,1093,26.9,1940,64.5,40.95,15.3,5.3,52.4,23,3,96.1,61.1,44,51240.74
+R0292,2026-01,January,Normal,Grey,OUT07,Puchong,Central,Standard,Older shoppers,442,10.6,2234,68.0,83.81,6.8,5.0,53.1,28,5,96.1,61.1,44,127317.45
+R0293,2026-02,February,Festive,Green,OUT07,Puchong,Central,Standard,Young families,1365,22.4,4289,71.0,174.05,11.6,5.5,48.7,29,7,95.3,59.7,85,530015.32
+R0294,2026-02,February,Festive,Green,OUT07,Puchong,Central,Standard,Working professionals,1557,28.0,3291,71.0,112.08,13.3,8.2,44.9,23,10,95.3,59.7,85,261887.25
+R0295,2026-02,February,Festive,Green,OUT07,Puchong,Central,Standard,University students,1083,30.8,2368,77.2,51.16,15.9,8.2,46.0,34,7,95.3,59.7,85,93525.39
+R0296,2026-02,February,Festive,Green,OUT07,Puchong,Central,Standard,Older shoppers,560,11.3,2716,64.4,92.47,7.7,8.1,42.3,23,11,95.3,59.7,85,161739.65
+R0297,2026-03,March,Festive,Green,OUT07,Puchong,Central,Standard,Young families,1466,22.6,4376,69.5,174.7,12.4,7.2,54.0,22,11,93.5,66.6,64,531318.6
+R0298,2026-03,March,Festive,Green,OUT07,Puchong,Central,Standard,Working professionals,1579,27.0,3584,77.8,108.03,13.6,7.5,48.6,22,9,93.5,66.6,64,301225.67
+R0299,2026-03,March,Festive,Green,OUT07,Puchong,Central,Standard,University students,1167,28.3,2836,70.2,51.66,15.2,8.5,43.8,15,7,93.5,66.6,64,102848.45
+R0300,2026-03,March,Festive,Green,OUT07,Puchong,Central,Standard,Older shoppers,516,13.2,2459,67.7,87.95,7.2,9.0,46.8,19,7,93.5,66.6,64,146414.15
+R0301,2026-04,April,Normal,Grey,OUT07,Puchong,Central,Standard,Young families,1029,17.4,3232,69.8,149.42,10.4,5.6,62.3,25,7,95.6,62.1,36,337081.96
+R0302,2026-04,April,Normal,Grey,OUT07,Puchong,Central,Standard,Working professionals,1367,23.5,3214,65.0,91.91,14.8,5.2,52.0,26,6,95.6,62.1,36,192009.18
+R0303,2026-04,April,Normal,Grey,OUT07,Puchong,Central,Standard,University students,929,20.7,1916,67.8,46.66,17.6,5.8,53.0,24,5,95.6,62.1,36,60613.58
+R0304,2026-04,April,Normal,Grey,OUT07,Puchong,Central,Standard,Older shoppers,440,10.0,2041,65.9,82.4,7.5,5.5,48.6,25,3,95.6,62.1,36,110829.57
+R0305,2026-05,May,Normal,Grey,OUT07,Puchong,Central,Standard,Young families,1257,16.4,3362,71.3,147.81,13.1,6.2,60.9,26,5,96.1,56.9,38,354316.24
+R0306,2026-05,May,Normal,Grey,OUT07,Puchong,Central,Standard,Working professionals,1652,25.6,3176,66.6,93.49,13.3,5.5,53.4,26,7,96.1,56.9,38,197751.54
+R0307,2026-05,May,Normal,Grey,OUT07,Puchong,Central,Standard,University students,888,24.8,1707,69.7,42.56,14.6,6.0,50.9,25,5,96.1,56.9,38,50636.99
+R0308,2026-05,May,Normal,Grey,OUT07,Puchong,Central,Standard,Older shoppers,451,11.0,2219,60.6,77.86,6.8,6.3,50.8,27,3,96.1,56.9,38,104699.43
+R0309,2026-06,June,School holiday (start),Red,OUT07,Puchong,Central,Standard,Young families,754,18.8,2311,65.3,120.91,11.3,4.5,56.2,21,2,96.3,65.7,58,182463.23
+R0310,2026-06,June,School holiday (start),Red,OUT07,Puchong,Central,Standard,Working professionals,867,18.8,2356,62.5,83.75,15.0,4.9,50.6,18,2,96.3,65.7,58,123321.88
+R0311,2026-06,June,School holiday (start),Red,OUT07,Puchong,Central,Standard,University students,685,23.0,1423,67.5,42.27,14.9,4.3,51.7,19,4,96.3,65.7,58,40601.39
+R0312,2026-06,June,School holiday (start),Red,OUT07,Puchong,Central,Standard,Older shoppers,331,11.1,1589,62.8,77.24,5.8,5.8,49.4,23,5,96.3,65.7,58,77077.18
+R0313,2026-07,July,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,Young families,889,18.8,2304,69.6,148.28,10.2,5.3,57.6,27,1,95.3,66.0,33,237779.44
+R0314,2026-07,July,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,Working professionals,1086,24.3,2772,65.2,89.99,14.5,5.3,50.8,22,9,95.3,66.0,33,162642.89
+R0315,2026-07,July,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,University students,962,23.5,2034,66.1,44.74,15.7,5.8,51.7,22,2,95.3,66.0,33,60151.77
+R0316,2026-07,July,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,Older shoppers,344,8.6,1706,64.0,70.91,8.7,6.0,53.3,23,2,95.3,66.0,33,77422.37
+R0317,2026-08,August,Normal,Grey,OUT07,Puchong,Central,Standard,Young families,1327,17.3,3481,70.8,143.82,11.4,5.1,54.9,28,5,95.2,59.3,44,354451.29
+R0318,2026-08,August,Normal,Grey,OUT07,Puchong,Central,Standard,Working professionals,1232,21.8,3283,67.5,90.97,15.3,5.7,51.4,22,4,95.2,59.3,44,201591.79
+R0319,2026-08,August,Normal,Grey,OUT07,Puchong,Central,Standard,University students,934,27.2,1902,68.0,45.04,13.5,5.3,52.7,22,3,95.2,59.3,44,58252.93
+R0320,2026-08,August,Normal,Grey,OUT07,Puchong,Central,Standard,Older shoppers,430,8.6,2234,63.4,80.54,8.3,5.7,55.6,24,8,95.2,59.3,44,114073.31
+R0321,2026-09,September,School holiday (start),Red,OUT07,Puchong,Central,Standard,Young families,956,19.3,2232,61.5,118.28,10.1,5.2,53.5,17,3,94.8,72.8,57,162360.59
+R0322,2026-09,September,School holiday (start),Red,OUT07,Puchong,Central,Standard,Working professionals,1163,29.2,2674,58.8,83.91,13.4,4.7,47.0,20,4,94.8,72.8,57,131932.7
+R0323,2026-09,September,School holiday (start),Red,OUT07,Puchong,Central,Standard,University students,898,26.3,1618,64.5,42.21,16.5,5.4,46.8,15,1,94.8,72.8,57,44050.78
+R0324,2026-09,September,School holiday (start),Red,OUT07,Puchong,Central,Standard,Older shoppers,253,8.9,1543,60.9,68.35,6.0,5.1,48.7,13,5,94.8,72.8,57,64227.61
+R0325,2026-10,October,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,Young families,1121,18.7,2910,68.4,123.96,12.9,5.5,52.5,21,8,95.4,71.0,66,246734.94
+R0326,2026-10,October,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,Working professionals,1346,24.4,2851,64.0,91.12,15.6,4.9,51.0,24,5,95.4,71.0,66,166261.2
+R0327,2026-10,October,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,University students,1097,22.9,2062,70.5,47.52,16.8,4.7,44.7,25,1,95.4,71.0,66,69080.3
+R0328,2026-10,October,School holiday (recovery),Amber,OUT07,Puchong,Central,Standard,Older shoppers,296,10.6,1924,67.4,73.02,7.1,5.0,46.5,27,2,95.4,71.0,66,94690.58
+R0329,2026-11,November,Festive,Green,OUT07,Puchong,Central,Standard,Young families,1216,24.5,3859,70.8,191.38,9.7,7.8,53.0,26,9,95.5,56.1,66,522883.08
+R0330,2026-11,November,Festive,Green,OUT07,Puchong,Central,Standard,Working professionals,2342,28.4,4308,77.2,115.33,13.1,7.8,51.9,21,13,95.5,56.1,66,383561.75
+R0331,2026-11,November,Festive,Green,OUT07,Puchong,Central,Standard,University students,1400,29.3,3059,72.5,52.11,17.7,8.1,49.5,23,10,95.5,56.1,66,115568.26
+R0332,2026-11,November,Festive,Green,OUT07,Puchong,Central,Standard,Older shoppers,604,12.9,3022,77.9,89.79,7.6,8.8,49.0,29,7,95.5,56.1,66,211378.05
+R0333,2026-12,December,Festive,Green,OUT07,Puchong,Central,Standard,Young families,1254,23.2,3796,68.7,185.82,12.0,7.5,55.1,22,9,96.1,55.5,64,484591.06
+R0334,2026-12,December,Festive,Green,OUT07,Puchong,Central,Standard,Working professionals,1639,28.9,3872,71.7,108.73,14.6,9.0,53.6,20,17,96.1,55.5,64,301858.84
+R0335,2026-12,December,Festive,Green,OUT07,Puchong,Central,Standard,University students,1562,35.6,3055,74.2,54.08,15.5,7.1,48.6,25,7,96.1,55.5,64,122589.08
+R0336,2026-12,December,Festive,Green,OUT07,Puchong,Central,Standard,Older shoppers,397,10.4,2406,71.3,89.13,7.0,9.7,46.6,22,12,96.1,55.5,64,152900.55
+R0337,2026-01,January,Normal,Grey,OUT08,Ampang,Central,Standard,Young families,1289,15.0,3241,70.1,156.2,10.8,6.1,57.5,26,4,94.7,62.5,42,354877.18
+R0338,2026-01,January,Normal,Grey,OUT08,Ampang,Central,Standard,Working professionals,1495,27.6,3105,69.9,91.43,13.4,5.7,48.2,25,6,94.7,62.5,42,198439.21
+R0339,2026-01,January,Normal,Grey,OUT08,Ampang,Central,Standard,University students,1222,24.3,2157,68.0,41.41,16.7,5.6,47.9,23,7,94.7,62.5,42,60738.53
+R0340,2026-01,January,Normal,Grey,OUT08,Ampang,Central,Standard,Older shoppers,335,8.8,1768,71.5,83.0,7.8,6.5,51.6,18,4,94.7,62.5,42,104921.96
+R0341,2026-02,February,Festive,Green,OUT08,Ampang,Central,Standard,Young families,1495,20.3,3924,72.9,160.21,10.4,8.0,53.3,22,12,95.8,60.2,71,458296.09
+R0342,2026-02,February,Festive,Green,OUT08,Ampang,Central,Standard,Working professionals,1750,27.4,4311,74.4,124.94,13.4,6.8,41.8,26,11,95.8,60.2,71,400730.56
+R0343,2026-02,February,Festive,Green,OUT08,Ampang,Central,Standard,University students,1339,25.4,2776,70.3,54.98,16.7,7.0,44.9,23,7,95.8,60.2,71,107295.01
+R0344,2026-02,February,Festive,Green,OUT08,Ampang,Central,Standard,Older shoppers,521,13.4,2367,70.3,92.09,6.9,8.4,45.2,26,6,95.8,60.2,71,153237.85
+R0345,2026-03,March,Festive,Green,OUT08,Ampang,Central,Standard,Young families,1354,17.5,4247,72.0,172.81,11.8,6.7,55.2,22,11,95.8,62.7,56,528425.33
+R0346,2026-03,March,Festive,Green,OUT08,Ampang,Central,Standard,Working professionals,1943,26.5,4231,70.3,110.94,14.6,7.7,46.4,31,16,95.8,62.7,56,329979.16
+R0347,2026-03,March,Festive,Green,OUT08,Ampang,Central,Standard,University students,1549,31.5,2810,75.9,49.24,15.4,7.7,45.9,27,9,95.8,62.7,56,105018.58
+R0348,2026-03,March,Festive,Green,OUT08,Ampang,Central,Standard,Older shoppers,447,12.5,2581,72.5,91.2,7.8,8.2,50.2,28,12,95.8,62.7,56,170655.72
+R0349,2026-04,April,Normal,Grey,OUT08,Ampang,Central,Standard,Young families,1218,17.3,3232,70.5,138.98,10.6,6.4,53.3,23,5,95.8,63.7,58,316674.27
+R0350,2026-04,April,Normal,Grey,OUT08,Ampang,Central,Standard,Working professionals,1561,18.0,2994,71.3,97.29,8.1,6.0,53.4,13,5,95.8,63.7,58,207687.1
+R0351,2026-04,April,Normal,Grey,OUT08,Ampang,Central,Standard,University students,1228,20.9,2174,66.9,39.97,16.7,6.6,45.8,20,8,95.8,63.7,58,58132.61
+R0352,2026-04,April,Normal,Grey,OUT08,Ampang,Central,Standard,Older shoppers,379,10.2,2022,68.0,80.81,7.5,6.3,52.1,23,5,95.8,63.7,58,111110.52
+R0353,2026-05,May,Normal,Grey,OUT08,Ampang,Central,Standard,Young families,990,21.4,2988,63.5,148.33,11.7,6.1,53.6,21,6,96.0,62.0,51,281438.38
+R0354,2026-05,May,Normal,Grey,OUT08,Ampang,Central,Standard,Working professionals,1357,21.6,3027,67.3,103.19,15.3,6.8,49.1,15,7,96.0,62.0,51,210215.68
+R0355,2026-05,May,Normal,Grey,OUT08,Ampang,Central,Standard,University students,1342,22.2,2104,65.8,47.34,10.7,5.8,50.0,25,3,96.0,62.0,51,65539.01
+R0356,2026-05,May,Normal,Grey,OUT08,Ampang,Central,Standard,Older shoppers,353,9.4,2209,68.0,95.26,7.3,6.3,53.5,19,4,96.0,62.0,51,143091.95
+R0357,2026-06,June,School holiday (start),Red,OUT08,Ampang,Central,Standard,Young families,777,18.9,2083,66.1,139.53,12.7,5.0,55.0,11,1,94.5,66.1,63,192113.69
+R0358,2026-06,June,School holiday (start),Red,OUT08,Ampang,Central,Standard,Working professionals,960,23.0,2405,64.2,89.1,16.0,5.3,46.7,17,4,94.5,66.1,63,137571.29
+R0359,2026-06,June,School holiday (start),Red,OUT08,Ampang,Central,Standard,University students,939,26.5,1870,62.4,41.73,14.8,5.5,51.8,20,2,94.5,66.1,63,48693.9
+R0360,2026-06,June,School holiday (start),Red,OUT08,Ampang,Central,Standard,Older shoppers,311,8.4,1661,63.5,74.35,8.1,4.9,45.9,16,0,94.5,66.1,63,78419.55
+R0361,2026-07,July,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,Young families,1028,16.2,2640,69.6,150.16,11.4,5.1,56.6,36,7,97.4,66.8,44,275909.99
+R0362,2026-07,July,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,Working professionals,1415,23.5,2719,63.4,91.32,13.6,4.8,53.1,31,2,97.4,66.8,44,157421.62
+R0363,2026-07,July,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,University students,942,25.6,1829,67.1,44.54,15.0,4.6,46.9,29,3,97.4,66.8,44,54662.12
+R0364,2026-07,July,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,Older shoppers,263,10.8,1703,66.5,78.54,6.6,5.7,49.7,25,3,97.4,66.8,44,88946.16
+R0365,2026-08,August,Normal,Grey,OUT08,Ampang,Central,Standard,Young families,1300,19.2,3355,71.9,149.96,11.4,6.2,49.0,21,10,96.4,71.6,64,361740.26
+R0366,2026-08,August,Normal,Grey,OUT08,Ampang,Central,Standard,Working professionals,1558,22.9,2964,63.5,93.36,16.3,5.9,54.8,26,3,96.4,71.6,64,175716.59
+R0367,2026-08,August,Normal,Grey,OUT08,Ampang,Central,Standard,University students,994,25.9,1969,71.5,48.13,17.4,5.4,50.6,32,1,96.4,71.6,64,67759.1
+R0368,2026-08,August,Normal,Grey,OUT08,Ampang,Central,Standard,Older shoppers,479,9.9,2226,67.4,83.98,8.4,7.4,48.1,25,3,96.4,71.6,64,125997.21
+R0369,2026-09,September,School holiday (start),Red,OUT08,Ampang,Central,Standard,Young families,1100,20.9,2764,62.6,133.82,10.4,5.1,54.3,22,6,95.7,63.9,57,231543.93
+R0370,2026-09,September,School holiday (start),Red,OUT08,Ampang,Central,Standard,Working professionals,943,22.3,2383,67.6,101.61,12.7,4.2,52.0,24,0,95.7,63.9,57,163684.36
+R0371,2026-09,September,School holiday (start),Red,OUT08,Ampang,Central,Standard,University students,757,23.2,1688,61.5,40.79,15.6,4.0,51.7,23,1,95.7,63.9,57,42344.91
+R0372,2026-09,September,School holiday (start),Red,OUT08,Ampang,Central,Standard,Older shoppers,298,9.0,1428,64.9,61.33,8.1,4.3,52.4,34,3,95.7,63.9,57,56838.93
+R0373,2026-10,October,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,Young families,782,20.9,2599,68.0,128.43,12.8,5.1,53.6,32,3,96.3,64.0,57,226976.91
+R0374,2026-10,October,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,Working professionals,1556,22.5,3146,67.1,93.12,14.1,5.3,48.8,22,4,96.3,64.0,57,196573.15
+R0375,2026-10,October,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,University students,897,26.6,1858,67.8,37.16,16.5,5.2,48.5,16,3,96.3,64.0,57,46811.34
+R0376,2026-10,October,School holiday (recovery),Amber,OUT08,Ampang,Central,Standard,Older shoppers,325,9.8,1649,66.6,85.11,7.3,5.0,51.9,27,4,96.3,64.0,57,93470.7
+R0377,2026-11,November,Festive,Green,OUT08,Ampang,Central,Standard,Young families,1277,24.9,4297,72.2,162.19,10.3,8.3,50.8,24,14,96.3,57.1,73,503183.77
+R0378,2026-11,November,Festive,Green,OUT08,Ampang,Central,Standard,Working professionals,1485,30.5,3627,73.8,103.11,15.1,7.6,41.7,27,9,96.3,57.1,73,275997.22
+R0379,2026-11,November,Festive,Green,OUT08,Ampang,Central,Standard,University students,1483,30.9,2686,68.2,48.82,16.8,7.5,49.3,25,8,96.3,57.1,73,89431.01
+R0380,2026-11,November,Festive,Green,OUT08,Ampang,Central,Standard,Older shoppers,483,13.0,2473,71.4,100.64,6.8,7.6,51.3,27,7,96.3,57.1,73,177702.26
+R0381,2026-12,December,Festive,Green,OUT08,Ampang,Central,Standard,Young families,1364,20.0,3760,78.0,156.22,10.5,5.9,46.1,23,8,96.1,52.6,90,458162.02
+R0382,2026-12,December,Festive,Green,OUT08,Ampang,Central,Standard,Working professionals,1854,26.1,4379,74.9,106.43,15.8,7.5,43.4,33,13,96.1,52.6,90,349076.67
+R0383,2026-12,December,Festive,Green,OUT08,Ampang,Central,Standard,University students,1407,34.1,2982,70.0,52.23,15.3,7.7,48.4,20,4,96.1,52.6,90,109024.9
+R0384,2026-12,December,Festive,Green,OUT08,Ampang,Central,Standard,Older shoppers,586,14.0,2904,71.3,92.78,6.2,9.0,44.3,22,15,96.1,52.6,90,192105.81
+R0385,2026-01,January,Normal,Grey,OUT09,Kajang,Central,Standard,Young families,930,15.0,2197,65.8,134.73,11.2,6.6,50.8,18,7,95.5,52.0,70,194769.19
+R0386,2026-01,January,Normal,Grey,OUT09,Kajang,Central,Standard,Working professionals,772,19.8,1822,67.8,106.87,16.3,4.6,52.0,28,3,95.5,52.0,70,132018.22
+R0387,2026-01,January,Normal,Grey,OUT09,Kajang,Central,Standard,University students,596,28.7,1222,65.0,45.1,16.9,4.5,44.1,28,2,95.5,52.0,70,35822.93
+R0388,2026-01,January,Normal,Grey,OUT09,Kajang,Central,Standard,Older shoppers,289,10.7,1523,70.3,73.63,7.0,5.9,49.1,21,4,95.5,52.0,70,78833.36
+R0389,2026-02,February,Festive,Green,OUT09,Kajang,Central,Standard,Young families,1087,23.0,2824,75.0,164.72,10.7,8.5,51.9,22,10,95.9,54.4,82,348876.96
+R0390,2026-02,February,Festive,Green,OUT09,Kajang,Central,Standard,Working professionals,1397,33.2,3226,70.2,111.25,14.4,8.2,45.6,23,5,95.9,54.4,82,251942.54
+R0391,2026-02,February,Festive,Green,OUT09,Kajang,Central,Standard,University students,931,38.5,1929,75.6,58.04,17.6,6.9,46.6,26,5,95.9,54.4,82,84641.12
+R0392,2026-02,February,Festive,Green,OUT09,Kajang,Central,Standard,Older shoppers,374,11.6,2009,68.9,88.83,6.8,8.7,46.1,18,5,95.9,54.4,82,122958.57
+R0393,2026-03,March,Festive,Green,OUT09,Kajang,Central,Standard,Young families,1102,28.3,2982,74.2,187.99,12.5,5.9,54.3,25,7,96.4,78.4,64,415954.95
+R0394,2026-03,March,Festive,Green,OUT09,Kajang,Central,Standard,Working professionals,1343,30.9,3035,70.5,104.4,11.7,6.6,47.3,34,12,96.4,78.4,64,223382.07
+R0395,2026-03,March,Festive,Green,OUT09,Kajang,Central,Standard,University students,970,29.6,2019,73.7,58.71,18.6,7.5,51.2,21,3,96.4,78.4,64,87360.66
+R0396,2026-03,March,Festive,Green,OUT09,Kajang,Central,Standard,Older shoppers,533,12.6,2419,71.7,91.93,7.9,8.5,48.1,17,9,96.4,78.4,64,159445.51
+R0397,2026-04,April,Normal,Grey,OUT09,Kajang,Central,Standard,Young families,960,17.0,2272,69.7,145.08,11.8,5.1,57.3,24,3,95.2,69.1,59,229746.37
+R0398,2026-04,April,Normal,Grey,OUT09,Kajang,Central,Standard,Working professionals,1062,26.4,2515,73.0,93.53,14.4,5.3,46.9,21,3,95.2,69.1,59,171716.4
+R0399,2026-04,April,Normal,Grey,OUT09,Kajang,Central,Standard,University students,817,25.9,1559,66.2,45.39,12.8,6.0,48.4,20,4,95.2,69.1,59,46845.11
+R0400,2026-04,April,Normal,Grey,OUT09,Kajang,Central,Standard,Older shoppers,271,9.9,1358,66.5,82.02,7.1,5.3,54.1,24,1,95.2,69.1,59,74069.8
+R0401,2026-05,May,Normal,Grey,OUT09,Kajang,Central,Standard,Young families,716,17.6,2138,68.1,132.98,11.2,6.1,49.2,21,9,95.2,67.1,68,193615.95
+R0402,2026-05,May,Normal,Grey,OUT09,Kajang,Central,Standard,Working professionals,1000,25.8,2298,67.9,98.65,10.6,5.7,50.5,19,4,95.2,67.1,68,153927.74
+R0403,2026-05,May,Normal,Grey,OUT09,Kajang,Central,Standard,University students,867,29.0,1568,67.4,49.15,16.1,5.7,50.0,30,1,95.2,67.1,68,51943.29
+R0404,2026-05,May,Normal,Grey,OUT09,Kajang,Central,Standard,Older shoppers,326,9.5,1697,67.8,80.16,8.4,7.2,51.7,24,3,95.2,67.1,68,92229.37
+R0405,2026-06,June,School holiday (start),Red,OUT09,Kajang,Central,Standard,Young families,660,18.1,1752,65.5,143.72,12.5,4.6,50.4,23,1,95.5,64.4,58,164927.32
+R0406,2026-06,June,School holiday (start),Red,OUT09,Kajang,Central,Standard,Working professionals,729,20.5,2017,65.0,88.71,14.6,4.3,49.4,13,1,95.5,64.4,58,116303.25
+R0407,2026-06,June,School holiday (start),Red,OUT09,Kajang,Central,Standard,University students,567,25.9,1183,61.6,40.55,18.3,5.1,49.5,16,3,95.5,64.4,58,29549.92
+R0408,2026-06,June,School holiday (start),Red,OUT09,Kajang,Central,Standard,Older shoppers,241,12.1,1200,63.5,64.89,7.2,5.7,52.7,24,2,95.5,64.4,58,49446.18
+R0409,2026-07,July,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,Young families,682,14.5,1976,67.0,135.15,10.6,5.5,50.2,20,6,96.8,61.3,56,178927.79
+R0410,2026-07,July,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,Working professionals,710,21.8,2119,68.9,97.23,14.9,6.0,49.0,28,5,96.8,61.3,56,141954.92
+R0411,2026-07,July,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,University students,657,26.0,1354,61.8,45.35,16.7,5.9,49.7,31,5,96.8,61.3,56,37947.61
+R0412,2026-07,July,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,Older shoppers,249,9.9,1316,66.1,80.52,7.0,5.6,45.5,26,3,96.8,61.3,56,70042.42
+R0413,2026-08,August,Normal,Grey,OUT09,Kajang,Central,Standard,Young families,759,19.1,2185,71.4,157.94,10.1,5.3,51.8,18,3,95.2,62.5,40,246400.61
+R0414,2026-08,August,Normal,Grey,OUT09,Kajang,Central,Standard,Working professionals,979,22.6,2393,67.6,92.92,15.6,5.8,53.2,31,4,95.2,62.5,40,150313.71
+R0415,2026-08,August,Normal,Grey,OUT09,Kajang,Central,Standard,University students,824,26.7,1526,65.3,48.42,17.0,5.4,54.0,19,3,95.2,62.5,40,48249.46
+R0416,2026-08,August,Normal,Grey,OUT09,Kajang,Central,Standard,Older shoppers,252,10.0,1235,65.1,79.71,7.2,7.2,52.2,25,5,95.2,62.5,40,64085.64
+R0417,2026-09,September,School holiday (start),Red,OUT09,Kajang,Central,Standard,Young families,591,15.6,1770,61.9,128.16,11.8,4.6,53.3,20,5,95.4,64.1,61,140415.94
+R0418,2026-09,September,School holiday (start),Red,OUT09,Kajang,Central,Standard,Working professionals,762,20.3,1724,60.6,84.29,14.4,4.4,44.9,24,3,95.4,64.1,61,88061.47
+R0419,2026-09,September,School holiday (start),Red,OUT09,Kajang,Central,Standard,University students,812,32.5,1337,62.2,40.86,17.3,3.9,42.3,21,2,95.4,64.1,61,33979.75
+R0420,2026-09,September,School holiday (start),Red,OUT09,Kajang,Central,Standard,Older shoppers,218,8.3,1282,63.0,69.58,7.1,5.5,54.1,16,0,95.4,64.1,61,56196.98
+R0421,2026-10,October,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,Young families,811,14.9,2380,67.5,127.84,9.8,5.1,55.1,23,2,97.9,63.0,62,205374.96
+R0422,2026-10,October,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,Working professionals,917,21.5,2157,62.7,95.6,13.7,4.7,48.2,32,4,97.9,63.0,62,129293.17
+R0423,2026-10,October,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,University students,789,25.0,1389,64.7,42.75,16.9,6.1,49.5,22,5,97.9,63.0,62,38418.7
+R0424,2026-10,October,School holiday (recovery),Amber,OUT09,Kajang,Central,Standard,Older shoppers,230,11.0,1558,68.9,74.88,6.2,6.1,48.5,33,5,97.9,63.0,62,80380.83
+R0425,2026-11,November,Festive,Green,OUT09,Kajang,Central,Standard,Young families,1152,23.7,2867,69.2,157.05,13.1,7.0,51.5,26,9,96.5,74.2,77,311581.55
+R0426,2026-11,November,Festive,Green,OUT09,Kajang,Central,Standard,Working professionals,1154,32.0,2719,77.1,122.5,15.7,7.3,45.8,24,6,96.5,74.2,77,256802.75
+R0427,2026-11,November,Festive,Green,OUT09,Kajang,Central,Standard,University students,874,37.7,1965,68.7,56.55,14.4,7.5,49.6,26,7,96.5,74.2,77,76339.96
+R0428,2026-11,November,Festive,Green,OUT09,Kajang,Central,Standard,Older shoppers,488,11.9,2126,71.0,96.41,6.7,8.4,47.6,18,5,96.5,74.2,77,145527.04
+R0429,2026-12,December,Festive,Green,OUT09,Kajang,Central,Standard,Young families,999,23.1,3198,71.0,174.69,10.9,7.6,54.0,23,15,95.6,71.1,56,396647.62
+R0430,2026-12,December,Festive,Green,OUT09,Kajang,Central,Standard,Working professionals,1363,27.8,2736,73.2,112.2,14.9,7.2,54.3,22,3,95.6,71.1,56,224708.77
+R0431,2026-12,December,Festive,Green,OUT09,Kajang,Central,Standard,University students,1182,32.6,1959,64.4,43.34,17.6,8.5,46.6,21,0,95.6,71.1,56,54677.57
+R0432,2026-12,December,Festive,Green,OUT09,Kajang,Central,Standard,Older shoppers,309,14.3,1845,76.8,107.08,7.5,8.3,50.1,22,3,95.6,71.1,56,151728.08
+R0433,2026-01,January,Normal,Grey,OUT10,George Town,Northern,SmartStore,Young families,1417,22.3,2958,70.2,151.01,31.7,3.4,62.2,44,2,97.3,94.0,54,313574.68
+R0434,2026-01,January,Normal,Grey,OUT10,George Town,Northern,SmartStore,Working professionals,1717,32.2,2625,70.1,100.72,45.0,2.9,55.6,43,3,97.3,94.0,54,185337.39
+R0435,2026-01,January,Normal,Grey,OUT10,George Town,Northern,SmartStore,University students,1572,31.4,1818,67.3,44.32,42.2,2.9,59.4,41,1,97.3,94.0,54,54226.14
+R0436,2026-01,January,Normal,Grey,OUT10,George Town,Northern,SmartStore,Older shoppers,559,15.6,1810,70.9,95.73,24.2,3.3,54.1,41,2,97.3,94.0,54,122849.35
+R0437,2026-02,February,Festive,Green,OUT10,George Town,Northern,SmartStore,Young families,1776,27.0,3463,78.1,179.33,32.6,3.7,63.6,42,1,97.5,96.2,48,485016.46
+R0438,2026-02,February,Festive,Green,OUT10,George Town,Northern,SmartStore,Working professionals,2300,36.2,3573,79.3,114.61,42.3,4.1,57.0,38,2,97.5,96.2,48,324734.71
+R0439,2026-02,February,Festive,Green,OUT10,George Town,Northern,SmartStore,University students,2292,50.3,2571,80.8,58.3,56.2,4.7,61.4,48,2,97.5,96.2,48,121110.55
+R0440,2026-02,February,Festive,Green,OUT10,George Town,Northern,SmartStore,Older shoppers,695,16.8,2463,72.8,97.98,17.4,5.6,62.7,45,3,97.5,96.2,48,175684.41
+R0441,2026-03,March,Festive,Green,OUT10,George Town,Northern,SmartStore,Young families,2160,24.6,3438,79.3,159.53,38.1,4.5,66.6,45,3,98.7,96.9,51,434932.06
+R0442,2026-03,March,Festive,Green,OUT10,George Town,Northern,SmartStore,Working professionals,2175,35.5,3206,77.2,113.02,40.1,4.1,58.7,51,3,98.7,96.9,51,279728.12
+R0443,2026-03,March,Festive,Green,OUT10,George Town,Northern,SmartStore,University students,1712,45.4,2435,70.6,52.78,45.8,4.2,54.6,42,2,98.7,96.9,51,90734.63
+R0444,2026-03,March,Festive,Green,OUT10,George Town,Northern,SmartStore,Older shoppers,740,16.9,2232,73.8,96.78,23.1,4.4,56.6,48,4,98.7,96.9,51,159417.56
+R0445,2026-04,April,Normal,Grey,OUT10,George Town,Northern,SmartStore,Young families,1455,22.5,2750,70.0,156.88,35.4,3.7,58.5,40,1,98.5,97.9,70,301994.0
+R0446,2026-04,April,Normal,Grey,OUT10,George Town,Northern,SmartStore,Working professionals,2323,28.0,2945,67.1,100.51,50.8,2.5,56.0,50,0,98.5,97.9,70,198617.31
+R0447,2026-04,April,Normal,Grey,OUT10,George Town,Northern,SmartStore,University students,1680,37.0,1844,73.5,48.72,58.1,3.4,51.2,56,2,98.5,97.9,70,66032.16
+R0448,2026-04,April,Normal,Grey,OUT10,George Town,Northern,SmartStore,Older shoppers,590,14.1,1958,68.8,87.15,22.2,4.1,50.3,44,1,98.5,97.9,70,117400.11
+R0449,2026-05,May,Normal,Grey,OUT10,George Town,Northern,SmartStore,Young families,1608,26.3,2963,64.3,157.63,34.9,2.9,64.5,47,2,99.3,89.2,56,300318.09
+R0450,2026-05,May,Normal,Grey,OUT10,George Town,Northern,SmartStore,Working professionals,1395,31.7,2557,68.9,104.76,45.4,2.9,56.5,49,1,99.3,89.2,56,184563.34
+R0451,2026-05,May,Normal,Grey,OUT10,George Town,Northern,SmartStore,University students,1447,37.4,1798,70.2,48.33,55.5,2.8,57.4,47,3,99.3,89.2,56,61001.93
+R0452,2026-05,May,Normal,Grey,OUT10,George Town,Northern,SmartStore,Older shoppers,475,13.1,1663,73.5,89.88,23.2,3.0,55.1,46,0,99.3,89.2,56,109860.77
+R0453,2026-06,June,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,Young families,1052,22.1,2171,65.6,144.41,34.7,2.5,65.0,43,1,99.0,92.4,35,205665.26
+R0454,2026-06,June,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,Working professionals,1404,25.2,2052,72.4,87.53,43.1,3.6,63.1,36,0,99.0,92.4,35,130038.77
+R0455,2026-06,June,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,University students,1099,32.4,1384,64.6,47.67,52.2,3.0,62.5,46,1,99.0,92.4,35,42620.03
+R0456,2026-06,June,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,Older shoppers,430,13.2,1504,66.3,78.45,23.1,2.6,59.9,43,1,99.0,92.4,35,78226.57
+R0457,2026-07,July,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,Young families,1688,26.6,2786,68.2,146.97,34.9,2.9,65.6,45,1,99.0,93.0,39,279250.64
+R0458,2026-07,July,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,Working professionals,1670,27.4,2399,69.5,94.2,46.8,3.1,62.2,41,4,99.0,93.0,39,157060.13
+R0459,2026-07,July,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,University students,1265,36.8,1534,72.0,44.26,48.5,2.7,62.3,48,0,99.0,93.0,39,48884.28
+R0460,2026-07,July,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,Older shoppers,451,12.5,1556,66.4,87.79,24.5,3.1,57.6,46,0,99.0,93.0,39,90703.22
+R0461,2026-08,August,Normal,Grey,OUT10,George Town,Northern,SmartStore,Young families,1459,23.0,2627,70.5,144.25,38.4,3.2,62.8,45,3,97.7,85.4,36,267156.05
+R0462,2026-08,August,Normal,Grey,OUT10,George Town,Northern,SmartStore,Working professionals,1931,34.1,2634,73.7,93.03,42.5,3.3,60.9,52,0,97.7,85.4,36,180595.23
+R0463,2026-08,August,Normal,Grey,OUT10,George Town,Northern,SmartStore,University students,1564,29.5,1963,68.1,48.44,37.8,2.8,61.9,49,4,97.7,85.4,36,64754.74
+R0464,2026-08,August,Normal,Grey,OUT10,George Town,Northern,SmartStore,Older shoppers,471,13.0,1820,69.9,92.44,21.2,4.0,63.8,48,0,97.7,85.4,36,117600.32
+R0465,2026-09,September,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,Young families,993,24.5,2216,70.7,144.03,38.1,2.9,60.4,39,0,98.9,95.5,49,225653.53
+R0466,2026-09,September,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,Working professionals,1527,29.4,2069,63.8,98.12,41.3,2.6,55.1,44,2,98.9,95.5,49,129520.56
+R0467,2026-09,September,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,University students,1062,34.8,1526,70.4,41.25,48.4,2.8,58.4,40,2,98.9,95.5,49,44315.04
+R0468,2026-09,September,School holiday (start),Red,OUT10,George Town,Northern,SmartStore,Older shoppers,394,13.3,1426,64.2,74.71,22.5,3.0,54.4,38,2,98.9,95.5,49,68396.41
+R0469,2026-10,October,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,Young families,951,20.8,2433,65.3,146.18,32.7,3.0,66.5,48,2,98.5,94.9,49,232243.33
+R0470,2026-10,October,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,Working professionals,1485,35.0,2348,65.8,103.41,45.9,3.8,58.5,48,2,98.5,94.9,49,159766.8
+R0471,2026-10,October,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,University students,1197,27.6,1490,65.2,47.67,48.4,3.1,62.1,43,0,98.5,94.9,49,46310.45
+R0472,2026-10,October,School holiday (recovery),Amber,OUT10,George Town,Northern,SmartStore,Older shoppers,502,11.5,1705,72.4,80.97,18.0,3.4,59.2,42,2,98.5,94.9,49,99950.99
+R0473,2026-11,November,Festive,Green,OUT10,George Town,Northern,SmartStore,Young families,1961,31.3,3508,75.2,174.91,37.8,4.9,59.8,40,5,98.2,92.3,80,461415.38
+R0474,2026-11,November,Festive,Green,OUT10,George Town,Northern,SmartStore,Working professionals,2509,36.0,3447,74.8,112.1,46.0,4.1,56.0,48,1,98.2,92.3,80,289033.71
+R0475,2026-11,November,Festive,Green,OUT10,George Town,Northern,SmartStore,University students,1612,44.8,2114,74.6,53.26,51.3,3.7,56.5,45,1,98.2,92.3,80,83993.36
+R0476,2026-11,November,Festive,Green,OUT10,George Town,Northern,SmartStore,Older shoppers,617,15.2,2637,70.5,93.7,29.2,4.6,47.4,47,3,98.2,92.3,80,174196.26
+R0477,2026-12,December,Festive,Green,OUT10,George Town,Northern,SmartStore,Young families,1832,29.8,3308,74.1,166.03,36.9,4.3,61.4,40,4,97.1,88.6,62,406977.38
+R0478,2026-12,December,Festive,Green,OUT10,George Town,Northern,SmartStore,Working professionals,2835,37.0,3900,79.3,123.02,41.1,3.4,55.0,52,2,97.1,88.6,62,380463.95
+R0479,2026-12,December,Festive,Green,OUT10,George Town,Northern,SmartStore,University students,1811,42.4,2137,74.6,59.4,50.4,4.9,51.1,40,2,97.1,88.6,62,94695.6
+R0480,2026-12,December,Festive,Green,OUT10,George Town,Northern,SmartStore,Older shoppers,720,15.8,2410,79.4,95.7,21.3,4.7,59.5,41,3,97.1,88.6,62,183125.78
+R0481,2026-01,January,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Young families,1480,21.0,2651,71.8,146.47,33.8,3.6,61.0,37,3,99.2,89.3,64,278793.63
+R0482,2026-01,January,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Working professionals,1272,28.8,1981,69.6,101.77,47.7,3.5,53.2,45,5,99.2,89.3,64,140318.03
+R0483,2026-01,January,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,University students,1263,34.7,1669,65.7,49.9,38.7,3.0,54.8,40,1,99.2,89.3,64,54717.0
+R0484,2026-01,January,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Older shoppers,517,12.7,1633,73.5,77.88,23.5,3.6,58.6,45,0,99.2,89.3,64,93475.86
+R0485,2026-02,February,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Young families,1921,31.0,3511,76.4,174.0,41.5,4.1,64.1,45,3,97.3,76.0,70,466738.3
+R0486,2026-02,February,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Working professionals,2083,35.1,3517,84.3,120.0,39.7,4.2,54.8,44,3,97.3,76.0,70,355779.72
+R0487,2026-02,February,Festive,Green,OUT11,Ipoh,Northern,SmartStore,University students,1949,45.6,2400,76.4,56.68,52.8,4.4,56.2,45,3,97.3,76.0,70,103928.45
+R0488,2026-02,February,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Older shoppers,581,16.5,2152,72.5,97.02,21.7,4.1,59.0,49,2,97.3,76.0,70,151370.6
+R0489,2026-03,March,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Young families,1933,31.2,3366,74.9,194.15,36.0,4.8,56.4,52,5,98.9,89.7,63,489478.17
+R0490,2026-03,March,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Working professionals,2428,32.6,3705,75.3,114.74,45.4,3.8,55.9,53,4,98.9,89.7,63,320109.11
+R0491,2026-03,March,Festive,Green,OUT11,Ipoh,Northern,SmartStore,University students,1810,40.7,2398,74.5,51.86,58.5,4.3,59.8,46,2,98.9,89.7,63,92648.41
+R0492,2026-03,March,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Older shoppers,685,16.6,2413,74.2,107.29,24.5,4.6,54.8,48,3,98.9,89.7,63,192096.95
+R0493,2026-04,April,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Young families,1264,24.0,2510,73.4,151.85,42.6,3.4,61.8,50,2,99.3,81.2,50,279759.33
+R0494,2026-04,April,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Working professionals,1316,24.8,2867,64.5,107.98,45.0,2.6,58.6,48,0,99.3,81.2,50,199678.24
+R0495,2026-04,April,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,University students,1167,37.0,1664,67.6,46.08,49.6,3.3,57.1,43,1,99.3,81.2,50,51833.73
+R0496,2026-04,April,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Older shoppers,559,14.2,1722,68.8,88.67,27.7,3.6,57.2,46,2,99.3,81.2,50,105050.54
+R0497,2026-05,May,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Young families,1192,19.8,2454,69.9,157.11,35.7,2.6,63.3,49,3,98.3,87.9,50,269498.01
+R0498,2026-05,May,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Working professionals,1741,27.8,2373,72.8,104.65,49.9,3.0,60.4,44,1,98.3,87.9,50,180787.48
+R0499,2026-05,May,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,University students,1220,30.9,1698,71.0,46.09,58.1,2.8,57.3,50,3,98.3,87.9,50,55565.18
+R0500,2026-05,May,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Older shoppers,565,13.6,1922,73.9,83.47,19.6,3.1,53.6,45,2,98.3,87.9,50,118557.28
+R0501,2026-06,June,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,Young families,1172,22.4,2015,63.3,131.92,41.5,2.5,62.5,44,0,99.0,86.2,51,168263.3
+R0502,2026-06,June,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,Working professionals,1516,31.1,2129,60.4,94.19,34.3,2.7,55.3,37,0,99.0,86.2,51,121120.43
+R0503,2026-06,June,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,University students,1104,34.7,1378,60.4,43.44,50.9,2.6,57.2,34,1,99.0,86.2,51,36155.63
+R0504,2026-06,June,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,Older shoppers,320,13.2,1295,67.0,83.85,22.7,3.2,58.4,46,1,99.0,86.2,51,72752.45
+R0505,2026-07,July,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,Young families,1457,23.0,2829,65.6,147.11,37.4,3.1,63.4,41,5,99.3,91.7,42,273010.27
+R0506,2026-07,July,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,Working professionals,1273,26.6,2058,68.2,94.39,50.9,2.7,63.6,43,0,99.3,91.7,42,132481.65
+R0507,2026-07,July,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,University students,1123,35.3,1688,68.2,42.05,42.7,3.3,60.3,46,3,99.3,91.7,42,48408.63
+R0508,2026-07,July,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,Older shoppers,489,12.9,1487,61.1,84.65,20.4,3.5,62.5,45,1,99.3,91.7,42,76909.35
+R0509,2026-08,August,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Young families,1580,26.2,2851,69.5,171.15,43.8,3.3,59.4,40,2,98.5,96.2,53,339124.31
+R0510,2026-08,August,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Working professionals,1885,30.9,2613,64.0,98.61,42.2,3.5,59.3,39,2,98.5,96.2,53,164907.48
+R0511,2026-08,August,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,University students,1551,33.1,2035,65.9,46.15,45.7,3.3,60.9,41,2,98.5,96.2,53,61890.15
+R0512,2026-08,August,Normal,Grey,OUT11,Ipoh,Northern,SmartStore,Older shoppers,450,14.2,1569,70.6,83.17,21.0,3.8,57.9,44,1,98.5,96.2,53,92128.57
+R0513,2026-09,September,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,Young families,1152,20.7,1904,67.8,135.2,39.2,2.7,57.4,39,1,99.1,91.3,61,174531.3
+R0514,2026-09,September,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,Working professionals,1634,27.1,2137,65.8,89.13,43.8,2.6,53.8,45,0,99.1,91.3,61,125329.79
+R0515,2026-09,September,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,University students,1113,36.4,1579,64.4,45.68,54.7,2.6,58.5,36,2,99.1,91.3,61,46450.9
+R0516,2026-09,September,School holiday (start),Red,OUT11,Ipoh,Northern,SmartStore,Older shoppers,358,13.0,1329,65.3,69.44,20.3,2.8,58.5,50,0,99.1,91.3,61,60262.6
+R0517,2026-10,October,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,Young families,1407,22.1,2283,64.2,147.81,33.3,2.4,60.9,50,2,99.4,89.9,35,216643.05
+R0518,2026-10,October,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,Working professionals,1553,31.4,2248,69.5,100.2,49.1,3.0,61.5,45,1,99.4,89.9,35,156548.47
+R0519,2026-10,October,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,University students,1194,35.0,1572,67.5,49.35,42.3,3.5,60.0,38,1,99.4,89.9,35,52365.28
+R0520,2026-10,October,School holiday (recovery),Amber,OUT11,Ipoh,Northern,SmartStore,Older shoppers,425,14.7,1651,68.1,70.76,19.3,4.0,58.7,43,1,99.4,89.9,35,79557.66
+R0521,2026-11,November,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Young families,1637,31.5,3321,76.9,196.67,35.6,5.1,60.9,44,5,99.8,95.0,71,502265.48
+R0522,2026-11,November,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Working professionals,2803,31.4,3375,74.7,115.11,46.2,4.0,54.2,48,4,99.8,95.0,71,290206.7
+R0523,2026-11,November,Festive,Green,OUT11,Ipoh,Northern,SmartStore,University students,1911,39.0,2486,78.6,54.25,50.4,3.5,55.2,44,1,99.8,95.0,71,106004.28
+R0524,2026-11,November,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Older shoppers,737,18.6,2289,71.3,94.07,25.4,5.0,53.7,54,3,99.8,95.0,71,153527.6
+R0525,2026-12,December,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Young families,1849,31.7,3452,75.4,185.33,37.2,4.6,54.8,47,4,99.0,99.9,76,482378.41
+R0526,2026-12,December,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Working professionals,2131,40.6,3599,68.8,114.02,47.3,3.1,57.4,52,0,99.0,99.9,76,282326.29
+R0527,2026-12,December,Festive,Green,OUT11,Ipoh,Northern,SmartStore,University students,1973,48.9,2301,76.6,54.7,50.0,4.0,58.3,47,2,99.0,99.9,76,96412.36
+R0528,2026-12,December,Festive,Green,OUT11,Ipoh,Northern,SmartStore,Older shoppers,642,17.1,2494,76.6,101.07,21.4,5.0,58.3,54,2,99.0,99.9,76,193084.53
+R0529,2026-01,January,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Young families,1437,15.8,3658,69.7,166.58,10.6,5.0,53.6,29,5,97.7,58.0,54,424716.7
+R0530,2026-01,January,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1457,22.0,3558,69.9,98.94,14.5,4.9,48.8,29,6,97.7,58.0,54,246067.94
+R0531,2026-01,January,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,University students,1261,24.8,2316,70.8,38.45,14.3,5.5,48.0,31,5,97.7,58.0,54,63047.54
+R0532,2026-01,January,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,509,11.2,2352,66.6,76.18,8.2,5.2,52.3,26,2,97.7,58.0,54,119330.79
+R0533,2026-02,February,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Young families,1515,23.6,3913,74.0,175.76,13.1,8.0,53.8,18,11,95.2,65.8,73,508934.17
+R0534,2026-02,February,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1698,31.2,4189,73.4,116.37,15.0,7.4,48.2,20,13,95.2,65.8,73,357805.86
+R0535,2026-02,February,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,University students,1552,39.8,2856,71.5,51.27,18.1,6.7,50.0,26,5,95.2,65.8,73,104695.39
+R0536,2026-02,February,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,533,14.6,2825,73.5,87.39,6.7,8.2,47.9,17,10,95.2,65.8,73,181454.41
+R0537,2026-03,March,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Young families,1257,23.6,4328,68.4,160.49,11.5,7.8,51.6,29,8,95.6,68.4,57,475106.89
+R0538,2026-03,March,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1992,25.3,4298,69.4,120.63,14.4,7.4,46.4,27,15,95.6,68.4,57,359816.61
+R0539,2026-03,March,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,University students,1816,35.6,3039,73.6,49.11,14.6,6.9,48.6,28,3,95.6,68.4,57,109844.53
+R0540,2026-03,March,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,521,12.7,2826,72.8,94.84,7.1,8.1,50.7,24,5,95.6,68.4,57,195116.99
+R0541,2026-04,April,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Young families,1144,18.3,3335,66.2,143.55,10.8,6.3,53.1,21,12,96.2,57.5,71,316925.38
+R0542,2026-04,April,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1342,21.8,3407,75.5,98.5,16.0,5.4,49.4,28,9,96.2,57.5,71,253370.07
+R0543,2026-04,April,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,University students,999,25.9,2157,72.3,43.87,15.9,5.9,47.0,23,4,96.2,57.5,71,68415.75
+R0544,2026-04,April,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,375,8.6,1946,69.4,73.22,7.7,5.8,47.9,29,3,96.2,57.5,71,98885.37
+R0545,2026-05,May,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Young families,1280,17.6,3469,67.6,128.86,12.2,5.3,53.6,20,6,94.1,73.6,61,302182.37
+R0546,2026-05,May,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1567,19.7,3593,67.7,86.14,16.6,6.2,47.6,14,12,94.1,73.6,61,209532.19
+R0547,2026-05,May,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,University students,1383,24.8,2506,73.7,45.25,14.3,5.4,49.6,23,5,94.1,73.6,61,83573.22
+R0548,2026-05,May,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,406,9.9,2213,71.8,79.19,7.9,5.1,53.9,16,3,94.1,73.6,61,125827.68
+R0549,2026-06,June,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,Young families,822,18.9,2655,66.6,130.52,10.6,4.7,50.2,19,6,96.3,64.7,74,230789.38
+R0550,2026-06,June,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1297,22.3,2693,63.7,91.3,14.6,4.0,49.2,26,4,96.3,64.7,74,156619.76
+R0551,2026-06,June,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,University students,875,29.2,1684,65.8,42.45,16.0,4.6,47.0,24,0,96.3,64.7,74,47037.66
+R0552,2026-06,June,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,309,9.7,1726,67.6,78.91,7.3,5.3,48.0,24,1,96.3,64.7,74,92070.29
+R0553,2026-07,July,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,Young families,1306,19.3,3274,69.8,142.88,12.2,5.7,52.5,32,8,96.8,63.7,43,326516.81
+R0554,2026-07,July,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1429,23.9,3049,64.6,92.96,12.5,5.2,49.8,21,6,96.8,63.7,43,183099.04
+R0555,2026-07,July,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,University students,850,26.4,1714,66.5,49.0,13.6,5.3,52.3,30,2,96.8,63.7,43,55850.69
+R0556,2026-07,July,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,386,10.6,1916,64.2,69.14,7.4,7.1,50.7,21,4,96.8,63.7,43,85047.18
+R0557,2026-08,August,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Young families,1013,15.9,2990,68.1,142.46,9.7,5.6,55.7,24,8,96.2,60.6,38,290075.63
+R0558,2026-08,August,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1792,22.1,3284,66.8,103.84,13.9,5.6,54.0,28,3,96.2,60.6,38,227795.05
+R0559,2026-08,August,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,University students,1151,23.8,2090,68.9,50.48,17.5,5.8,52.0,29,5,96.2,60.6,38,72691.7
+R0560,2026-08,August,Normal,Grey,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,384,9.6,2227,68.7,78.53,7.9,7.0,54.9,22,5,96.2,60.6,38,120146.89
+R0561,2026-09,September,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,Young families,744,14.6,2365,61.4,124.88,11.9,3.8,55.0,15,3,95.3,65.3,55,181339.5
+R0562,2026-09,September,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1217,20.9,2624,60.7,81.14,14.2,5.3,51.7,10,4,95.3,65.3,55,129237.2
+R0563,2026-09,September,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,University students,889,28.3,1685,63.3,42.74,15.8,4.6,48.6,20,9,95.3,65.3,55,45586.7
+R0564,2026-09,September,School holiday (start),Red,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,332,10.9,1722,62.4,73.01,4.7,5.3,53.2,18,2,95.3,65.3,55,78451.29
+R0565,2026-10,October,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,Young families,1076,18.4,3289,66.4,153.28,10.5,5.9,54.9,25,9,95.5,59.1,53,334747.58
+R0566,2026-10,October,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1093,19.8,2849,65.3,91.6,16.5,5.3,50.7,19,3,95.5,59.1,53,170412.37
+R0567,2026-10,October,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,University students,999,27.5,2018,66.5,45.23,16.5,3.9,49.3,26,2,95.5,59.1,53,60697.3
+R0568,2026-10,October,School holiday (recovery),Amber,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,411,8.6,2209,68.9,77.05,7.1,4.2,50.9,26,5,95.5,59.1,53,117270.18
+R0569,2026-11,November,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Young families,1470,25.1,3948,71.2,169.45,10.9,8.2,50.6,28,11,95.6,63.4,72,476319.88
+R0570,2026-11,November,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1651,29.7,3857,72.1,120.19,13.5,7.2,46.2,23,9,95.6,63.4,72,334236.01
+R0571,2026-11,November,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,University students,1361,36.9,2506,78.7,54.33,15.1,8.3,45.8,25,4,95.6,63.4,72,107150.82
+R0572,2026-11,November,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,512,13.1,2815,71.4,89.48,7.8,9.6,48.5,21,6,95.6,63.4,72,179846.75
+R0573,2026-12,December,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Young families,1941,21.7,4945,70.1,179.97,10.9,7.6,50.8,28,12,94.2,56.5,65,623856.11
+R0574,2026-12,December,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Working professionals,1677,28.1,4038,76.1,113.94,15.0,7.7,47.4,26,12,94.2,56.5,65,350128.28
+R0575,2026-12,December,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,University students,1268,32.4,2465,67.1,55.07,13.8,7.8,49.6,23,10,94.2,56.5,65,91086.61
+R0576,2026-12,December,Festive,Green,OUT12,Bayan Lepas,Northern,Standard,Older shoppers,536,13.3,2886,76.1,101.26,8.0,8.7,50.5,20,15,94.2,56.5,65,222391.87
+R0577,2026-01,January,Normal,Grey,OUT13,Taiping,Northern,Standard,Young families,1077,14.8,2877,67.7,151.62,10.1,5.7,55.0,17,4,94.8,66.0,60,295314.67
+R0578,2026-01,January,Normal,Grey,OUT13,Taiping,Northern,Standard,Working professionals,1166,21.2,2974,66.9,86.42,15.2,4.5,51.2,31,7,94.8,66.0,60,171941.75
+R0579,2026-01,January,Normal,Grey,OUT13,Taiping,Northern,Standard,University students,913,23.0,1879,73.3,41.17,13.8,6.1,53.1,24,6,94.8,66.0,60,56703.73
+R0580,2026-01,January,Normal,Grey,OUT13,Taiping,Northern,Standard,Older shoppers,358,8.9,1881,71.9,87.02,5.8,6.5,49.9,16,4,94.8,66.0,60,117689.24
+R0581,2026-02,February,Festive,Green,OUT13,Taiping,Northern,Standard,Young families,1504,24.1,4374,71.6,165.47,13.4,7.1,48.5,28,13,95.2,70.5,71,518216.3
+R0582,2026-02,February,Festive,Green,OUT13,Taiping,Northern,Standard,Working professionals,1519,24.1,4097,75.8,111.36,13.2,9.2,49.0,27,9,95.2,70.5,71,345831.38
+R0583,2026-02,February,Festive,Green,OUT13,Taiping,Northern,Standard,University students,949,34.3,2143,70.6,47.13,16.8,6.4,50.3,26,4,95.2,70.5,71,71305.71
+R0584,2026-02,February,Festive,Green,OUT13,Taiping,Northern,Standard,Older shoppers,515,11.8,2675,74.7,96.17,6.4,8.9,46.9,19,7,95.2,70.5,71,192169.3
+R0585,2026-03,March,Festive,Green,OUT13,Taiping,Northern,Standard,Young families,1034,21.7,3803,75.3,187.44,10.4,8.9,56.0,29,16,97.1,57.0,35,536764.24
+R0586,2026-03,March,Festive,Green,OUT13,Taiping,Northern,Standard,Working professionals,1648,27.6,3412,74.6,115.52,12.0,6.0,49.8,29,7,97.1,57.0,35,294039.06
+R0587,2026-03,March,Festive,Green,OUT13,Taiping,Northern,Standard,University students,1046,38.0,2320,73.0,48.86,15.5,6.7,53.2,30,5,97.1,57.0,35,82749.3
+R0588,2026-03,March,Festive,Green,OUT13,Taiping,Northern,Standard,Older shoppers,450,13.3,2625,75.8,90.69,5.6,7.5,46.2,25,8,97.1,57.0,35,180450.43
+R0589,2026-04,April,Normal,Grey,OUT13,Taiping,Northern,Standard,Young families,1450,16.1,3584,69.3,139.48,8.5,4.7,50.9,30,8,96.1,57.5,69,346428.15
+R0590,2026-04,April,Normal,Grey,OUT13,Taiping,Northern,Standard,Working professionals,1385,24.0,3046,71.1,88.89,15.2,5.2,48.0,36,7,96.1,57.5,69,192509.61
+R0591,2026-04,April,Normal,Grey,OUT13,Taiping,Northern,Standard,University students,1021,28.3,2050,71.4,41.89,14.8,5.7,56.5,27,8,96.1,57.5,69,61314.39
+R0592,2026-04,April,Normal,Grey,OUT13,Taiping,Northern,Standard,Older shoppers,413,9.2,1943,69.7,84.28,8.1,6.4,50.2,27,5,96.1,57.5,69,114137.96
+R0593,2026-05,May,Normal,Grey,OUT13,Taiping,Northern,Standard,Young families,916,17.5,2689,66.6,140.71,10.6,5.2,59.5,26,4,96.8,60.6,50,251993.88
+R0594,2026-05,May,Normal,Grey,OUT13,Taiping,Northern,Standard,Working professionals,1004,21.9,2658,68.5,101.13,11.8,5.3,53.5,25,5,96.8,60.6,50,184130.42
+R0595,2026-05,May,Normal,Grey,OUT13,Taiping,Northern,Standard,University students,1085,28.3,2028,69.4,41.31,15.9,5.5,52.0,25,1,96.8,60.6,50,58141.02
+R0596,2026-05,May,Normal,Grey,OUT13,Taiping,Northern,Standard,Older shoppers,271,9.3,1754,59.3,79.66,6.6,6.4,52.0,21,1,96.8,60.6,50,82856.12
+R0597,2026-06,June,School holiday (start),Red,OUT13,Taiping,Northern,Standard,Young families,795,17.3,2312,61.2,129.73,12.1,4.3,52.0,18,6,96.0,66.8,66,183560.69
+R0598,2026-06,June,School holiday (start),Red,OUT13,Taiping,Northern,Standard,Working professionals,953,20.1,2218,60.9,87.82,14.8,4.8,49.3,23,5,96.0,66.8,66,118623.92
+R0599,2026-06,June,School holiday (start),Red,OUT13,Taiping,Northern,Standard,University students,771,25.1,1666,66.4,40.67,18.2,5.0,51.1,24,4,96.0,66.8,66,44990.13
+R0600,2026-06,June,School holiday (start),Red,OUT13,Taiping,Northern,Standard,Older shoppers,250,9.5,1559,63.1,78.86,6.9,5.8,50.9,25,6,96.0,66.8,66,77576.87
+R0601,2026-07,July,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,Young families,705,18.5,2253,65.2,128.9,13.3,6.5,51.6,18,2,94.4,57.6,55,189348.43
+R0602,2026-07,July,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,Working professionals,1000,24.4,2448,69.0,74.11,13.8,5.3,53.0,16,5,94.4,57.6,55,125180.68
+R0603,2026-07,July,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,University students,785,24.0,1761,66.5,41.24,15.2,4.9,47.1,21,3,94.4,57.6,55,48294.72
+R0604,2026-07,July,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,Older shoppers,359,9.2,1832,66.0,81.4,7.7,5.8,51.5,13,2,94.4,57.6,55,98422.37
+R0605,2026-08,August,Normal,Grey,OUT13,Taiping,Northern,Standard,Young families,1176,15.7,3703,71.3,140.08,12.1,6.0,51.5,27,15,95.8,63.6,71,369844.68
+R0606,2026-08,August,Normal,Grey,OUT13,Taiping,Northern,Standard,Working professionals,1233,19.6,2868,71.0,93.97,13.0,4.7,44.3,29,5,95.8,63.6,71,191349.23
+R0607,2026-08,August,Normal,Grey,OUT13,Taiping,Northern,Standard,University students,884,27.0,1961,66.1,45.54,13.0,4.7,47.7,31,4,95.8,63.6,71,59029.9
+R0608,2026-08,August,Normal,Grey,OUT13,Taiping,Northern,Standard,Older shoppers,360,8.6,1951,66.3,80.2,7.1,6.1,47.9,21,7,95.8,63.6,71,103739.74
+R0609,2026-09,September,School holiday (start),Red,OUT13,Taiping,Northern,Standard,Young families,627,18.3,2201,68.7,146.83,12.2,4.9,55.2,18,3,96.6,55.3,38,222019.73
+R0610,2026-09,September,School holiday (start),Red,OUT13,Taiping,Northern,Standard,Working professionals,1027,22.0,2309,61.0,85.25,14.8,4.2,50.9,21,1,96.6,55.3,38,120073.77
+R0611,2026-09,September,School holiday (start),Red,OUT13,Taiping,Northern,Standard,University students,747,26.5,1531,62.5,39.88,18.1,5.0,50.0,20,2,96.6,55.3,38,38160.18
+R0612,2026-09,September,School holiday (start),Red,OUT13,Taiping,Northern,Standard,Older shoppers,224,8.3,1468,62.3,71.09,9.3,4.9,54.4,27,5,96.6,55.3,38,65016.35
+R0613,2026-10,October,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,Young families,939,18.2,2611,71.2,142.77,12.4,5.6,57.5,27,8,96.7,67.0,47,265414.0
+R0614,2026-10,October,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,Working professionals,1072,24.5,2676,72.7,86.83,13.4,5.3,49.9,28,10,96.7,67.0,47,168923.6
+R0615,2026-10,October,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,University students,756,25.2,1624,65.4,43.1,16.7,5.6,50.7,27,4,96.7,67.0,47,45776.34
+R0616,2026-10,October,School holiday (recovery),Amber,OUT13,Taiping,Northern,Standard,Older shoppers,326,9.1,1582,63.7,73.08,6.9,5.3,49.0,23,4,96.7,67.0,47,73645.2
+R0617,2026-11,November,Festive,Green,OUT13,Taiping,Northern,Standard,Young families,1211,27.2,3561,70.5,162.63,10.4,7.9,54.7,28,7,95.0,71.8,71,408283.43
+R0618,2026-11,November,Festive,Green,OUT13,Taiping,Northern,Standard,Working professionals,1763,23.5,4358,67.9,124.46,14.1,6.5,49.2,22,6,95.0,71.8,71,368287.35
+R0619,2026-11,November,Festive,Green,OUT13,Taiping,Northern,Standard,University students,1317,34.4,2709,71.3,51.15,15.5,7.7,45.2,20,3,95.0,71.8,71,98797.09
+R0620,2026-11,November,Festive,Green,OUT13,Taiping,Northern,Standard,Older shoppers,497,13.7,2177,72.4,84.86,7.7,8.1,44.9,15,7,95.0,71.8,71,133751.92
+R0621,2026-12,December,Festive,Green,OUT13,Taiping,Northern,Standard,Young families,1528,22.7,4321,71.2,166.42,8.2,8.0,53.4,23,16,96.9,67.2,52,511999.78
+R0622,2026-12,December,Festive,Green,OUT13,Taiping,Northern,Standard,Working professionals,1441,22.4,3671,72.7,102.96,14.7,6.4,50.0,35,8,96.9,67.2,52,274781.4
+R0623,2026-12,December,Festive,Green,OUT13,Taiping,Northern,Standard,University students,1480,36.4,2751,75.0,47.85,14.3,7.2,57.2,26,8,96.9,67.2,52,98726.51
+R0624,2026-12,December,Festive,Green,OUT13,Taiping,Northern,Standard,Older shoppers,522,12.1,2551,68.5,92.94,5.7,7.3,52.7,19,2,96.9,67.2,52,162406.61
+R0625,2026-01,January,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Young families,912,19.0,3067,71.6,135.92,10.2,6.0,51.5,30,5,96.5,65.5,73,298476.51
+R0626,2026-01,January,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Working professionals,1314,18.7,3152,66.9,94.53,16.7,5.4,47.1,29,9,96.5,65.5,73,199334.28
+R0627,2026-01,January,Normal,Grey,OUT14,Alor Setar,Northern,Standard,University students,1141,27.7,1883,69.8,47.11,18.0,6.3,47.8,19,4,96.5,65.5,73,61918.27
+R0628,2026-01,January,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Older shoppers,478,10.6,2090,70.5,66.93,7.3,6.9,51.4,24,3,96.5,65.5,73,98618.01
+R0629,2026-02,February,Festive,Green,OUT14,Alor Setar,Northern,Standard,Young families,1276,19.6,4111,71.0,165.28,12.0,8.2,53.9,18,8,95.6,57.0,71,482420.92
+R0630,2026-02,February,Festive,Green,OUT14,Alor Setar,Northern,Standard,Working professionals,1936,30.5,4640,74.2,116.87,17.6,5.8,46.7,33,10,95.6,57.0,71,402369.39
+R0631,2026-02,February,Festive,Green,OUT14,Alor Setar,Northern,Standard,University students,1252,35.0,2366,72.1,62.34,17.6,7.1,44.1,31,7,95.6,57.0,71,106344.93
+R0632,2026-02,February,Festive,Green,OUT14,Alor Setar,Northern,Standard,Older shoppers,638,11.6,2672,75.5,97.68,8.0,8.8,48.5,20,8,95.6,57.0,71,197055.72
+R0633,2026-03,March,Festive,Green,OUT14,Alor Setar,Northern,Standard,Young families,1490,24.4,3997,67.2,179.74,10.0,7.4,49.3,26,11,96.3,61.9,57,482778.76
+R0634,2026-03,March,Festive,Green,OUT14,Alor Setar,Northern,Standard,Working professionals,1640,27.7,4549,69.7,98.32,15.6,7.2,52.8,22,11,96.3,61.9,57,311738.6
+R0635,2026-03,March,Festive,Green,OUT14,Alor Setar,Northern,Standard,University students,1795,31.0,2757,68.6,53.23,15.4,6.4,48.5,32,5,96.3,61.9,57,100674.01
+R0636,2026-03,March,Festive,Green,OUT14,Alor Setar,Northern,Standard,Older shoppers,528,13.3,2380,69.8,94.38,7.5,8.1,51.4,20,7,96.3,61.9,57,156787.83
+R0637,2026-04,April,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Young families,1208,17.1,3085,61.1,148.59,9.3,6.2,57.5,24,6,96.9,67.8,40,280082.49
+R0638,2026-04,April,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Working professionals,1440,24.8,3228,66.2,105.75,14.6,5.7,53.6,28,5,96.9,67.8,40,225980.98
+R0639,2026-04,April,Normal,Grey,OUT14,Alor Setar,Northern,Standard,University students,1112,21.2,2110,69.6,41.64,15.6,4.8,53.1,22,2,96.9,67.8,40,61150.84
+R0640,2026-04,April,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Older shoppers,372,10.3,1829,66.2,72.79,6.0,6.2,53.7,25,1,96.9,67.8,40,88133.99
+R0641,2026-05,May,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Young families,955,17.3,3182,67.7,171.66,9.9,5.5,54.7,28,7,95.6,56.9,45,369792.38
+R0642,2026-05,May,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Working professionals,1458,25.5,3100,67.3,85.19,15.2,5.2,51.1,21,7,95.6,56.9,45,177731.9
+R0643,2026-05,May,Normal,Grey,OUT14,Alor Setar,Northern,Standard,University students,1117,27.4,2183,65.9,45.58,15.8,4.5,53.1,27,6,95.6,56.9,45,65571.25
+R0644,2026-05,May,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Older shoppers,355,11.4,2024,70.2,71.39,6.4,4.9,56.7,27,5,95.6,56.9,45,101434.34
+R0645,2026-06,June,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,Young families,871,17.9,2520,61.7,134.02,12.1,5.7,57.8,16,6,95.2,60.1,55,208379.66
+R0646,2026-06,June,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,Working professionals,998,23.1,2453,66.4,80.93,14.0,4.6,51.1,22,3,95.2,60.1,55,131818.14
+R0647,2026-06,June,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,University students,1040,28.1,1885,68.0,46.34,14.1,5.0,49.1,24,2,95.2,60.1,55,59398.61
+R0648,2026-06,June,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,Older shoppers,331,10.7,1728,62.6,75.65,7.4,5.3,49.5,13,2,95.2,60.1,55,81832.72
+R0649,2026-07,July,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,Young families,912,19.4,2359,64.9,150.52,10.9,5.2,56.7,12,3,95.2,65.5,54,230444.77
+R0650,2026-07,July,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,Working professionals,1059,22.0,2443,66.0,90.63,15.3,5.9,51.5,20,6,95.2,65.5,54,146130.0
+R0651,2026-07,July,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,University students,788,29.3,1781,65.6,41.89,15.6,4.8,47.7,24,1,95.2,65.5,54,48941.6
+R0652,2026-07,July,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,Older shoppers,317,9.4,2016,66.8,80.97,8.2,6.1,51.9,19,4,95.2,65.5,54,109041.33
+R0653,2026-08,August,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Young families,898,19.4,3088,70.3,145.57,13.1,4.7,58.8,27,6,96.1,68.9,37,316012.67
+R0654,2026-08,August,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Working professionals,1530,21.3,3110,67.3,97.38,14.4,5.3,51.9,20,5,96.1,68.9,37,203819.26
+R0655,2026-08,August,Normal,Grey,OUT14,Alor Setar,Northern,Standard,University students,1014,29.4,1980,63.6,42.16,14.5,5.1,56.5,29,6,96.1,68.9,37,53091.24
+R0656,2026-08,August,Normal,Grey,OUT14,Alor Setar,Northern,Standard,Older shoppers,403,9.1,2089,67.5,74.33,7.2,6.8,49.5,20,8,96.1,68.9,37,104810.87
+R0657,2026-09,September,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,Young families,910,13.5,2929,65.1,134.49,11.8,3.9,58.0,28,6,95.4,59.8,57,256442.71
+R0658,2026-09,September,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,Working professionals,808,22.2,2118,66.7,87.03,11.9,4.3,50.2,19,1,95.4,59.8,57,122947.8
+R0659,2026-09,September,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,University students,812,25.5,1783,62.3,48.96,14.7,4.3,45.4,22,5,95.4,59.8,57,54385.21
+R0660,2026-09,September,School holiday (start),Red,OUT14,Alor Setar,Northern,Standard,Older shoppers,313,9.4,1501,62.9,70.4,6.6,4.9,55.3,22,4,95.4,59.8,57,66466.68
+R0661,2026-10,October,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,Young families,940,19.4,2709,67.8,151.06,13.0,5.6,53.6,17,4,96.6,56.8,39,277452.2
+R0662,2026-10,October,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,Working professionals,1258,22.1,3057,68.2,93.23,13.8,5.4,59.0,25,7,96.6,56.8,39,194372.8
+R0663,2026-10,October,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,University students,979,21.6,1939,65.7,45.99,14.2,4.9,54.5,22,3,96.6,56.8,39,58587.72
+R0664,2026-10,October,School holiday (recovery),Amber,OUT14,Alor Setar,Northern,Standard,Older shoppers,287,9.7,1886,65.8,75.52,6.6,6.5,51.2,24,3,96.6,56.8,39,93719.41
+R0665,2026-11,November,Festive,Green,OUT14,Alor Setar,Northern,Standard,Young families,1955,21.6,4399,68.6,170.29,11.4,7.3,54.5,23,17,96.3,59.4,59,513886.52
+R0666,2026-11,November,Festive,Green,OUT14,Alor Setar,Northern,Standard,Working professionals,1618,21.3,3914,71.9,106.08,12.8,8.3,53.8,21,9,96.3,59.4,59,298526.73
+R0667,2026-11,November,Festive,Green,OUT14,Alor Setar,Northern,Standard,University students,1424,33.6,2707,71.6,49.19,13.0,7.4,48.2,26,6,96.3,59.4,59,95340.65
+R0668,2026-11,November,Festive,Green,OUT14,Alor Setar,Northern,Standard,Older shoppers,527,14.1,2667,73.3,94.55,6.3,7.0,49.6,30,6,96.3,59.4,59,184836.84
+R0669,2026-12,December,Festive,Green,OUT14,Alor Setar,Northern,Standard,Young families,1235,24.0,4091,75.4,147.0,11.4,7.5,50.9,24,15,95.6,64.6,64,453438.26
+R0670,2026-12,December,Festive,Green,OUT14,Alor Setar,Northern,Standard,Working professionals,1739,24.2,4296,73.2,110.99,17.3,8.2,50.1,23,13,95.6,64.6,64,349027.15
+R0671,2026-12,December,Festive,Green,OUT14,Alor Setar,Northern,Standard,University students,1292,31.2,2679,73.6,54.51,14.7,8.0,47.4,28,11,95.6,64.6,64,107479.77
+R0672,2026-12,December,Festive,Green,OUT14,Alor Setar,Northern,Standard,Older shoppers,564,13.4,2773,75.8,97.2,7.0,8.0,51.2,23,11,95.6,64.6,64,204307.98
+R0673,2026-01,January,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Young families,883,16.5,2803,67.6,139.31,11.1,6.2,59.7,24,6,95.6,60.2,38,263968.49
+R0674,2026-01,January,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Working professionals,1158,23.7,2443,71.5,92.96,13.3,5.5,51.9,28,3,95.6,60.2,38,162377.42
+R0675,2026-01,January,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,University students,780,25.6,1787,64.3,47.29,14.9,6.5,50.8,19,6,95.6,60.2,38,54338.15
+R0676,2026-01,January,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Older shoppers,382,8.0,1708,67.4,69.09,7.1,6.8,50.5,19,4,95.6,60.2,38,79535.86
+R0677,2026-02,February,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Young families,1186,20.3,3298,68.1,164.83,13.9,8.0,54.1,21,9,97.3,62.5,70,370197.96
+R0678,2026-02,February,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Working professionals,1563,29.4,3764,71.5,115.84,13.4,8.0,48.7,27,9,97.3,62.5,70,311755.56
+R0679,2026-02,February,Festive,Green,OUT15,Sungai Petani,Northern,Standard,University students,1228,33.1,2140,71.3,48.5,15.0,7.3,50.4,29,8,97.3,62.5,70,74002.27
+R0680,2026-02,February,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Older shoppers,458,11.1,2675,73.8,90.8,6.4,9.2,45.9,25,17,97.3,62.5,70,179252.82
+R0681,2026-03,March,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Young families,1188,22.0,3305,74.1,180.92,11.4,6.9,52.3,24,11,95.4,66.7,63,443073.98
+R0682,2026-03,March,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Working professionals,1570,26.8,3481,71.3,114.08,15.2,8.4,48.1,17,11,95.4,66.7,63,283141.2
+R0683,2026-03,March,Festive,Green,OUT15,Sungai Petani,Northern,Standard,University students,1230,36.3,2396,71.7,50.59,14.1,8.9,52.3,20,10,95.4,66.7,63,86910.18
+R0684,2026-03,March,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Older shoppers,449,13.7,2292,70.2,92.83,7.7,8.9,52.0,25,9,95.4,66.7,63,149361.98
+R0685,2026-04,April,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Young families,873,16.2,2469,69.2,150.83,10.8,4.8,56.1,25,6,96.1,69.9,59,257700.29
+R0686,2026-04,April,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Working professionals,1153,23.7,2664,66.9,91.1,14.8,4.9,48.8,23,4,96.1,69.9,59,162359.88
+R0687,2026-04,April,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,University students,1040,24.7,1878,68.7,47.13,15.1,5.1,49.8,20,2,96.1,69.9,59,60806.47
+R0688,2026-04,April,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Older shoppers,326,10.6,1916,61.7,77.31,7.1,7.2,52.0,19,7,96.1,69.9,59,91393.72
+R0689,2026-05,May,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Young families,1026,18.1,3030,71.6,150.89,10.4,5.0,50.6,29,5,96.5,67.4,48,327352.84
+R0690,2026-05,May,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Working professionals,1178,22.3,2794,69.6,101.22,12.8,5.7,53.2,30,6,96.5,67.4,48,196834.84
+R0691,2026-05,May,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,University students,978,24.6,1872,69.8,41.64,14.2,6.5,50.7,29,5,96.5,67.4,48,54409.16
+R0692,2026-05,May,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Older shoppers,376,9.2,1951,69.3,73.0,7.0,8.1,48.5,28,6,96.5,67.4,48,98699.14
+R0693,2026-06,June,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,Young families,721,19.5,2116,59.0,114.82,12.3,4.6,58.6,25,8,97.1,65.4,47,143345.88
+R0694,2026-06,June,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,Working professionals,822,19.6,1972,62.1,97.05,16.0,4.4,52.9,22,4,97.1,65.4,47,118848.59
+R0695,2026-06,June,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,University students,739,22.3,1362,68.3,41.42,16.7,4.5,50.0,18,4,97.1,65.4,47,38530.79
+R0696,2026-06,June,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,Older shoppers,319,9.3,1400,65.8,75.95,7.3,5.6,48.7,17,2,97.1,65.4,47,69965.14
+R0697,2026-07,July,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,Young families,895,18.3,2416,66.4,136.23,12.6,5.5,54.3,23,4,94.3,60.7,62,218543.44
+R0698,2026-07,July,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,Working professionals,870,20.0,2241,63.8,89.74,14.7,5.3,43.8,9,7,94.3,60.7,62,128306.48
+R0699,2026-07,July,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,University students,810,23.2,1590,65.5,44.31,16.6,5.1,45.7,16,6,94.3,60.7,62,46146.65
+R0700,2026-07,July,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,Older shoppers,332,10.3,1708,68.8,73.15,7.3,6.2,45.7,22,4,94.3,60.7,62,85958.86
+R0701,2026-08,August,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Young families,988,17.6,2691,68.4,153.11,10.8,4.9,48.3,30,9,96.5,67.8,73,281821.0
+R0702,2026-08,August,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Working professionals,1077,20.2,2714,68.2,105.62,12.6,5.4,50.1,27,4,96.5,67.8,73,195497.13
+R0703,2026-08,August,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,University students,844,25.7,1762,67.0,42.95,15.8,5.7,52.7,34,4,96.5,67.8,73,50704.19
+R0704,2026-08,August,Normal,Grey,OUT15,Sungai Petani,Northern,Standard,Older shoppers,332,10.9,1834,73.4,79.95,7.7,6.5,45.2,30,7,96.5,67.8,73,107625.17
+R0705,2026-09,September,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,Young families,645,16.0,1986,62.1,131.52,13.1,4.4,49.5,24,4,96.5,68.7,60,162204.41
+R0706,2026-09,September,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,Working professionals,799,23.3,2061,60.0,91.05,14.6,5.1,49.8,22,4,96.5,68.7,60,112592.43
+R0707,2026-09,September,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,University students,536,28.3,1080,64.9,36.75,14.8,4.1,44.6,22,4,96.5,68.7,60,25758.81
+R0708,2026-09,September,School holiday (start),Red,OUT15,Sungai Petani,Northern,Standard,Older shoppers,287,8.2,1578,65.0,69.55,7.0,5.1,47.5,27,2,96.5,68.7,60,71337.44
+R0709,2026-10,October,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,Young families,881,16.6,2313,65.3,140.76,10.5,5.2,52.0,30,2,97.8,65.0,68,212602.36
+R0710,2026-10,October,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,Working professionals,1108,25.0,2397,60.7,90.08,14.9,6.2,45.0,24,5,97.8,65.0,68,131064.51
+R0711,2026-10,October,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,University students,760,26.5,1491,70.6,45.3,16.1,5.1,49.0,30,4,97.8,65.0,68,47684.86
+R0712,2026-10,October,School holiday (recovery),Amber,OUT15,Sungai Petani,Northern,Standard,Older shoppers,292,10.2,1553,67.3,86.83,5.8,7.2,44.5,27,5,97.8,65.0,68,90752.02
+R0713,2026-11,November,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Young families,1020,22.1,3956,72.2,171.61,11.5,7.6,50.2,33,5,96.9,71.0,57,490157.97
+R0714,2026-11,November,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Working professionals,1151,31.0,3441,69.2,107.68,17.2,7.0,53.4,34,10,96.9,71.0,57,256404.6
+R0715,2026-11,November,Festive,Green,OUT15,Sungai Petani,Northern,Standard,University students,1449,38.4,2683,77.5,53.09,16.0,6.8,45.8,30,4,96.9,71.0,57,110391.36
+R0716,2026-11,November,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Older shoppers,485,11.3,2465,72.3,90.82,7.4,8.9,48.5,22,5,96.9,71.0,57,161858.95
+R0717,2026-12,December,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Young families,1105,26.8,3459,75.3,183.13,12.7,7.6,54.6,25,17,97.2,64.8,65,476985.34
+R0718,2026-12,December,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Working professionals,1508,24.2,3356,71.7,112.07,14.7,8.4,47.0,26,5,97.2,64.8,65,269668.66
+R0719,2026-12,December,Festive,Green,OUT15,Sungai Petani,Northern,Standard,University students,1122,34.0,2419,69.0,52.9,20.3,7.8,47.2,23,6,97.2,64.8,65,88295.92
+R0720,2026-12,December,Festive,Green,OUT15,Sungai Petani,Northern,Standard,Older shoppers,355,13.3,1762,79.1,95.44,7.4,9.2,47.4,19,5,97.2,64.8,65,133018.74
+R0721,2026-01,January,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Young families,1324,26.9,2129,69.2,154.35,36.9,3.6,64.4,44,2,98.2,86.7,54,227398.92
+R0722,2026-01,January,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1854,29.2,2596,72.5,99.02,49.2,3.6,56.0,41,0,98.2,86.7,54,186365.54
+R0723,2026-01,January,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,University students,1148,35.4,1657,72.2,43.24,46.9,3.3,57.3,42,0,98.2,86.7,54,51730.35
+R0724,2026-01,January,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,403,10.9,1675,68.3,82.78,23.9,3.3,57.1,40,3,98.2,86.7,54,94702.39
+R0725,2026-02,February,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Young families,1415,29.6,3127,76.3,197.93,34.2,4.0,57.6,49,2,100.0,91.2,61,472241.38
+R0726,2026-02,February,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,2618,40.0,3267,70.2,118.63,40.1,4.1,56.8,63,2,100.0,91.2,61,272070.08
+R0727,2026-02,February,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,University students,1748,40.0,2070,70.9,56.62,49.7,4.2,58.0,54,1,100.0,91.2,61,83097.21
+R0728,2026-02,February,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,559,16.6,2120,76.9,107.57,22.3,4.6,56.4,49,2,100.0,91.2,61,175369.22
+R0729,2026-03,March,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Young families,1575,27.5,3014,71.5,192.63,34.5,4.1,64.9,48,4,97.9,92.0,29,415119.58
+R0730,2026-03,March,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,2031,40.1,2875,75.1,119.87,39.1,4.6,62.7,49,5,97.9,92.0,29,258814.31
+R0731,2026-03,March,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,University students,1196,51.6,1955,72.8,54.67,55.4,3.8,62.7,50,0,97.9,92.0,29,77808.53
+R0732,2026-03,March,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,613,15.5,2190,70.4,94.12,23.0,3.7,61.2,46,3,97.9,92.0,29,145110.45
+R0733,2026-04,April,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Young families,1132,22.5,2346,64.6,158.49,31.6,3.2,65.4,46,2,97.4,90.7,51,240194.13
+R0734,2026-04,April,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1407,29.9,2089,69.8,98.4,51.2,3.0,61.4,44,0,97.4,90.7,51,143479.2
+R0735,2026-04,April,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,University students,1163,31.6,1403,66.2,40.78,53.3,3.4,57.1,43,1,97.4,90.7,51,37875.89
+R0736,2026-04,April,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,492,11.6,1727,71.7,90.73,22.2,3.4,58.1,39,2,97.4,90.7,51,112347.24
+R0737,2026-05,May,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Young families,1065,20.2,2203,69.0,164.2,36.9,3.1,67.7,47,3,97.2,100.0,36,249595.49
+R0738,2026-05,May,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1734,30.7,2527,69.7,96.41,40.6,3.5,59.2,44,1,97.2,100.0,36,169808.76
+R0739,2026-05,May,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,University students,864,34.7,1296,66.3,46.34,61.1,2.6,65.3,46,1,97.2,100.0,36,39817.55
+R0740,2026-05,May,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,490,12.9,1558,71.0,80.68,24.5,3.0,60.3,38,0,97.2,100.0,36,89246.6
+R0741,2026-06,June,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,Young families,957,21.3,1766,65.7,128.54,36.5,2.8,60.6,44,0,99.5,90.6,58,149140.08
+R0742,2026-06,June,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1298,31.3,1856,70.8,86.53,50.5,2.4,56.2,38,1,99.5,90.6,58,113704.57
+R0743,2026-06,June,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,University students,890,33.7,1320,62.9,43.72,42.1,2.7,56.2,38,3,99.5,90.6,58,36299.84
+R0744,2026-06,June,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,408,11.8,1230,60.0,74.39,24.9,2.8,58.8,46,1,99.5,90.6,58,54899.82
+R0745,2026-07,July,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,Young families,1132,23.9,2364,67.4,148.94,31.1,2.9,63.7,45,3,97.7,98.1,45,237311.46
+R0746,2026-07,July,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1304,26.1,2382,68.3,94.86,47.7,3.0,62.1,43,1,97.7,98.1,45,154328.3
+R0747,2026-07,July,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,University students,974,34.3,1396,66.2,42.68,54.3,2.4,63.4,46,0,97.7,98.1,45,39442.81
+R0748,2026-07,July,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,507,12.2,1640,64.9,82.78,23.9,3.0,61.2,36,1,97.7,98.1,45,88107.72
+R0749,2026-08,August,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Young families,1026,21.1,2535,70.4,159.45,39.0,3.4,63.2,42,4,99.4,92.6,70,284560.85
+R0750,2026-08,August,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1819,27.4,2841,68.3,95.0,41.1,3.6,59.3,49,3,99.4,92.6,70,184338.28
+R0751,2026-08,August,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,University students,964,30.8,1423,65.7,44.09,43.3,2.5,54.6,55,0,99.4,92.6,70,41220.23
+R0752,2026-08,August,Normal,Grey,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,468,16.4,1602,72.2,82.8,23.7,3.6,58.0,42,2,99.4,92.6,70,95770.12
+R0753,2026-09,September,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,Young families,1023,25.3,2052,67.1,147.25,37.4,2.8,63.9,39,0,97.4,87.9,59,202747.35
+R0754,2026-09,September,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1290,30.4,2142,65.7,92.19,47.8,2.7,57.3,47,2,97.4,87.9,59,129738.43
+R0755,2026-09,September,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,University students,994,30.9,1298,69.2,42.1,50.3,2.7,58.8,41,1,97.4,87.9,59,37814.89
+R0756,2026-09,September,School holiday (start),Red,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,398,13.4,1225,67.8,73.6,25.3,3.3,56.2,38,1,97.4,87.9,59,61128.48
+R0757,2026-10,October,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,Young families,1566,25.8,2523,68.9,137.99,33.1,3.5,66.9,50,2,99.6,96.9,44,239874.5
+R0758,2026-10,October,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1476,30.6,2322,66.6,101.01,52.3,3.0,58.0,41,0,99.6,96.9,44,156207.12
+R0759,2026-10,October,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,University students,1047,29.9,1409,68.6,44.15,55.7,3.3,58.7,48,1,99.6,96.9,44,42674.24
+R0760,2026-10,October,School holiday (recovery),Amber,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,539,12.5,1486,70.7,81.28,23.8,3.0,60.1,48,0,99.6,96.9,44,85392.93
+R0761,2026-11,November,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Young families,1422,26.9,3278,70.0,198.55,39.0,4.6,65.6,64,4,98.5,94.6,54,455592.83
+R0762,2026-11,November,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1914,36.5,2888,71.3,108.71,50.0,4.3,55.3,45,0,98.5,94.6,54,223849.54
+R0763,2026-11,November,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,University students,1242,41.2,1874,73.5,52.14,52.3,4.6,62.8,43,1,98.5,94.6,54,71817.11
+R0764,2026-11,November,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,657,14.0,2296,75.8,96.55,23.0,4.8,61.3,51,2,98.5,94.6,54,168032.53
+R0765,2026-12,December,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Young families,1595,23.9,3077,70.6,181.56,40.3,4.7,63.5,46,7,97.6,85.9,57,394414.04
+R0766,2026-12,December,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Working professionals,1727,33.8,2807,73.9,108.9,48.0,4.1,58.4,47,6,97.6,85.9,57,225899.22
+R0767,2026-12,December,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,University students,1509,47.0,2045,81.2,51.24,47.3,4.4,56.9,45,2,97.6,85.9,57,85086.07
+R0768,2026-12,December,Festive,Green,OUT16,Johor Bahru,Southern,SmartStore,Older shoppers,659,16.4,2088,74.8,99.4,23.1,4.3,57.6,41,1,97.6,85.9,57,155245.31
+R0769,2026-01,January,Normal,Grey,OUT17,Skudai,Southern,Standard,Young families,1353,16.7,3260,69.6,157.6,12.1,6.2,51.5,26,6,95.5,59.5,58,357588.1
+R0770,2026-01,January,Normal,Grey,OUT17,Skudai,Southern,Standard,Working professionals,1244,22.3,2953,63.7,90.26,13.4,5.9,45.8,33,5,95.5,59.5,58,169784.57
+R0771,2026-01,January,Normal,Grey,OUT17,Skudai,Southern,Standard,University students,984,19.4,1931,64.7,43.91,14.6,5.0,48.7,25,2,95.5,59.5,58,54859.27
+R0772,2026-01,January,Normal,Grey,OUT17,Skudai,Southern,Standard,Older shoppers,383,11.0,1853,66.4,79.61,8.1,7.7,53.8,21,2,95.5,59.5,58,97951.51
+R0773,2026-02,February,Festive,Green,OUT17,Skudai,Southern,Standard,Young families,1146,22.9,3229,67.4,173.08,10.1,7.6,49.7,29,8,96.3,53.5,69,376681.97
+R0774,2026-02,February,Festive,Green,OUT17,Skudai,Southern,Standard,Working professionals,1513,27.5,3491,68.0,111.17,15.3,7.0,50.6,25,12,96.3,53.5,69,263904.24
+R0775,2026-02,February,Festive,Green,OUT17,Skudai,Southern,Standard,University students,891,31.6,2117,76.3,54.74,14.3,7.1,46.8,21,7,96.3,53.5,69,88419.93
+R0776,2026-02,February,Festive,Green,OUT17,Skudai,Southern,Standard,Older shoppers,492,12.4,2398,72.8,94.45,7.4,7.0,54.4,25,6,96.3,53.5,69,164885.52
+R0777,2026-03,March,Festive,Green,OUT17,Skudai,Southern,Standard,Young families,1085,23.3,3264,76.0,168.25,10.0,8.5,54.9,26,9,96.3,60.5,63,417367.68
+R0778,2026-03,March,Festive,Green,OUT17,Skudai,Southern,Standard,Working professionals,1641,25.0,3919,75.2,106.59,16.5,8.3,45.2,26,8,96.3,60.5,63,314130.11
+R0779,2026-03,March,Festive,Green,OUT17,Skudai,Southern,Standard,University students,1295,33.0,2322,69.5,53.84,14.5,7.6,49.1,27,4,96.3,60.5,63,86886.45
+R0780,2026-03,March,Festive,Green,OUT17,Skudai,Southern,Standard,Older shoppers,487,11.9,2416,75.1,92.74,7.4,8.1,53.0,33,5,96.3,60.5,63,168268.94
+R0781,2026-04,April,Normal,Grey,OUT17,Skudai,Southern,Standard,Young families,1171,21.8,3322,71.5,154.44,11.7,5.1,51.0,24,9,95.8,55.0,69,366830.52
+R0782,2026-04,April,Normal,Grey,OUT17,Skudai,Southern,Standard,Working professionals,1207,22.0,3361,68.9,94.45,15.2,5.4,47.3,19,4,95.8,55.0,69,218720.6
+R0783,2026-04,April,Normal,Grey,OUT17,Skudai,Southern,Standard,University students,844,26.8,1827,67.8,42.88,15.6,5.6,48.6,24,2,95.8,55.0,69,53115.71
+R0784,2026-04,April,Normal,Grey,OUT17,Skudai,Southern,Standard,Older shoppers,335,9.4,1847,66.9,75.34,7.7,5.7,45.5,18,5,95.8,55.0,69,93093.34
+R0785,2026-05,May,Normal,Grey,OUT17,Skudai,Southern,Standard,Young families,910,19.0,2831,72.2,145.02,10.7,5.9,54.9,26,10,97.5,63.0,56,296418.27
+R0786,2026-05,May,Normal,Grey,OUT17,Skudai,Southern,Standard,Working professionals,1303,23.3,2910,69.8,98.61,14.4,5.7,50.9,32,1,97.5,63.0,56,200294.66
+R0787,2026-05,May,Normal,Grey,OUT17,Skudai,Southern,Standard,University students,1092,22.8,1867,70.1,40.18,12.8,6.1,50.1,25,1,97.5,63.0,56,52586.26
+R0788,2026-05,May,Normal,Grey,OUT17,Skudai,Southern,Standard,Older shoppers,352,9.5,1694,65.0,78.55,7.1,5.5,48.8,29,1,97.5,63.0,56,86491.4
+R0789,2026-06,June,School holiday (start),Red,OUT17,Skudai,Southern,Standard,Young families,664,19.7,2221,60.1,122.29,11.6,4.4,53.0,25,4,95.3,56.8,51,163235.26
+R0790,2026-06,June,School holiday (start),Red,OUT17,Skudai,Southern,Standard,Working professionals,780,23.0,2009,62.9,89.31,11.8,4.7,50.5,23,5,95.3,56.8,51,112857.56
+R0791,2026-06,June,School holiday (start),Red,OUT17,Skudai,Southern,Standard,University students,721,20.7,1330,61.9,43.64,16.8,5.0,54.5,19,1,95.3,56.8,51,35927.5
+R0792,2026-06,June,School holiday (start),Red,OUT17,Skudai,Southern,Standard,Older shoppers,259,9.8,1504,61.8,76.13,7.4,5.4,50.1,21,1,95.3,56.8,51,70760.7
+R0793,2026-07,July,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,Young families,1059,17.2,3083,70.3,115.55,11.5,5.8,53.1,23,8,94.5,57.7,56,250437.18
+R0794,2026-07,July,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,Working professionals,1295,25.7,2411,60.3,88.93,15.1,5.7,50.3,17,4,94.5,57.7,56,129289.37
+R0795,2026-07,July,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,University students,698,26.6,1637,65.3,45.56,15.0,4.6,50.0,21,3,94.5,57.7,56,48701.86
+R0796,2026-07,July,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,Older shoppers,286,10.1,1712,68.5,73.99,7.2,5.8,49.9,23,1,94.5,57.7,56,86769.55
+R0797,2026-08,August,Normal,Grey,OUT17,Skudai,Southern,Standard,Young families,744,17.4,2567,69.2,140.8,11.7,5.2,53.5,29,8,97.1,74.8,70,250112.05
+R0798,2026-08,August,Normal,Grey,OUT17,Skudai,Southern,Standard,Working professionals,1232,20.7,2857,67.4,92.52,14.7,5.3,48.0,30,8,97.1,74.8,70,178158.18
+R0799,2026-08,August,Normal,Grey,OUT17,Skudai,Southern,Standard,University students,775,24.8,1546,68.5,43.9,14.7,5.2,43.1,33,3,97.1,74.8,70,46490.54
+R0800,2026-08,August,Normal,Grey,OUT17,Skudai,Southern,Standard,Older shoppers,306,9.9,1693,68.4,77.2,6.8,5.5,48.3,24,2,97.1,74.8,70,89398.53
+R0801,2026-09,September,School holiday (start),Red,OUT17,Skudai,Southern,Standard,Young families,637,15.3,2257,61.9,123.66,12.9,5.2,57.4,19,8,96.0,59.9,42,172763.28
+R0802,2026-09,September,School holiday (start),Red,OUT17,Skudai,Southern,Standard,Working professionals,1038,19.1,2353,68.9,86.26,15.2,4.6,51.9,22,6,96.0,59.9,42,139846.18
+R0803,2026-09,September,School holiday (start),Red,OUT17,Skudai,Southern,Standard,University students,638,24.8,1364,58.6,39.84,14.1,4.8,50.8,21,2,96.0,59.9,42,31844.27
+R0804,2026-09,September,School holiday (start),Red,OUT17,Skudai,Southern,Standard,Older shoppers,304,9.5,1599,63.6,70.91,7.1,4.2,49.6,19,3,96.0,59.9,42,72112.92
+R0805,2026-10,October,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,Young families,903,16.5,2580,66.2,145.18,10.7,6.0,52.0,27,6,95.6,62.5,65,247961.63
+R0806,2026-10,October,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,Working professionals,1364,21.7,2622,63.7,91.75,13.6,5.5,49.9,23,5,95.6,62.5,65,153242.13
+R0807,2026-10,October,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,University students,1052,23.8,1838,66.2,43.05,17.7,4.3,49.1,23,6,95.6,62.5,65,52381.35
+R0808,2026-10,October,School holiday (recovery),Amber,OUT17,Skudai,Southern,Standard,Older shoppers,322,9.3,1413,67.0,74.21,5.5,5.6,50.5,27,3,95.6,62.5,65,70255.35
+R0809,2026-11,November,Festive,Green,OUT17,Skudai,Southern,Standard,Young families,1524,19.7,3723,78.4,166.68,13.2,7.7,52.3,25,13,96.7,65.6,69,486510.92
+R0810,2026-11,November,Festive,Green,OUT17,Skudai,Southern,Standard,Working professionals,1738,30.7,3875,73.7,106.56,14.9,9.0,49.6,25,15,96.7,65.6,69,304322.04
+R0811,2026-11,November,Festive,Green,OUT17,Skudai,Southern,Standard,University students,1494,30.2,2606,68.2,53.89,15.3,7.3,44.4,30,3,96.7,65.6,69,95778.27
+R0812,2026-11,November,Festive,Green,OUT17,Skudai,Southern,Standard,Older shoppers,428,12.8,2549,70.8,86.56,6.3,8.1,46.7,26,4,96.7,65.6,69,156214.14
+R0813,2026-12,December,Festive,Green,OUT17,Skudai,Southern,Standard,Young families,1402,19.3,3728,73.7,157.89,11.0,6.7,49.0,29,9,96.2,53.5,73,433808.46
+R0814,2026-12,December,Festive,Green,OUT17,Skudai,Southern,Standard,Working professionals,1821,26.1,3528,70.8,116.13,16.1,7.9,42.7,28,6,96.2,53.5,73,290072.3
+R0815,2026-12,December,Festive,Green,OUT17,Skudai,Southern,Standard,University students,1269,32.3,2474,75.7,55.26,13.1,8.0,47.3,26,9,96.2,53.5,73,103491.92
+R0816,2026-12,December,Festive,Green,OUT17,Skudai,Southern,Standard,Older shoppers,440,12.6,2448,72.6,82.33,7.5,8.4,47.8,20,4,96.2,53.5,73,146320.83
+R0817,2026-01,January,Normal,Grey,OUT18,Melaka,Southern,Standard,Young families,636,18.9,2116,68.7,140.09,10.8,6.5,57.3,27,5,96.7,56.2,62,203647.71
+R0818,2026-01,January,Normal,Grey,OUT18,Melaka,Southern,Standard,Working professionals,822,20.0,2081,65.8,93.97,17.3,5.1,50.5,27,4,96.7,56.2,62,128672.93
+R0819,2026-01,January,Normal,Grey,OUT18,Melaka,Southern,Standard,University students,844,24.9,1557,67.7,43.2,13.5,6.0,52.0,26,1,96.7,56.2,62,45536.64
+R0820,2026-01,January,Normal,Grey,OUT18,Melaka,Southern,Standard,Older shoppers,296,8.8,1471,65.4,79.3,7.8,5.8,50.9,27,2,96.7,56.2,62,76289.3
+R0821,2026-02,February,Festive,Green,OUT18,Melaka,Southern,Standard,Young families,1211,21.5,3405,70.1,176.18,11.7,7.1,51.7,18,4,95.0,57.2,64,420524.92
+R0822,2026-02,February,Festive,Green,OUT18,Melaka,Southern,Standard,Working professionals,1296,28.5,3044,71.9,107.88,13.7,6.4,52.9,28,7,95.0,57.2,64,236110.05
+R0823,2026-02,February,Festive,Green,OUT18,Melaka,Southern,Standard,University students,848,31.8,1691,76.7,49.56,16.8,7.4,49.3,26,4,95.0,57.2,64,64279.17
+R0824,2026-02,February,Festive,Green,OUT18,Melaka,Southern,Standard,Older shoppers,404,12.9,2106,73.3,91.29,7.3,8.7,50.8,21,8,95.0,57.2,64,140924.19
+R0825,2026-03,March,Festive,Green,OUT18,Melaka,Southern,Standard,Young families,1062,24.4,3170,71.0,172.17,11.9,7.1,53.7,27,7,96.4,73.1,75,387503.02
+R0826,2026-03,March,Festive,Green,OUT18,Melaka,Southern,Standard,Working professionals,1263,29.7,2969,68.6,110.4,15.0,8.8,49.2,23,11,96.4,73.1,75,224855.43
+R0827,2026-03,March,Festive,Green,OUT18,Melaka,Southern,Standard,University students,879,42.2,1771,71.6,46.28,15.3,6.9,51.3,21,7,96.4,73.1,75,58684.71
+R0828,2026-03,March,Festive,Green,OUT18,Melaka,Southern,Standard,Older shoppers,373,14.4,1955,70.0,89.9,7.1,9.1,45.3,24,5,96.4,73.1,75,123028.15
+R0829,2026-04,April,Normal,Grey,OUT18,Melaka,Southern,Standard,Young families,1014,18.7,2391,66.0,150.22,13.5,5.1,50.5,23,7,96.1,66.0,71,237056.17
+R0830,2026-04,April,Normal,Grey,OUT18,Melaka,Southern,Standard,Working professionals,949,19.9,2179,69.0,95.42,13.4,5.7,46.9,28,5,96.1,66.0,71,143464.92
+R0831,2026-04,April,Normal,Grey,OUT18,Melaka,Southern,Standard,University students,1037,24.8,1670,68.4,44.26,18.0,5.4,45.1,25,3,96.1,66.0,71,50557.31
+R0832,2026-04,April,Normal,Grey,OUT18,Melaka,Southern,Standard,Older shoppers,264,9.7,1547,66.7,77.23,7.9,5.1,51.0,25,0,96.1,66.0,71,79689.7
+R0833,2026-05,May,Normal,Grey,OUT18,Melaka,Southern,Standard,Young families,821,16.2,2369,67.5,153.05,10.5,5.6,53.7,23,7,96.0,70.0,36,244738.43
+R0834,2026-05,May,Normal,Grey,OUT18,Melaka,Southern,Standard,Working professionals,1000,28.3,2248,68.7,90.28,16.7,6.8,51.2,18,6,96.0,70.0,36,139426.27
+R0835,2026-05,May,Normal,Grey,OUT18,Melaka,Southern,Standard,University students,874,26.3,1611,66.7,39.94,13.8,6.6,57.5,31,1,96.0,70.0,36,42917.01
+R0836,2026-05,May,Normal,Grey,OUT18,Melaka,Southern,Standard,Older shoppers,303,8.4,1422,67.2,72.87,6.1,5.1,57.7,23,5,96.0,70.0,36,69633.41
+R0837,2026-06,June,School holiday (start),Red,OUT18,Melaka,Southern,Standard,Young families,603,17.4,1760,62.4,118.84,10.7,5.1,51.9,17,3,95.7,59.3,54,130514.84
+R0838,2026-06,June,School holiday (start),Red,OUT18,Melaka,Southern,Standard,Working professionals,804,23.5,1779,61.4,85.56,14.4,4.5,55.6,22,6,95.7,59.3,54,93457.7
+R0839,2026-06,June,School holiday (start),Red,OUT18,Melaka,Southern,Standard,University students,567,32.6,1108,63.2,43.08,17.3,5.2,49.3,13,3,95.7,59.3,54,30167.03
+R0840,2026-06,June,School holiday (start),Red,OUT18,Melaka,Southern,Standard,Older shoppers,224,10.2,1113,62.1,70.12,7.5,5.2,49.2,14,3,95.7,59.3,54,48465.05
+R0841,2026-07,July,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,Young families,611,19.3,1802,64.4,151.84,12.4,4.8,54.0,24,2,95.5,64.1,45,176208.5
+R0842,2026-07,July,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,Working professionals,903,19.4,1908,64.5,85.88,12.2,5.3,52.2,26,2,95.5,64.1,45,105689.08
+R0843,2026-07,July,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,University students,662,26.0,1402,61.0,45.37,14.4,5.7,50.1,22,1,95.5,64.1,45,38801.33
+R0844,2026-07,July,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,Older shoppers,230,10.1,1216,67.3,78.42,6.0,6.4,53.4,22,4,95.5,64.1,45,64176.42
+R0845,2026-08,August,Normal,Grey,OUT18,Melaka,Southern,Standard,Young families,595,15.2,2158,66.3,144.57,10.5,5.0,57.7,24,3,96.3,70.6,64,206844.11
+R0846,2026-08,August,Normal,Grey,OUT18,Melaka,Southern,Standard,Working professionals,886,20.6,2238,73.1,103.88,14.8,5.0,51.9,34,2,96.3,70.6,64,169945.39
+R0847,2026-08,August,Normal,Grey,OUT18,Melaka,Southern,Standard,University students,648,29.8,1375,68.1,46.25,14.3,5.2,53.5,27,2,96.3,70.6,64,43307.34
+R0848,2026-08,August,Normal,Grey,OUT18,Melaka,Southern,Standard,Older shoppers,269,9.6,1426,67.7,81.98,6.9,6.0,47.6,28,4,96.3,70.6,64,79143.66
+R0849,2026-09,September,School holiday (start),Red,OUT18,Melaka,Southern,Standard,Young families,576,20.1,1711,65.0,128.73,12.1,3.6,55.4,19,2,95.4,60.1,43,143167.07
+R0850,2026-09,September,School holiday (start),Red,OUT18,Melaka,Southern,Standard,Working professionals,927,23.9,1893,61.8,84.96,11.0,4.0,48.6,19,1,95.4,60.1,43,99392.5
+R0851,2026-09,September,School holiday (start),Red,OUT18,Melaka,Southern,Standard,University students,419,26.3,977,62.8,42.82,16.5,5.2,51.2,19,0,95.4,60.1,43,26272.47
+R0852,2026-09,September,School holiday (start),Red,OUT18,Melaka,Southern,Standard,Older shoppers,222,9.5,1102,55.6,78.73,7.4,4.5,50.8,18,0,95.4,60.1,43,48238.82
+R0853,2026-10,October,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,Young families,716,15.2,1985,65.6,146.49,10.6,5.1,52.5,20,6,95.4,59.5,69,190753.42
+R0854,2026-10,October,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,Working professionals,847,20.5,2008,59.9,83.63,16.1,5.5,45.3,23,2,95.4,59.5,69,100589.49
+R0855,2026-10,October,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,University students,651,27.0,1349,62.3,42.71,15.9,5.1,51.7,24,3,95.4,59.5,69,35894.64
+R0856,2026-10,October,School holiday (recovery),Amber,OUT18,Melaka,Southern,Standard,Older shoppers,276,9.3,1320,65.4,80.14,7.8,5.9,50.2,26,2,95.4,59.5,69,69183.26
+R0857,2026-11,November,Festive,Green,OUT18,Melaka,Southern,Standard,Young families,843,22.7,2599,73.4,158.28,10.9,7.6,52.1,21,7,95.3,66.3,69,301945.37
+R0858,2026-11,November,Festive,Green,OUT18,Melaka,Southern,Standard,Working professionals,1480,30.8,3176,70.9,102.93,15.6,7.2,48.6,35,10,95.3,66.3,69,231776.13
+R0859,2026-11,November,Festive,Green,OUT18,Melaka,Southern,Standard,University students,859,31.7,1901,71.8,55.57,13.0,7.6,46.5,22,3,95.3,66.3,69,75848.49
+R0860,2026-11,November,Festive,Green,OUT18,Melaka,Southern,Standard,Older shoppers,339,14.7,1804,74.0,93.23,6.9,7.7,47.8,20,1,95.3,66.3,69,124458.32
+R0861,2026-12,December,Festive,Green,OUT18,Melaka,Southern,Standard,Young families,986,27.6,2771,76.1,160.33,11.1,8.6,49.5,25,7,96.2,62.6,80,338092.84
+R0862,2026-12,December,Festive,Green,OUT18,Melaka,Southern,Standard,Working professionals,1515,29.6,3048,73.6,125.65,15.9,7.8,45.0,21,12,96.2,62.6,80,281874.16
+R0863,2026-12,December,Festive,Green,OUT18,Melaka,Southern,Standard,University students,1160,25.8,2074,76.1,48.18,16.5,8.5,44.1,19,4,96.2,62.6,80,76043.17
+R0864,2026-12,December,Festive,Green,OUT18,Melaka,Southern,Standard,Older shoppers,380,13.1,1962,72.5,92.33,6.4,8.3,47.9,25,4,96.2,62.6,80,131334.81
+R0865,2026-01,January,Normal,Grey,OUT19,Seremban,Southern,Standard,Young families,1436,16.9,3346,67.2,136.86,12.6,5.0,55.1,26,3,96.4,56.0,76,307731.35
+R0866,2026-01,January,Normal,Grey,OUT19,Seremban,Southern,Standard,Working professionals,1355,23.8,3333,71.0,92.22,14.5,6.3,46.2,25,9,96.4,56.0,76,218232.17
+R0867,2026-01,January,Normal,Grey,OUT19,Seremban,Southern,Standard,University students,1116,24.1,2444,65.3,45.31,16.2,5.4,45.4,23,3,96.4,56.0,76,72311.68
+R0868,2026-01,January,Normal,Grey,OUT19,Seremban,Southern,Standard,Older shoppers,428,9.9,2223,67.1,84.33,6.3,6.9,45.0,18,5,96.4,56.0,76,125789.41
+R0869,2026-02,February,Festive,Green,OUT19,Seremban,Southern,Standard,Young families,1668,21.5,4455,75.7,191.69,9.5,6.9,54.9,27,11,95.7,60.9,63,646462.07
+R0870,2026-02,February,Festive,Green,OUT19,Seremban,Southern,Standard,Working professionals,2241,30.2,4465,70.9,111.44,14.0,6.4,47.9,32,8,95.7,60.9,63,352783.94
+R0871,2026-02,February,Festive,Green,OUT19,Seremban,Southern,Standard,University students,1446,30.0,2701,72.7,54.33,16.9,8.0,49.5,18,5,95.7,60.9,63,106683.85
+R0872,2026-02,February,Festive,Green,OUT19,Seremban,Southern,Standard,Older shoppers,567,13.5,2627,75.4,95.69,6.9,8.2,45.9,21,13,95.7,60.9,63,189538.73
+R0873,2026-03,March,Festive,Green,OUT19,Seremban,Southern,Standard,Young families,1429,21.3,4204,70.3,172.99,14.3,8.4,45.2,29,5,96.4,64.3,66,511256.72
+R0874,2026-03,March,Festive,Green,OUT19,Seremban,Southern,Standard,Working professionals,1608,30.8,3644,68.7,115.09,14.3,8.1,49.2,28,11,96.4,64.3,66,288119.53
+R0875,2026-03,March,Festive,Green,OUT19,Seremban,Southern,Standard,University students,1087,35.4,2664,75.2,59.09,15.3,7.1,46.9,39,6,96.4,64.3,66,118376.65
+R0876,2026-03,March,Festive,Green,OUT19,Seremban,Southern,Standard,Older shoppers,559,12.6,2927,74.4,97.78,7.2,7.3,43.6,27,7,96.4,64.3,66,212934.33
+R0877,2026-04,April,Normal,Grey,OUT19,Seremban,Southern,Standard,Young families,1249,21.1,3081,65.1,145.63,12.6,6.1,50.1,17,12,94.5,66.6,47,292094.61
+R0878,2026-04,April,Normal,Grey,OUT19,Seremban,Southern,Standard,Working professionals,1347,22.0,3407,66.0,88.46,11.9,4.8,48.2,25,3,94.5,66.6,47,198912.93
+R0879,2026-04,April,Normal,Grey,OUT19,Seremban,Southern,Standard,University students,1236,20.4,2140,65.2,45.26,16.8,5.7,49.1,29,3,94.5,66.6,47,63150.37
+R0880,2026-04,April,Normal,Grey,OUT19,Seremban,Southern,Standard,Older shoppers,337,10.3,2245,70.9,76.84,9.1,6.3,49.4,26,5,94.5,66.6,47,122306.61
+R0881,2026-05,May,Normal,Grey,OUT19,Seremban,Southern,Standard,Young families,1001,14.8,3175,65.1,125.57,11.7,4.5,50.5,30,3,96.4,61.7,51,259543.77
+R0882,2026-05,May,Normal,Grey,OUT19,Seremban,Southern,Standard,Working professionals,1162,20.8,3261,67.9,99.69,15.8,5.5,50.4,23,10,96.4,61.7,51,220735.49
+R0883,2026-05,May,Normal,Grey,OUT19,Seremban,Southern,Standard,University students,984,28.4,2059,72.7,46.71,12.1,5.9,51.6,18,5,96.4,61.7,51,69919.87
+R0884,2026-05,May,Normal,Grey,OUT19,Seremban,Southern,Standard,Older shoppers,425,10.2,2114,71.1,90.77,7.9,6.3,50.6,33,7,96.4,61.7,51,136432.21
+R0885,2026-06,June,School holiday (start),Red,OUT19,Seremban,Southern,Standard,Young families,987,17.7,2782,63.8,133.11,12.2,4.5,48.4,21,2,95.2,71.2,68,236259.07
+R0886,2026-06,June,School holiday (start),Red,OUT19,Seremban,Southern,Standard,Working professionals,1119,22.1,2721,61.1,85.64,13.3,4.4,49.5,22,6,95.2,71.2,68,142379.15
+R0887,2026-06,June,School holiday (start),Red,OUT19,Seremban,Southern,Standard,University students,685,27.5,1693,63.2,42.75,15.9,4.6,47.1,23,1,95.2,71.2,68,45741.47
+R0888,2026-06,June,School holiday (start),Red,OUT19,Seremban,Southern,Standard,Older shoppers,318,9.6,1781,63.8,74.32,7.1,6.1,44.9,20,5,95.2,71.2,68,84448.18
+R0889,2026-07,July,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,Young families,1236,17.2,3044,70.1,139.26,12.9,5.3,51.9,21,7,94.2,66.4,30,297159.12
+R0890,2026-07,July,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,Working professionals,1366,23.3,3078,68.0,88.28,13.8,5.9,49.7,23,7,94.2,66.4,30,184773.57
+R0891,2026-07,July,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,University students,1127,21.0,2038,63.4,48.98,14.9,5.3,53.2,19,5,94.2,66.4,30,63286.67
+R0892,2026-07,July,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,Older shoppers,297,8.5,1906,66.4,86.15,7.3,5.6,52.6,20,2,94.2,66.4,30,109030.06
+R0893,2026-08,August,Normal,Grey,OUT19,Seremban,Southern,Standard,Young families,1124,16.6,2885,68.7,128.43,9.7,5.3,49.5,25,8,95.3,67.5,71,254547.62
+R0894,2026-08,August,Normal,Grey,OUT19,Seremban,Southern,Standard,Working professionals,1276,24.6,2973,71.0,98.13,15.8,5.5,49.9,31,5,95.3,67.5,71,207135.75
+R0895,2026-08,August,Normal,Grey,OUT19,Seremban,Southern,Standard,University students,1071,27.3,2248,64.4,43.65,14.9,6.3,48.0,26,5,95.3,67.5,71,63192.63
+R0896,2026-08,August,Normal,Grey,OUT19,Seremban,Southern,Standard,Older shoppers,456,10.6,1986,71.1,80.07,6.5,5.9,50.2,19,3,95.3,67.5,71,113062.52
+R0897,2026-09,September,School holiday (start),Red,OUT19,Seremban,Southern,Standard,Young families,836,17.0,2434,66.1,121.29,11.8,5.4,57.7,15,4,95.6,62.9,45,195140.33
+R0898,2026-09,September,School holiday (start),Red,OUT19,Seremban,Southern,Standard,Working professionals,1070,23.4,2220,63.2,93.25,17.1,4.8,50.5,13,5,95.6,62.9,45,130833.48
+R0899,2026-09,September,School holiday (start),Red,OUT19,Seremban,Southern,Standard,University students,962,29.2,1927,67.1,40.13,14.5,4.8,53.3,14,3,95.6,62.9,45,51888.77
+R0900,2026-09,September,School holiday (start),Red,OUT19,Seremban,Southern,Standard,Older shoppers,289,9.8,1804,65.7,70.29,7.2,5.0,56.0,13,4,95.6,62.9,45,83309.68
+R0901,2026-10,October,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,Young families,1055,15.6,2735,71.5,134.45,11.8,5.9,54.0,22,8,94.9,71.7,43,262920.34
+R0902,2026-10,October,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,Working professionals,1393,24.9,3137,65.3,92.03,12.9,6.3,51.8,21,12,94.9,71.7,43,188519.87
+R0903,2026-10,October,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,University students,1259,26.9,2181,64.8,46.9,16.2,5.3,51.5,28,5,94.9,71.7,43,66283.21
+R0904,2026-10,October,School holiday (recovery),Amber,OUT19,Seremban,Southern,Standard,Older shoppers,362,11.4,1932,65.9,80.44,7.4,6.2,53.7,23,6,94.9,71.7,43,102415.24
+R0905,2026-11,November,Festive,Green,OUT19,Seremban,Southern,Standard,Young families,1103,21.9,3423,73.9,163.95,13.5,7.8,46.5,25,18,96.9,62.2,93,414727.43
+R0906,2026-11,November,Festive,Green,OUT19,Seremban,Southern,Standard,Working professionals,2062,26.8,4347,71.3,107.43,13.6,7.4,43.6,29,9,96.9,62.2,93,332969.72
+R0907,2026-11,November,Festive,Green,OUT19,Seremban,Southern,Standard,University students,1463,38.9,2542,68.8,54.07,16.2,6.9,42.7,34,9,96.9,62.2,93,94562.81
+R0908,2026-11,November,Festive,Green,OUT19,Seremban,Southern,Standard,Older shoppers,509,11.7,2720,78.2,92.21,8.3,7.0,48.1,29,8,96.9,62.2,93,196134.36
+R0909,2026-12,December,Festive,Green,OUT19,Seremban,Southern,Standard,Young families,1285,23.9,4238,71.3,175.18,11.5,7.9,54.2,25,17,95.4,60.0,70,529340.35
+R0910,2026-12,December,Festive,Green,OUT19,Seremban,Southern,Standard,Working professionals,1777,23.5,3753,71.8,118.1,14.5,6.7,48.4,25,7,95.4,60.0,70,318238.64
+R0911,2026-12,December,Festive,Green,OUT19,Seremban,Southern,Standard,University students,1253,33.3,2882,76.2,57.56,16.5,7.3,50.4,26,8,95.4,60.0,70,126406.6
+R0912,2026-12,December,Festive,Green,OUT19,Seremban,Southern,Standard,Older shoppers,591,13.3,2731,71.6,89.72,7.4,9.4,43.4,15,5,95.4,60.0,70,175438.13
+R0913,2026-01,January,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Young families,1190,19.4,2940,75.0,136.82,10.7,5.1,50.9,23,12,96.1,65.0,67,301688.1
+R0914,2026-01,January,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Working professionals,1252,23.4,2897,72.2,100.09,16.4,6.4,50.2,19,8,96.1,65.0,67,209351.65
+R0915,2026-01,January,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,University students,1085,25.5,2136,73.5,46.23,14.5,6.0,46.1,23,4,96.1,65.0,67,72579.25
+R0916,2026-01,January,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Older shoppers,289,8.9,2018,67.2,75.02,6.8,5.7,52.2,27,6,96.1,65.0,67,101734.32
+R0917,2026-02,February,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Young families,1059,21.5,3374,78.9,158.23,11.1,6.8,53.6,32,7,95.7,69.0,68,421221.87
+R0918,2026-02,February,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Working professionals,1683,26.3,3750,75.2,127.09,14.7,7.6,49.9,27,8,95.7,69.0,68,358393.8
+R0919,2026-02,February,Festive,Green,OUT20,Batu Pahat,Southern,Standard,University students,1228,35.9,2441,72.1,54.26,16.4,7.8,46.3,34,8,95.7,69.0,68,95495.48
+R0920,2026-02,February,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Older shoppers,368,13.0,2243,73.6,93.14,6.7,7.9,46.0,22,6,95.7,69.0,68,153759.98
+R0921,2026-03,March,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Young families,1349,22.6,3835,76.8,178.34,11.3,8.1,54.9,19,14,95.2,63.0,71,525261.24
+R0922,2026-03,March,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Working professionals,1488,25.5,3286,65.5,126.06,14.8,7.1,46.8,21,6,95.2,63.0,71,271322.72
+R0923,2026-03,March,Festive,Green,OUT20,Batu Pahat,Southern,Standard,University students,1287,36.6,2646,74.8,53.15,15.1,7.7,52.3,30,5,95.2,63.0,71,105194.91
+R0924,2026-03,March,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Older shoppers,495,12.7,2802,70.5,85.98,6.4,8.6,45.2,15,9,95.2,63.0,71,169845.75
+R0925,2026-04,April,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Young families,1105,17.3,3021,64.4,149.98,11.8,5.5,53.4,27,6,95.6,62.7,48,291789.69
+R0926,2026-04,April,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Working professionals,1381,23.4,2931,65.5,99.21,13.5,5.2,44.8,25,7,95.6,62.7,48,190463.85
+R0927,2026-04,April,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,University students,914,28.3,1820,62.8,44.34,18.7,5.5,51.1,24,7,95.6,62.7,48,50678.85
+R0928,2026-04,April,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Older shoppers,434,9.3,2144,65.2,86.88,7.5,5.6,51.1,23,3,95.6,62.7,48,121448.51
+R0929,2026-05,May,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Young families,947,17.4,2770,72.3,152.08,10.7,5.2,56.5,29,4,95.1,64.9,59,304572.14
+R0930,2026-05,May,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Working professionals,1247,19.2,3067,69.3,90.56,13.4,5.4,51.1,26,10,95.1,64.9,59,192479.03
+R0931,2026-05,May,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,University students,1151,20.8,1991,72.3,40.68,17.0,4.2,55.5,25,1,95.1,64.9,59,58558.58
+R0932,2026-05,May,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Older shoppers,333,10.4,1883,67.0,75.98,7.8,5.9,47.1,22,7,95.1,64.9,59,95857.13
+R0933,2026-06,June,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,Young families,700,15.4,1957,67.8,145.09,10.5,4.2,57.0,19,2,95.2,65.9,58,192512.09
+R0934,2026-06,June,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,Working professionals,961,19.2,2515,62.4,88.83,16.0,4.5,51.0,22,7,95.2,65.9,58,139406.25
+R0935,2026-06,June,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,University students,600,24.8,1348,61.2,45.73,16.6,4.4,48.8,29,3,95.2,65.9,58,37726.15
+R0936,2026-06,June,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,Older shoppers,249,8.3,1366,64.3,78.94,7.3,4.8,49.2,21,1,95.2,65.9,58,69336.0
+R0937,2026-07,July,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,Young families,832,15.8,2427,70.1,148.17,13.3,5.3,58.1,24,1,96.6,55.1,34,252085.62
+R0938,2026-07,July,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,Working professionals,1222,24.4,2608,69.5,83.37,18.3,5.1,51.9,28,3,96.6,55.1,34,151113.13
+R0939,2026-07,July,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,University students,702,24.5,1740,69.6,45.49,15.5,5.6,53.9,29,3,96.6,55.1,34,55090.21
+R0940,2026-07,July,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,Older shoppers,345,10.6,1737,67.0,75.51,8.3,5.2,52.4,23,0,96.6,55.1,34,87877.78
+R0941,2026-08,August,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Young families,1244,16.7,3197,69.1,153.77,12.3,6.8,57.1,22,7,96.6,61.9,42,339697.46
+R0942,2026-08,August,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Working professionals,948,28.5,3004,65.8,97.63,17.6,5.9,47.3,25,10,96.6,61.9,42,192978.58
+R0943,2026-08,August,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,University students,909,23.6,1766,69.4,46.61,13.9,5.1,52.4,33,5,96.6,61.9,42,57125.4
+R0944,2026-08,August,Normal,Grey,OUT20,Batu Pahat,Southern,Standard,Older shoppers,430,10.0,2060,68.1,79.71,8.7,6.9,49.4,28,5,96.6,61.9,42,111821.97
+R0945,2026-09,September,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,Young families,717,17.8,1894,59.7,127.46,10.4,4.9,58.7,18,7,96.1,64.5,47,144121.32
+R0946,2026-09,September,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,Working professionals,996,26.8,2484,58.0,94.44,15.1,4.4,54.8,21,0,96.1,64.5,47,136061.6
+R0947,2026-09,September,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,University students,726,23.4,1444,63.6,39.73,15.5,5.6,47.8,20,3,96.1,64.5,47,36487.4
+R0948,2026-09,September,School holiday (start),Red,OUT20,Batu Pahat,Southern,Standard,Older shoppers,320,10.5,1393,63.4,72.11,8.4,5.3,54.8,19,3,96.1,64.5,47,63684.81
+R0949,2026-10,October,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,Young families,927,19.5,2918,64.4,134.37,10.4,5.8,53.3,20,4,95.7,64.2,69,252507.03
+R0950,2026-10,October,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,Working professionals,1613,20.4,2970,68.5,89.78,13.0,4.5,44.8,26,3,95.7,64.2,69,182652.92
+R0951,2026-10,October,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,University students,814,24.5,1702,66.0,42.49,15.5,4.9,46.1,28,5,95.7,64.2,69,47729.87
+R0952,2026-10,October,School holiday (recovery),Amber,OUT20,Batu Pahat,Southern,Standard,Older shoppers,349,10.7,1734,66.2,77.09,6.9,6.5,49.4,25,6,95.7,64.2,69,88492.23
+R0953,2026-11,November,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Young families,1359,23.0,3598,73.6,168.9,11.9,6.5,51.9,38,6,97.5,60.5,72,447268.82
+R0954,2026-11,November,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Working professionals,1570,27.1,4375,71.2,101.3,13.3,6.6,47.3,34,10,97.5,60.5,72,315549.5
+R0955,2026-11,November,Festive,Green,OUT20,Batu Pahat,Southern,Standard,University students,1686,33.7,2820,73.2,54.45,13.6,8.4,46.0,25,8,97.5,60.5,72,112397.87
+R0956,2026-11,November,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Older shoppers,416,12.6,2499,77.3,105.47,7.8,8.4,45.5,32,6,97.5,60.5,72,203739.25
+R0957,2026-12,December,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Young families,1282,20.4,4111,73.0,165.67,11.1,8.3,53.6,23,10,96.6,62.3,68,497180.64
+R0958,2026-12,December,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Working professionals,1657,30.9,3745,70.3,110.1,13.1,8.1,46.5,34,9,96.6,62.3,68,289864.12
+R0959,2026-12,December,Festive,Green,OUT20,Batu Pahat,Southern,Standard,University students,1512,29.5,2893,73.4,54.19,16.3,8.0,50.1,28,6,96.6,62.3,68,115070.41
+R0960,2026-12,December,Festive,Green,OUT20,Batu Pahat,Southern,Standard,Older shoppers,439,12.2,2485,70.8,98.73,7.4,8.7,46.1,23,10,96.6,62.3,68,173703.59
+R0961,2026-01,January,Normal,Grey,OUT21,Kluang,Southern,Standard,Young families,1084,15.0,3120,65.5,136.38,10.4,6.5,52.8,22,7,94.6,63.9,69,278706.17
+R0962,2026-01,January,Normal,Grey,OUT21,Kluang,Southern,Standard,Working professionals,1270,24.4,2966,67.4,101.64,16.4,4.9,52.5,32,7,94.6,63.9,69,203186.9
+R0963,2026-01,January,Normal,Grey,OUT21,Kluang,Southern,Standard,University students,945,25.2,2051,67.3,40.76,16.7,5.7,48.2,21,6,94.6,63.9,69,56261.97
+R0964,2026-01,January,Normal,Grey,OUT21,Kluang,Southern,Standard,Older shoppers,345,10.1,1650,70.8,82.68,7.4,6.7,47.2,19,4,94.6,63.9,69,96586.78
+R0965,2026-02,February,Festive,Green,OUT21,Kluang,Southern,Standard,Young families,1247,23.2,4543,69.8,193.6,11.3,7.4,46.8,28,11,96.3,74.6,85,613908.31
+R0966,2026-02,February,Festive,Green,OUT21,Kluang,Southern,Standard,Working professionals,1868,26.3,4182,78.7,105.22,16.6,6.2,44.4,26,11,96.3,74.6,85,346303.64
+R0967,2026-02,February,Festive,Green,OUT21,Kluang,Southern,Standard,University students,1380,30.8,2870,70.5,50.62,16.4,7.6,42.9,24,5,96.3,74.6,85,102421.98
+R0968,2026-02,February,Festive,Green,OUT21,Kluang,Southern,Standard,Older shoppers,581,11.4,2472,70.1,90.16,7.9,9.1,49.5,29,6,96.3,74.6,85,156235.74
+R0969,2026-03,March,Festive,Green,OUT21,Kluang,Southern,Standard,Young families,1386,21.6,3778,69.0,175.43,9.7,8.2,52.2,19,8,95.5,51.1,66,457314.43
+R0970,2026-03,March,Festive,Green,OUT21,Kluang,Southern,Standard,Working professionals,1730,31.7,3800,67.7,118.54,15.4,7.2,51.2,23,6,95.5,51.1,66,304956.0
+R0971,2026-03,March,Festive,Green,OUT21,Kluang,Southern,Standard,University students,1619,28.8,2557,72.0,49.02,17.3,7.5,52.3,30,10,95.5,51.1,66,90247.78
+R0972,2026-03,March,Festive,Green,OUT21,Kluang,Southern,Standard,Older shoppers,514,13.2,2613,71.0,94.38,7.2,9.0,48.3,23,9,95.5,51.1,66,175096.61
+R0973,2026-04,April,Normal,Grey,OUT21,Kluang,Southern,Standard,Young families,925,18.6,2932,69.8,128.39,12.3,4.8,49.2,25,4,96.6,67.3,76,262754.76
+R0974,2026-04,April,Normal,Grey,OUT21,Kluang,Southern,Standard,Working professionals,1470,20.4,3283,70.3,84.54,15.9,5.3,47.7,37,2,96.6,67.3,76,195114.01
+R0975,2026-04,April,Normal,Grey,OUT21,Kluang,Southern,Standard,University students,921,28.5,1813,71.9,45.84,14.0,5.0,43.9,32,6,96.6,67.3,76,59754.59
+R0976,2026-04,April,Normal,Grey,OUT21,Kluang,Southern,Standard,Older shoppers,378,9.4,2090,65.8,84.63,7.9,6.4,47.5,19,4,96.6,67.3,76,116384.87
+R0977,2026-05,May,Normal,Grey,OUT21,Kluang,Southern,Standard,Young families,965,17.7,3003,69.4,140.7,13.4,6.5,55.3,25,8,97.6,71.3,34,293230.34
+R0978,2026-05,May,Normal,Grey,OUT21,Kluang,Southern,Standard,Working professionals,1158,24.1,2815,64.7,89.7,12.8,5.3,50.7,27,5,97.6,71.3,34,163371.06
+R0979,2026-05,May,Normal,Grey,OUT21,Kluang,Southern,Standard,University students,982,22.7,1959,64.7,44.82,18.3,5.1,49.5,25,4,97.6,71.3,34,56808.14
+R0980,2026-05,May,Normal,Grey,OUT21,Kluang,Southern,Standard,Older shoppers,425,8.4,2137,64.3,78.3,7.4,5.7,55.3,29,0,97.6,71.3,34,107591.33
+R0981,2026-06,June,School holiday (start),Red,OUT21,Kluang,Southern,Standard,Young families,926,19.1,2667,67.9,127.85,11.3,5.3,57.1,19,4,96.9,62.2,48,231522.67
+R0982,2026-06,June,School holiday (start),Red,OUT21,Kluang,Southern,Standard,Working professionals,1161,23.4,2582,65.7,91.33,15.0,5.0,52.3,16,4,96.9,62.2,48,154929.84
+R0983,2026-06,June,School holiday (start),Red,OUT21,Kluang,Southern,Standard,University students,934,22.5,1803,63.5,43.92,16.4,5.4,50.8,23,2,96.9,62.2,48,50284.23
+R0984,2026-06,June,School holiday (start),Red,OUT21,Kluang,Southern,Standard,Older shoppers,271,7.9,1526,60.5,71.87,7.3,4.2,49.6,28,3,96.9,62.2,48,66352.54
+R0985,2026-07,July,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,Young families,865,18.3,2424,66.0,144.01,12.6,5.0,56.1,24,4,96.1,68.4,39,230392.96
+R0986,2026-07,July,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,Working professionals,1326,20.5,3001,67.7,86.39,14.5,4.8,55.7,28,8,96.1,68.4,39,175516.58
+R0987,2026-07,July,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,University students,990,23.8,2071,66.6,43.6,18.0,4.5,47.0,29,3,96.1,68.4,39,60136.87
+R0988,2026-07,July,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,Older shoppers,319,8.7,1781,63.9,78.02,7.9,5.8,53.0,21,5,96.1,68.4,39,88791.36
+R0989,2026-08,August,Normal,Grey,OUT21,Kluang,Southern,Standard,Young families,702,20.3,2686,68.0,152.46,12.2,6.3,56.3,19,6,96.6,72.4,45,278465.14
+R0990,2026-08,August,Normal,Grey,OUT21,Kluang,Southern,Standard,Working professionals,1070,21.5,2682,69.8,102.97,12.6,5.2,52.5,25,3,96.6,72.4,45,192763.55
+R0991,2026-08,August,Normal,Grey,OUT21,Kluang,Southern,Standard,University students,1044,23.2,2282,72.0,49.19,15.4,5.2,51.5,30,4,96.6,72.4,45,80821.14
+R0992,2026-08,August,Normal,Grey,OUT21,Kluang,Southern,Standard,Older shoppers,444,9.1,2175,69.0,80.68,7.5,6.5,53.7,25,2,96.6,72.4,45,121080.51
+R0993,2026-09,September,School holiday (start),Red,OUT21,Kluang,Southern,Standard,Young families,900,21.6,2408,62.0,129.1,10.3,3.9,47.6,20,6,96.9,59.5,71,192741.14
+R0994,2026-09,September,School holiday (start),Red,OUT21,Kluang,Southern,Standard,Working professionals,740,21.1,2183,65.6,93.65,16.4,5.0,50.9,28,3,96.9,59.5,71,134111.3
+R0995,2026-09,September,School holiday (start),Red,OUT21,Kluang,Southern,Standard,University students,847,27.7,1604,67.2,41.97,15.6,4.8,45.8,18,1,96.9,59.5,71,45238.96
+R0996,2026-09,September,School holiday (start),Red,OUT21,Kluang,Southern,Standard,Older shoppers,303,10.3,1812,58.4,71.02,7.9,5.2,47.8,20,1,96.9,59.5,71,75153.93
+R0997,2026-10,October,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,Young families,919,15.4,2690,64.5,155.65,9.5,5.5,52.4,24,5,95.5,77.2,52,270060.53
+R0998,2026-10,October,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,Working professionals,1185,19.9,2710,65.0,92.99,14.8,6.2,53.3,26,5,95.5,77.2,52,163801.88
+R0999,2026-10,October,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,University students,1014,26.4,1981,69.8,41.74,16.0,5.5,50.5,24,4,95.5,77.2,52,57715.48
+R1000,2026-10,October,School holiday (recovery),Amber,OUT21,Kluang,Southern,Standard,Older shoppers,339,10.3,1765,61.7,77.71,7.5,5.8,54.0,21,4,95.5,77.2,52,84626.58
+R1001,2026-11,November,Festive,Green,OUT21,Kluang,Southern,Standard,Young families,1425,21.4,4199,71.3,164.46,10.7,7.3,50.9,32,22,96.9,53.5,70,492374.66
+R1002,2026-11,November,Festive,Green,OUT21,Kluang,Southern,Standard,Working professionals,1821,29.5,4392,71.5,109.49,14.2,7.7,45.4,25,13,96.9,53.5,70,343829.26
+R1003,2026-11,November,Festive,Green,OUT21,Kluang,Southern,Standard,University students,1242,32.3,2772,73.7,53.08,16.2,6.8,46.1,34,6,96.9,53.5,70,108440.53
+R1004,2026-11,November,Festive,Green,OUT21,Kluang,Southern,Standard,Older shoppers,513,12.3,2373,65.9,92.28,7.6,8.0,51.2,30,2,96.9,53.5,70,144308.11
+R1005,2026-12,December,Festive,Green,OUT21,Kluang,Southern,Standard,Young families,941,20.1,3561,77.6,162.98,9.1,7.3,57.9,26,16,97.0,67.0,72,450368.5
+R1006,2026-12,December,Festive,Green,OUT21,Kluang,Southern,Standard,Working professionals,1465,29.9,3632,74.8,110.4,14.2,8.4,45.8,27,11,97.0,67.0,72,299927.65
+R1007,2026-12,December,Festive,Green,OUT21,Kluang,Southern,Standard,University students,1462,34.5,2483,74.4,55.48,15.3,7.2,46.5,25,5,97.0,67.0,72,102491.09
+R1008,2026-12,December,Festive,Green,OUT21,Kluang,Southern,Standard,Older shoppers,602,13.6,2927,75.7,97.41,8.2,8.3,50.0,29,5,97.0,67.0,72,215835.14

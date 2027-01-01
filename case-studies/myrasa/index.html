@@ -284,7 +284,7 @@
 </table>
 <p>Three lines must never be crossed, however good sales look: no serious data breach, no pattern of wrong prices, and no hour without a staffed till. Crossing one stops the rollout.</p>
 <p>The last KPI decides the matter, and it rests on one sum: <strong>extra visits needed each month = (helper wages + equipment cost per month) ÷ (average basket × profit margin)</strong>. The case gives none of the four numbers. MyRasa’s finance team would have them all.</p>
-<p>I also built <a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" target="_blank" rel="noopener">a KPI dashboard for MyRasa</a> to show how managers could follow measures like these. Its data is invented for teaching, so I have not used it as evidence here.</p>
+<p>I also built <a href="https://akinodew.github.io/myrasa2/dashboard/" target="_blank" rel="noopener">a KPI dashboard for MyRasa</a> to show how managers could follow measures like these. Its data is invented for teaching, so I have not used it as evidence here.</p>
 
 <span id="outcomes"></span><h2 id="part-9">9. Expected outcomes</h2>
 <p><strong>What customer, marketing and organisational outcomes should the strategy generate?</strong> These are what I would expect to see if the diagnosis is right. They are not forecasts.</p>
@@ -318,8 +318,8 @@
 <tr><td>1. The question</td><td>Should the SmartStore format go from five outlets to all 21, and how?</td><td>It decided which data was needed</td></tr>
 <tr><td>2. The data</td><td>1,008 invented records: 21 outlets, 12 months and four groups of shoppers. They cover app use, waiting time, staff training, satisfaction and sales, with festive peaks and school-holiday dips.</td><td>Every step could be tested without using anyone’s real information</td></tr>
 <tr><td>3. The analysis</td><td>SQL summaries and Python statistics on Databricks, including a regression on 252 outlet-months that allowed for store type and season</td><td>It separated the effect of a queue from the effect of a festive month</td></tr>
-<tr><td>4. The dashboard</td><td><a href="https://dewpoint-analytics.github.io/myrasa2/dashboard/" target="_blank" rel="noopener">An interactive page</a> that plays the year month by month and filters by region, store type and shopper</td><td>A manager can ask a question without writing code</td></tr>
-<tr><td>5. The decision</td><td><a href="https://dewpoint-analytics.github.io/myrasa2/report/" target="_blank" rel="noopener">A report</a> with targets that each group of outlets must meet before the next begins</td><td>The numbers had to end in a choice</td></tr>
+<tr><td>4. The dashboard</td><td><a href="https://akinodew.github.io/myrasa2/dashboard/" target="_blank" rel="noopener">An interactive page</a> that plays the year month by month and filters by region, store type and shopper</td><td>A manager can ask a question without writing code</td></tr>
+<tr><td>5. The decision</td><td><a href="https://akinodew.github.io/myrasa2/report/" target="_blank" rel="noopener">A report</a> with targets that each group of outlets must meet before the next begins</td><td>The numbers had to end in a choice</td></tr>
 </tbody>
 </table>
 <p>A second Databricks notebook turns the strategy into a scorecard. Six small Delta tables, holding 80 invented rows, feed one SQL query that checks six KPIs and four safeguards, compares the pilots with similar outlets before and after, and returns green, amber or red. On the invented data it returns green with five of six KPIs met. The one it misses is the share of shoppers who find shopping easy, up 3.9 points against a target of 5.</p>
