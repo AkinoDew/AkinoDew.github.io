@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="tdm-reservation" content="1">
+    <meta name="copyright" content="© 2026 AkinoDew. All rights reserved.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | AkinoDew</title>
+
+    <meta
+        name="description"
+        content="Want to build something together? Drop your email and a line about your idea."
+    >
+
+    <link rel="icon" type="image/png" href="../assets/akinodew-bubble-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css?v=19">
+    <link rel="stylesheet" href="../sections.css?v=25">
+    <link rel="stylesheet" href="/header.css?v=2">
+    <link rel="stylesheet" href="/guide.css?v=1">
+    <link rel="stylesheet" href="/contact.css?v=1">
+</head>
+
+<body id="top">
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Running header -->
+    <header class="masthead">
+        <div class="container masthead-inner">
+            <a href="../" class="brand" aria-label="AkinoDew, home">
+                <img class="brand-seal" src="../assets/akinodew-bubble-logo.png" width="276" height="276" alt="" aria-hidden="true">
+            </a>
+
+            <nav class="nav" aria-label="Main">
+                <a href="../#about">About</a>
+                <a href="../projects/">Projects</a>
+                <a href="../research/">AI research</a>
+                <a href="../case-studies/">Case studies</a>
+                <a href="../hannah-skills/" style="text-transform:none" aria-label="Hannah Skills">HannaH <span style="color:var(--red)">$kill$</span></a>
+                <a href="../contact/" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main"><div class="akd">
+        <section class="container">
+            <div class="postcard">
+                <div class="postcard-note">
+                    <h1>Psst, want to build something together?</h1>
+                    <p class="nudge-line">Drop your email and a line about your idea. I'll get back to you.</p>
+                    <form class="nudge-form" id="contact-form" data-count-key="contact-messages" action="https://api.web3forms.com/submit" method="POST">
+                            <!-- Web3Forms access key: it is safe to publish and keeps the inbox address private. -->
+                            <input type="hidden" name="access_key" value="61f8965f-36b8-45b8-9cfa-9c44f19f15cc">
+                            <input type="hidden" name="subject" value="New collaboration nudge from the AkinoDew website">
+                            <input type="hidden" name="from_name" value="AkinoDew website">
+                            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                            <div><label for="nudge-email">Your email</label><input id="nudge-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email"></div>
+                            <div><label for="nudge-note">Your idea, in a line</label><input id="nudge-note" type="text" name="message" maxlength="280" required></div>
+                            <button type="submit" class="btn btn-dark">Send</button>
+                        </form>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </div>
+                <div class="postcard-side">
+                    <figure class="postcard-stamp"><div><img src="../assets/penguin.gif" width="220" height="434" alt="AkinoDew's pink penguin mascot tossing and catching a glowing atom"></div></figure>
+                </div>
+            </div>
+        </section>
+    </div></main>
+
+    <!-- Website total (own counter): every open, play and scan across the homepage and every project -->
+    <section class="site-stats contact-stats" aria-label="AkinoDew website view counts">
+        <div class="container">
+            <div class="site-stats-row">
+                <p class="project-stats" id="site-stats" hidden></p>
+                <button type="button" class="star-btn" id="star-btn" data-count-key="star-clicks">
+                    <span class="star-icon" aria-hidden="true">☆</span>
+                    <span class="star-text">Found this helpful? Leave a star</span>
+                    <span class="star-count" id="star-count" hidden></span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>What Actually Moves the Numbers. © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+
+
+    <!-- Visit counts (GoatCounter, the same counter as the project pages) -->
+    <script>window.goatcounter = { path: "/contact" };</script>
+    <script data-goatcounter="https://shabcoffee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <!-- Own view counter: counts this page and every trailer play, and fills each card's total -->
+    <script src="../count.js" data-key="contact"></script>
+    <!-- Coffee Strategy App views: adds its four counters together (read only, does not add a view) -->
+    <script src="https://dewpoint-analytics.github.io/coffee-strategy-app/views.js" data-part="none"></script>
+    <script src="../site.js?v=1"></script>
+</body>
+</html>
