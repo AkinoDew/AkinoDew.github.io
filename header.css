@@ -1,17 +1,23 @@
 /* ---------- Header: night sky. The gold globe is the sun; the sky is a still picture for visitors who turn animation off ---------- */
 .masthead { overflow: hidden; overflow: clip; background: linear-gradient(100deg, #0e1430, #1b2450 45%, #2a1f4a); border-bottom: 2px solid #d9a441; }
 .masthead-inner { position: relative; }
-.masthead-inner::before { content: ""; position: absolute; top: -20px; left: calc(var(--pad) + 34.4px - 800px); width: 2700px; height: 210px; background: url("/assets/header-sky.svg") no-repeat; pointer-events: none; }
+.masthead-inner::before { content: ""; position: absolute; top: -14.8px; left: calc(var(--pad) + 34.4px - 800px); width: 2700px; height: 210px; background: url("/assets/header-sky.svg?v=2") no-repeat; pointer-events: none; }
 .masthead .brand, .masthead .nav { position: relative; }
 .masthead .brand-seal { border-radius: 50%; box-shadow: 0 0 18px 4px rgb(255 205 110 / 0.5); }
 .masthead .nav a { color: #f5ecd8; }
 .masthead .nav a span { color: #ff8f80 !important; }
 .masthead .nav a:hover, .masthead .nav a[aria-current] { color: #ffd27a; }
 .masthead a:focus-visible { outline: 2px solid #ffd27a; outline-offset: 3px; }
-@media (max-width: 720px) { .masthead-inner::before { top: -6px; } }
-@media (prefers-reduced-motion: reduce) { .masthead-inner::before { background-image: url("/assets/header-sky-still.svg"); } }
+@media (max-width: 720px) { .masthead-inner::before { top: -0.4px; } }
+@media (prefers-reduced-motion: reduce) { .masthead-inner::before { background-image: url("/assets/header-sky-still.svg?v=2"); } }
 .masthead .container { max-width: 1280px; } /* as wide as the homepage */
 
 /* ---------- Menu in sentence case ---------- */
 .masthead .nav { text-transform: none; letter-spacing: 0; }
 .masthead .nav a { font-size: 0.95rem; font-weight: 500; letter-spacing: 0; text-transform: none; }
+/* Eight tabs on one line beside the logo on tablets */
+.masthead .brand { flex-shrink: 0; }
+@media (min-width: 721px) and (max-width: 920px) { .masthead .nav { gap: 0 0.85rem; } .masthead .nav a { font-size: 0.85rem; } }
+@media (min-width: 721px) and (max-width: 830px) { .masthead .nav { gap: 0 0.7rem; } .masthead .nav a { font-size: 0.8rem; } }
+/* Room above and below the logo, so the whole ball sits inside the innermost orbit */
+.masthead .brand-seal { margin-block: 0.55rem; }

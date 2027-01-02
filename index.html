@@ -19,8 +19,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css?v=19">
-    <link rel="stylesheet" href="sections.css?v=25">
-    <link rel="stylesheet" href="/header.css?v=2">
+    <link rel="stylesheet" href="sections.css?v=26">
+    <link rel="stylesheet" href="/header.css?v=6">
     <link rel="stylesheet" href="home.css?v=3">
     <link rel="stylesheet" href="guide.css?v=1">
     <link rel="stylesheet" href="hooks.css?v=1">
@@ -36,15 +36,17 @@
     <header class="masthead">
         <div class="container masthead-inner">
             <a href="#top" class="brand" aria-label="AkinoDew, home">
-                <img class="brand-seal" src="assets/akinodew-bubble-logo.png" width="276" height="276" alt="" aria-hidden="true">
+                <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/akinodew-bubble-logo.png?v=4"><img class="brand-seal" src="assets/akinodew-logo.svg?v=2" width="276" height="276" alt="" aria-hidden="true"></picture>
             </a>
 
             <nav class="nav" aria-label="Main">
                 <a href="#about">About</a>
                 <a href="projects/">Projects</a>
                 <a href="research/">AI research</a>
-                <a href="case-studies/">Case studies</a>
                 <a href="hannah-skills/" style="text-transform:none" aria-label="Hannah Skills">HannaH <span style="color:var(--red)">$kill$</span></a>
+                <a href="case-studies/">Case studies</a>
+                <a href="articles/">Articles</a>
+                <a href="publications/">Publications</a>
                 <a href="contact/">Contact</a>
             </nav>
         </div>
@@ -269,15 +271,16 @@
             <div class="container stories-grid">
                 <div class="hk-side">
                     <h2>You know the stories. Here are the numbers.</h2>
-                    <!-- To feature another case, change its link, stamp picture, line and question -->
+                    <!-- A different stamp every day: the list is in stamps.js. Sony shows only if scripts are off -->
                     <a class="hk-stamp" href="case-studies/sony/"><span><img src="assets/stamps/sony.webp" width="792" height="590" alt=""> <span class="hk-line">Sony sold 46% fewer TVs, and started making money on them.</span> <span class="hk-ask">How did less earn more?</span></span></a>
+                    <script src="stamps.js?v=2"></script>
                     <a class="hk-all" href="case-studies/">See all 26 case studies</a>
                 </div>
                 <!-- To swap a hook, change its name, line, question, link and picture -->
                 <ul class="hk-list">
                     <li><a href="https://akinodew.github.io/hackertube.ai/"><span><span class="hk-from">HackerTube.AI</span> <span class="hk-line">7,800 AI videos. At one a day, that is 21 years of watching.</span> <span class="hk-ask">Which one comes first?</span></span>
                         <img src="assets/home/hackertube-still.jpg" alt="" loading="lazy"></a></li>
-                    <li><a href="https://dewpoint-analytics.github.io/coffee-strategy-app/"><span><span class="hk-from">Coffee Strategy App, a simulation</span> <span class="hk-line">I hired one extra person. It cost me $122,794 in profit.</span> <span class="hk-ask">Which decisions do pay?</span></span>
+                    <li><a href="https://akinodew.github.io/coffee-strategy-app/"><span><span class="hk-from">Coffee Strategy App, a simulation</span> <span class="hk-line">I hired one extra person. It cost me $122,794 in profit.</span> <span class="hk-ask">Which decisions do pay?</span></span>
                         <img src="assets/home/hook-coffee.jpg" alt="" loading="lazy"></a></li>
                     <li><a href="research/attention-is-all-you-need.html"><span><span class="hk-from">AI research paper analysis</span> <span class="hk-line">The paper behind GPT beat its rivals without ever running them. It quoted their scores.</span> <span class="hk-ask">Does its claim still stand?</span></span>
                         <img src="assets/home/hook-paper.jpg" alt="" loading="lazy"></a></li>
@@ -316,7 +319,7 @@
                         </p>
                         <p>
                             This site is the working record of that inquiry over the coming
-                            months, as AI reshapes how decisions are made. It holds four bodies of work: <a href="projects/">projects</a>, <a href="research/">AI research</a>, <a href="case-studies/">case studies</a> and <a href="hannah-skills/">HannaH $kill$</a>.
+                            months, as AI reshapes how decisions are made. It holds five bodies of work: <a href="projects/">projects</a>, <a href="research/">AI research</a>, <a href="hannah-skills/">HannaH $kill$</a>, <a href="case-studies/">case studies</a> and <a href="articles/">articles</a>.
                         </p>
 
                         </div>
@@ -333,10 +336,11 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>What Actually Moves the Numbers. © 2026 AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
+            <p>What Actually Moves the Numbers. © 2026<span class="year-now"></span> AkinoDew. All rights reserved. <a class="footer-legal" href="https://github.com/AkinoDew/AkinoDew.github.io/blob/main/LICENSE" style="text-decoration:underline">No copying, sharing, selling or AI training</a></p>
             <a href="#top">Back to top</a>
         </div>
     </footer>
+    <script src="/footer.js?v=1"></script>
 
 
     <!-- Visit counts (GoatCounter, the same counter as the project pages) -->

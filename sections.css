@@ -346,8 +346,9 @@ main:has(.page-body) + .footer { margin-top: 2.25rem; }
 .player:-webkit-full-screen video { width: 100% !important; height: 100% !important; aspect-ratio: auto; object-fit: contain; background: #000 !important; }
 /* the copyright line under each player. On the project cards it sits in the space below, so the text beside it stays aligned */
 .video-note { margin: 0; color: var(--muted); font: 500 0.72rem/1.3 var(--sans); }
-.project-row .project-media:has(.player) { overflow: visible; background: none !important; }
-.project-row .project-media .player { border-radius: 8px; }
+.project-row .project-media:has(.video-note) { overflow: visible; background: none !important; }
+.project-row .project-media .player, .project-row .project-media > a { border-radius: 8px; }
+.project-row .project-media > a { display: block; overflow: hidden; }
 .project-row .project-media .video-note { position: absolute; top: calc(100% + 5px); left: 1px; white-space: nowrap; }
 .case-trailer .video-note { padding: 0.55rem 0.3rem 0.1rem; color: #5b5048; }
 @media (max-width: 1000px) { .project-row .project-media:has(.video-note) { margin-bottom: 14px; } }
@@ -356,3 +357,11 @@ main:has(.page-body) + .footer { margin-top: 2.25rem; }
 .project-trailer .player { border-radius: 8px; overflow: hidden; }
 .project-trailer .player, .project-trailer .player video { border: 0 !important; }
 .analysis-head:has(+ .project-trailer) { border-bottom: 0; padding-bottom: 28px; }
+
+/* The journal article behind an analysis */
+.case-hero .case-school { margin: 0.45rem 0 0; font: 600 0.95rem/1.45 var(--sans); color: var(--on-hero); }
+@media (max-width: 720px) { .case-hero-text > .case-school { grid-column: 1 / -1; margin: 0; } }
+.paper-journal img { display: block; width: 100%; height: auto; filter: drop-shadow(0 4px 8px rgb(60 40 20 / 0.22)); }
+.case-hero-stamp.is-journal { padding: 0; width: 196px; justify-self: end; }
+.case-hero-stamp.is-journal::before { content: none; }
+@media (max-width: 720px) { .case-hero-stamp.is-journal { width: 100px; padding: 0; } }

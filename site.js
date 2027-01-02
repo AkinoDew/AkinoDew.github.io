@@ -23,7 +23,7 @@
         });
     };
     // Bottom of the page: the grand total of every counter (homepage, projects, case studies,
-    // research analyses, trailer plays and report scans) plus the Coffee Strategy App's four counters
+    // research analysis pages, trailer plays and report scans) plus the Coffee Strategy App's four counters
     Promise.all([
         fetch("https://abacus.akinodew.workers.dev/list/akinodew").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
         window.coffeeViews ? window.coffeeViews.catch(function () { return 0; }) : 0
